@@ -23,7 +23,9 @@ is 100 MB per file and the audio/model package is much larger.
 - Original ZIPA `.pth` checkpoints, token vocabularies and model READMEs
 
 The release asset names and SHA-256 hashes are listed in `SHA256SUMS.txt`.
-Download the assets from the repository's **Releases** page.
+Download the assets from the repository's **Releases** page:
+
+<https://github.com/mandavi-singh/phoible-phone-recognition-code/releases/tag/v1.0.0>
 
 ## Licensing
 

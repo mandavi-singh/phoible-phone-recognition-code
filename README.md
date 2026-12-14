@@ -5,7 +5,9 @@
 > result tables, frozen manifests, the PHOIBLE source table and the supervisor
 > experiment report. Large FLEURS audio and ZIPA model checkpoints are published
 > as assets on the repository's **Releases** page; see
-> `DATA_AND_RELEASE_ASSETS.md` and `SHA256SUMS.txt`. The unpublished paper
+> `DATA_AND_RELEASE_ASSETS.md` and `SHA256SUMS.txt`. Audio and model assets are
+> on the [v1.0.0 release](https://github.com/mandavi-singh/phoible-phone-recognition-code/releases/tag/v1.0.0).
+> The unpublished paper
 > source, LaTeX drafts and gated IndicTTS pilot audio are not redistributed.
 > Paths in `configs/local.example.yaml` are placeholders; copy that file to
 > `configs/local.yaml` and point it to your own local data and model assets.

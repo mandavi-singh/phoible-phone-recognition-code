@@ -1,0 +1,12 @@
+{
+ "config": "pa_in",
+ "manifest": "manifests\\phone\\pa_in.csv",
+ "n_clips": 64,
+ "n_unique_sentences": 64,
+ "n_tokens_total": 7100,
+ "n_retroflex_total": 186,
+ "n_breathy_total": 100,
+ "audio_mb": 44.59,
+ "wall_seconds": 297.9,
+ "parquet_deleted": true
+}

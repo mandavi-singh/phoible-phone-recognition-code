@@ -1,0 +1,199 @@
+{
+ "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "n_languages": 27,
+ "all_recordings_identical": true,
+ "per_language": {
+  "ar_eg": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "as_in": {
+   "identical": true,
+   "n_sentences": 53,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "bn_in": {
+   "identical": true,
+   "n_sentences": 42,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "da_dk": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "fi_fi": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "gu_in": {
+   "identical": true,
+   "n_sentences": 48,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "he_il": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "hi_in": {
+   "identical": true,
+   "n_sentences": 67,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "hu_hu": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "hy_am": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "id_id": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "kn_in": {
+   "identical": true,
+   "n_sentences": 27,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "ml_in": {
+   "identical": true,
+   "n_sentences": 25,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "mr_in": {
+   "identical": true,
+   "n_sentences": 32,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "nb_no": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "ne_np": {
+   "identical": true,
+   "n_sentences": 44,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "or_in": {
+   "identical": true,
+   "n_sentences": 33,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "pa_in": {
+   "identical": true,
+   "n_sentences": 64,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "ru_ru": {
+   "identical": true,
+   "n_sentences": 37,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "sd_in": {
+   "identical": true,
+   "n_sentences": 46,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "sv_se": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "ta_in": {
+   "identical": true,
+   "n_sentences": 25,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "te_in": {
+   "identical": true,
+   "n_sentences": 37,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "th_th": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "tr_tr": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "ur_pk": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  },
+  "vi_vn": {
+   "identical": true,
+   "n_sentences": 50,
+   "policy_sha256_old": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+   "policy_sha256_new": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a"
+  }
+ },
+ "manifests_updated": {
+  "ar_eg": "rewritten",
+  "as_in": "rewritten",
+  "bn_in": "rewritten",
+  "da_dk": "rewritten",
+  "fi_fi": "rewritten",
+  "gu_in": "rewritten",
+  "he_il": "rewritten",
+  "hi_in": "rewritten",
+  "hu_hu": "rewritten",
+  "hy_am": "rewritten",
+  "id_id": "rewritten",
+  "kn_in": "rewritten",
+  "ml_in": "rewritten",
+  "mr_in": "rewritten",
+  "nb_no": "rewritten",
+  "ne_np": "rewritten",
+  "or_in": "rewritten",
+  "pa_in": "rewritten",
+  "ru_ru": "rewritten",
+  "sd_in": "rewritten",
+  "sv_se": "rewritten",
+  "ta_in": "rewritten",
+  "te_in": "rewritten",
+  "th_th": "rewritten",
+  "tr_tr": "rewritten",
+  "ur_pk": "rewritten",
+  "vi_vn": "rewritten"
+ },
+ "note": "Compares every selection decision field except policy_sha256 and the note. No manifest row, clip or reference token is changed; only the recorded policy sha."
+}

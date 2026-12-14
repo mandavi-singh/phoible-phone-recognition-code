@@ -1,0 +1,12 @@
+{
+ "config": "tr_tr",
+ "manifest": "manifests\\phone\\tr_tr.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5956,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 38.8,
+ "wall_seconds": 188.5,
+ "parquet_deleted": true
+}

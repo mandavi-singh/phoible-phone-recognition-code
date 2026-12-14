@@ -1,0 +1,62 @@
+[
+  {
+    "language_key": "assamese",
+    "model": "zipa_large",
+    "utterance_id": "assamese_000014",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 44,
+    "reference": "sx",
+    "hypothesis_window": [
+      "n"
+    ]
+  },
+  {
+    "language_key": "odia",
+    "model": "zipa_large",
+    "utterance_id": "odia_000045",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 16,
+    "reference": "lx",
+    "hypothesis_window": [
+      "̪"
+    ]
+  },
+  {
+    "language_key": "odia",
+    "model": "zipa_large",
+    "utterance_id": "odia_000045",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 29,
+    "reference": "sx",
+    "hypothesis_window": [
+      "̪"
+    ]
+  },
+  {
+    "language_key": "odia",
+    "model": "zipa_large",
+    "utterance_id": "odia_000045",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 44,
+    "reference": "lx",
+    "hypothesis_window": [
+      "̪"
+    ]
+  },
+  {
+    "language_key": "odia",
+    "model": "zipa_large",
+    "utterance_id": "odia_000045",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 51,
+    "reference": "sx",
+    "hypothesis_window": [
+      "s"
+    ]
+  }
+]

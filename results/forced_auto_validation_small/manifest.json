@@ -1,0 +1,113 @@
+{
+  "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+  "transformers_version": "5.15.0",
+  "torch_version": "2.10.0+cpu",
+  "seed": 42,
+  "selection_version": "v2_unique_clip",
+  "preregistration": {
+    "loop_flags.json": {
+      "sha256": "93e5085c3cae31ce7767b5160d0802aa2bfc9f851dac013fbdbdd431b8f98088",
+      "created_utc": "2026-12-05T07:37:01Z"
+    },
+    "validation_ci.json": {
+      "sha256": "cec5468625c6267c42e675b859d48f7df58e0ec5333a3a6c720d7cc19c3894b3",
+      "created_utc": "2026-12-05T08:10:00Z"
+    }
+  },
+  "clips_requested_per_language": 20,
+  "equality_audit_clips_per_language": 0,
+  "max_seconds": 30.0,
+  "clip_key": "sha256(raw audio bytes); FLEURS sentence ids repeat across speakers",
+  "forced_decoder_ids": "[[1, None], [2, 50359]]",
+  "max_length_default": 448,
+  "max_new_tokens": "not overridden; generation stops at max_length=448 total sequence",
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "return_timestamps": false
+  },
+  "selection": "unique clips <=max_seconds, smallest sha256(seed:language:clip_sha256), first N",
+  "resume": "row-level JSONL append keyed by (clip_id, condition)",
+  "languages": {
+    "kannada": {
+      "validation_records": 368,
+      "validation_unique_clips": 368,
+      "duplicate_records_by_audio": 0,
+      "validation_unique_clips_over_max_seconds": 2,
+      "validation_eligible": 366,
+      "clips_selected": 20,
+      "exclusion_rate": 0.0054,
+      "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+      "equal_sentence_ids_in_selection": 20,
+      "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+      "equality_audit_clips": 0,
+      "scope_note": "results apply to utterances <= 30s only"
+    },
+    "tamil": {
+      "validation_records": 377,
+      "validation_unique_clips": 377,
+      "duplicate_records_by_audio": 0,
+      "validation_unique_clips_over_max_seconds": 3,
+      "validation_eligible": 374,
+      "clips_selected": 20,
+      "exclusion_rate": 0.008,
+      "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+      "equal_sentence_ids_in_selection": 19,
+      "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+      "equality_audit_clips": 0,
+      "scope_note": "results apply to utterances <= 30s only"
+    }
+  },
+  "forced_vs_auto": {
+    "kannada": {
+      "forced_correct_auto_correctscript": 20,
+      "forced_wrong": 0,
+      "forced_n": 20,
+      "forced_wilson": [
+        0.0,
+        0.1611
+      ],
+      "auto_wrong": 0,
+      "auto_n": 20,
+      "auto_wilson": [
+        0.0,
+        0.1611
+      ],
+      "auto_detected_language": {
+        "kn": 20
+      }
+    },
+    "tamil": {
+      "forced_correct_auto_correctscript": 18,
+      "forced_correct_auto_wrongscript": 2,
+      "forced_wrong": 0,
+      "forced_n": 20,
+      "forced_wilson": [
+        0.0,
+        0.1611
+      ],
+      "auto_wrong": 2,
+      "auto_n": 20,
+      "auto_wilson": [
+        0.0279,
+        0.301
+      ],
+      "auto_detected_language": {
+        "ta": 18,
+        "ml": 2
+      }
+    }
+  },
+  "direct_vs_pipeline_text_equality": {
+    "kannada": {
+      "n_audited": 5,
+      "raw_equal": 5,
+      "trimmed_equal": 5
+    },
+    "tamil": {
+      "n_audited": 0,
+      "raw_equal": 0,
+      "trimmed_equal": 0
+    }
+  }
+}

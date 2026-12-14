@@ -1,0 +1,12 @@
+{
+ "config": "ne_np",
+ "manifest": "manifests\\phone\\ne_np.csv",
+ "n_clips": 44,
+ "n_unique_sentences": 44,
+ "n_tokens_total": 4535,
+ "n_retroflex_total": 126,
+ "n_breathy_total": 100,
+ "audio_mb": 28.5,
+ "wall_seconds": 413.7,
+ "parquet_deleted": true
+}

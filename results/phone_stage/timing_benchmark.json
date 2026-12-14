@@ -1,0 +1,108 @@
+{
+ "note": "local benchmark on the 4 existing pilot audit clips; not a paper result",
+ "threads": "8",
+ "results": [
+  {
+   "model": "allosaurus",
+   "load_s": 0.11,
+   "rows": [
+    {
+     "model": "allosaurus",
+     "language": "assamese",
+     "clip": "clip_assamese_000000.wav",
+     "seconds": 7.281,
+     "audio_s": 4.943
+    },
+    {
+     "model": "allosaurus",
+     "language": "assamese",
+     "clip": "clip_assamese_000001.wav",
+     "seconds": 0.91,
+     "audio_s": 5.11
+    },
+    {
+     "model": "allosaurus",
+     "language": "telugu",
+     "clip": "clip_telugu_000000.wav",
+     "seconds": 0.447,
+     "audio_s": 2.162
+    },
+    {
+     "model": "allosaurus",
+     "language": "telugu",
+     "clip": "clip_telugu_000001.wav",
+     "seconds": 5.932,
+     "audio_s": 37.201
+    }
+   ]
+  },
+  {
+   "model": "zipa_small",
+   "load_s": 8.15,
+   "rows": [
+    {
+     "model": "zipa_small",
+     "language": "assamese",
+     "clip": "clip_assamese_000000.wav",
+     "seconds": 0.673,
+     "audio_s": 4.943
+    },
+    {
+     "model": "zipa_small",
+     "language": "assamese",
+     "clip": "clip_assamese_000001.wav",
+     "seconds": 0.609,
+     "audio_s": 5.11
+    },
+    {
+     "model": "zipa_small",
+     "language": "telugu",
+     "clip": "clip_telugu_000000.wav",
+     "seconds": 0.395,
+     "audio_s": 2.162
+    },
+    {
+     "model": "zipa_small",
+     "language": "telugu",
+     "clip": "clip_telugu_000001.wav",
+     "seconds": 3.314,
+     "audio_s": 37.201
+    }
+   ]
+  },
+  {
+   "model": "zipa_large",
+   "load_s": 9.94,
+   "rows": [
+    {
+     "model": "zipa_large",
+     "language": "assamese",
+     "clip": "clip_assamese_000000.wav",
+     "seconds": 1.317,
+     "audio_s": 4.943
+    },
+    {
+     "model": "zipa_large",
+     "language": "assamese",
+     "clip": "clip_assamese_000001.wav",
+     "seconds": 1.287,
+     "audio_s": 5.11
+    },
+    {
+     "model": "zipa_large",
+     "language": "telugu",
+     "clip": "clip_telugu_000000.wav",
+     "seconds": 0.762,
+     "audio_s": 2.162
+    },
+    {
+     "model": "zipa_large",
+     "language": "telugu",
+     "clip": "clip_telugu_000001.wav",
+     "seconds": 6.862,
+     "audio_s": 37.201
+    }
+   ]
+  }
+ ]
+}

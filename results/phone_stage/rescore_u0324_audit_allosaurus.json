@@ -1,0 +1,4236 @@
+{
+ "model": "allosaurus",
+ "spec_sha256": "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42",
+ "classifier": "src\\inventory_speech\\categorical.py",
+ "classifier_sha256": "4c862bab9d797daa57e4f688d1770c45fe9b4f1e1cdd8eeb1176c11ab172177d",
+ "reason": "U+0324 on a voiced obstruent is breathy per the frozen scoring file; the shared classifier ignored it. Recompute derived fields only.",
+ "files": {
+  "ar_eg": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "6265067e66719ff4602a62880fe31a3986f2474dd565aa884bb30f4f213c6764",
+   "sha256_after": "6265067e66719ff4602a62880fe31a3986f2474dd565aa884bb30f4f213c6764"
+  },
+  "as_in": {
+   "rows": 53,
+   "changed_rows": 18,
+   "sha256_before": "b52c62b92b05a6d0f42625e5faf600725e0157ddaaab18860816681ab0fd51fc",
+   "sha256_after": "d940128e019cc5300579a9c83c443eaab8eab7b1581940dc37084b42c10ecfc7",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\as_in.jsonl"
+  },
+  "bn_in": {
+   "rows": 42,
+   "changed_rows": 15,
+   "sha256_before": "bd5a4cd3de3eef259f701c0017335c2c43ca355d9e5912fcfb2590ae694b081f",
+   "sha256_after": "74bb1f679c0380a6f89e13db9b9aeeb5e4ecc9bbaf708024027e1b6626253463",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\bn_in.jsonl"
+  },
+  "da_dk": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "4c9f1b830905e9e191d36c57e616da3dc93e687b457ec0fbddd8b1e377d3da52",
+   "sha256_after": "4c9f1b830905e9e191d36c57e616da3dc93e687b457ec0fbddd8b1e377d3da52"
+  },
+  "fi_fi": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "6a42833b66b82bc8a054ad975bbfb7d4fc382aba1a041d91d10e43c2b36a3502",
+   "sha256_after": "6a42833b66b82bc8a054ad975bbfb7d4fc382aba1a041d91d10e43c2b36a3502"
+  },
+  "gu_in": {
+   "rows": 48,
+   "changed_rows": 18,
+   "sha256_before": "527c224bc4278f810018c7fc996183148651a5debf7407ea02323dd3dc8312e6",
+   "sha256_after": "ff21f97d74f5f8253ad80bbb1882aa61f789cb3e2f1eaf697aafc03e18977f0e",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\gu_in.jsonl"
+  },
+  "he_il": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "d0f08baaafad6788aa5e5adff0cefb50d4ce246b14ad80cd5902a758197a72a3",
+   "sha256_after": "d0f08baaafad6788aa5e5adff0cefb50d4ce246b14ad80cd5902a758197a72a3"
+  },
+  "hi_in": {
+   "rows": 67,
+   "changed_rows": 39,
+   "sha256_before": "09fcc33dee03d3578bc337c01ae120a3f064245c038e0551335e7fb1da23291d",
+   "sha256_after": "3331c1c0379a0e61197c0754d72dbed41e360ac209a741f35255d15a44ede1f3",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\hi_in.jsonl"
+  },
+  "hu_hu": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "da49f5bde0ebb6cb41ae42976aafef908ec01126f1549afc17d5ea69f255f2b4",
+   "sha256_after": "da49f5bde0ebb6cb41ae42976aafef908ec01126f1549afc17d5ea69f255f2b4"
+  },
+  "hy_am": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "d825d20b4dc2b5b4ac5ff827d7a6587118f7890d696541eb441cf240a49eeb10",
+   "sha256_after": "d825d20b4dc2b5b4ac5ff827d7a6587118f7890d696541eb441cf240a49eeb10"
+  },
+  "id_id": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "730d04ea14c5fbfd2ee74098289c1d4c6205036b118479f12fe99c90d4762dad",
+   "sha256_after": "730d04ea14c5fbfd2ee74098289c1d4c6205036b118479f12fe99c90d4762dad"
+  },
+  "kn_in": {
+   "rows": 27,
+   "changed_rows": 14,
+   "sha256_before": "a270ba754f56eb7ea31c7c3d104777d7c7d7fe85385d63806a5e3da11f546548",
+   "sha256_after": "d079ae543c81c97f1a949bdd79ec33d6ee901b711864dc4fd9f7f8f8de2846d5",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\kn_in.jsonl"
+  },
+  "ml_in": {
+   "rows": 25,
+   "changed_rows": 0,
+   "sha256_before": "413878ab8c4fbe539295c035fbc8770ca920a03c296ebb4f89a627365a3720ec",
+   "sha256_after": "413878ab8c4fbe539295c035fbc8770ca920a03c296ebb4f89a627365a3720ec"
+  },
+  "mr_in": {
+   "rows": 32,
+   "changed_rows": 12,
+   "sha256_before": "f705484364a0e96ec130e6fab7744874db13e3bf30a459f112e1010a16e473ab",
+   "sha256_after": "ab65574ee008ba9863fdba3a79d60362c72bf1ac6aaf5a02d8148ca25157a315",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\mr_in.jsonl"
+  },
+  "nb_no": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "ab0af33ea7cc05a42d7a049614a16fa0bf2d4af1975910da29e984f972677363",
+   "sha256_after": "ab0af33ea7cc05a42d7a049614a16fa0bf2d4af1975910da29e984f972677363"
+  },
+  "ne_np": {
+   "rows": 44,
+   "changed_rows": 16,
+   "sha256_before": "71a9a3f520891618b20c2f337f0316bbfdd2f185e299643caa6386c63f6259a2",
+   "sha256_after": "36822b6b03eccad40cccb0a201d1765084fd842949c2584288e19d06464fdccf",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\ne_np.jsonl"
+  },
+  "or_in": {
+   "rows": 33,
+   "changed_rows": 20,
+   "sha256_before": "cfc1d14c1784bb0f548eab704698a211ea1dde23edb139dd82f9533859aaa2e2",
+   "sha256_after": "9677fded7ec21376e17d609680dd253df3b264177bc85b6127916324f925bcec",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\or_in.jsonl"
+  },
+  "pa_in": {
+   "rows": 64,
+   "changed_rows": 0,
+   "sha256_before": "1d31df7f89a0024400f601b2126aaa9e2243aad4716a49d06eb543d0ef864e9b",
+   "sha256_after": "1d31df7f89a0024400f601b2126aaa9e2243aad4716a49d06eb543d0ef864e9b"
+  },
+  "ru_ru": {
+   "rows": 37,
+   "changed_rows": 0,
+   "sha256_before": "b8c641b4291b3cb8a95dac422975838072711825d437cb3c530f06c66702fcae",
+   "sha256_after": "b8c641b4291b3cb8a95dac422975838072711825d437cb3c530f06c66702fcae"
+  },
+  "sd_in": {
+   "rows": 46,
+   "changed_rows": 15,
+   "sha256_before": "e82fd912bb9f7e807442620f94feb9f1d6ff61cc6273b70e63775846df043aa1",
+   "sha256_after": "0069aaca8e4a5dd4eb98c81ac7579f7c0ad73011756331a59c9fc8f9029652dc",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\sd_in.jsonl"
+  },
+  "sv_se": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "e12d7921706788562331b3f105b475413257739d65ec061b310b838ab790ab7e",
+   "sha256_after": "e12d7921706788562331b3f105b475413257739d65ec061b310b838ab790ab7e"
+  },
+  "ta_in": {
+   "rows": 25,
+   "changed_rows": 0,
+   "sha256_before": "a93153e89a44c04fc872db3b5251d1454ed016022e6192223d56d7e7010bda8f",
+   "sha256_after": "a93153e89a44c04fc872db3b5251d1454ed016022e6192223d56d7e7010bda8f"
+  },
+  "te_in": {
+   "rows": 37,
+   "changed_rows": 15,
+   "sha256_before": "ef3995cdf9e26e97ed30282b99588e5842acf9ccd6b922422969539c7ef93151",
+   "sha256_after": "8547bb816727be622a821f7e3ec6ec332271d5124ec75f5e3777adfefd08e3b8",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\te_in.jsonl"
+  },
+  "th_th": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "8801984437a67ae3f1e6b0d929238104e75bb31cd2d76a7ec0ab205ba7cdeab2",
+   "sha256_after": "8801984437a67ae3f1e6b0d929238104e75bb31cd2d76a7ec0ab205ba7cdeab2"
+  },
+  "tr_tr": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "c3f312637feb1733458d4f36802407419b41f0156a56b89913f85bd54f8fb003",
+   "sha256_after": "c3f312637feb1733458d4f36802407419b41f0156a56b89913f85bd54f8fb003"
+  },
+  "ur_pk": {
+   "rows": 50,
+   "changed_rows": 18,
+   "sha256_before": "4dd7e3fb9e9f2a7ff53142c302219edbe7a648164cf7723a0dcfa53e8c206bce",
+   "sha256_after": "eaa2e245d1d929609172c0727498b716329dad8ab2feba4ac941429692a61cf0",
+   "backup": "work\\phone_runs_prefix\\allosaurus_prerescore\\ur_pk.jsonl"
+  },
+  "vi_vn": {
+   "rows": 50,
+   "changed_rows": 0,
+   "sha256_before": "e17b0ac521a0e469b3fd9ce79167a2297e88334c2649fc35d3f7b3b7ffd1f94c",
+   "sha256_after": "e17b0ac521a0e469b3fd9ce79167a2297e88334c2649fc35d3f7b3b7ffd1f94c"
+  }
+ },
+ "changed_rows": [
+  {
+   "config": "as_in",
+   "clip_id": "b5199bea2e805e80",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.1919,
+     0.202
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "b676f348d4385ae0",
+   "changes": {
+    "PER_edit_distance": [
+     18,
+     19
+    ],
+    "PER": [
+     0.2143,
+     0.2262
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "f62932822eb5657d",
+   "changes": {
+    "RF_substituted": [
+     2,
+     1
+    ],
+    "RF_deleted": [
+     2,
+     3
+    ],
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2289,
+     0.241
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "7590db3a78027aa8",
+   "changes": {
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.2364,
+     0.2455
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "bea3a4011e2e0dfb",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "RF_substituted": [
+     0,
+     2
+    ],
+    "RF_deleted": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "922f136f6515456b",
+   "changes": {
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.2193,
+     0.2281
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "6fc7fa0d2e04ec0c",
+   "changes": {
+    "PER_edit_distance": [
+     27,
+     28
+    ],
+    "PER": [
+     0.2328,
+     0.2414
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "cbfd3aac2c1f662f",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "RF_substituted": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "d04deda59a4a7e44",
+   "changes": {
+    "PER_edit_distance": [
+     24,
+     26
+    ],
+    "PER": [
+     0.2609,
+     0.2826
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "30e7a510437a3b36",
+   "changes": {
+    "PER_edit_distance": [
+     33,
+     35
+    ],
+    "PER": [
+     0.2025,
+     0.2147
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "6fd3533672c56330",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2353,
+     0.2437
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "6ab1c58fc617a797",
+   "changes": {
+    "PER_edit_distance": [
+     25,
+     27
+    ],
+    "PER": [
+     0.2315,
+     0.25
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "b61342f078066e94",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     6,
+     5
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.1111
+    ],
+    "RF_substituted": [
+     4,
+     3
+    ],
+    "RF_deleted": [
+     2,
+     3
+    ],
+    "PER_edit_distance": [
+     40,
+     39
+    ],
+    "PER": [
+     0.2424,
+     0.2364
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "cf3c627a443ff5dd",
+   "changes": {
+    "PER_edit_distance": [
+     15,
+     16
+    ],
+    "PER": [
+     0.1948,
+     0.2078
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "4bf0c3bcce7a1ce8",
+   "changes": {
+    "PER_edit_distance": [
+     17,
+     18
+    ],
+    "PER": [
+     0.2881,
+     0.3051
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "e524d637b2ceaa53",
+   "changes": {
+    "PER_edit_distance": [
+     11,
+     12
+    ],
+    "PER": [
+     0.2,
+     0.2182
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "88c0562104a20bb6",
+   "changes": {
+    "PER_edit_distance": [
+     38,
+     41
+    ],
+    "PER": [
+     0.2468,
+     0.2662
+    ]
+   }
+  },
+  {
+   "config": "as_in",
+   "clip_id": "2d945e9266942811",
+   "changes": {
+    "PER_edit_distance": [
+     11,
+     12
+    ],
+    "PER": [
+     0.1746,
+     0.1905
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "3599e2c8a1606d8f",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     5,
+     4
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.1667
+    ],
+    "PER_edit_distance": [
+     60,
+     62
+    ],
+    "PER": [
+     0.2335,
+     0.2412
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "ccec840b65e2d961",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     3,
+     4
+    ],
+    "RF_accuracy": [
+     0.1667,
+     0.0
+    ],
+    "PER_edit_distance": [
+     33,
+     36
+    ],
+    "PER": [
+     0.1719,
+     0.1875
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "007e8865c3c1c953",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     4,
+     3
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.1111
+    ],
+    "RF_substituted": [
+     7,
+     6
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "PER_edit_distance": [
+     38,
+     37
+    ],
+    "PER": [
+     0.242,
+     0.2357
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "570c4b75be418aef",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2135,
+     0.2247
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "cc8ea4055de4e38f",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     2,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "RF_substituted": [
+     2,
+     4
+    ],
+    "RF_deleted": [
+     6,
+     4
+    ],
+    "PER_edit_distance": [
+     37,
+     38
+    ],
+    "PER": [
+     0.2229,
+     0.2289
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "c0458e397fc0b41c",
+   "changes": {
+    "PER_edit_distance": [
+     32,
+     34
+    ],
+    "PER": [
+     0.1893,
+     0.2012
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "bd760dc589ff42e3",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.2,
+     0.0
+    ],
+    "PER_edit_distance": [
+     21,
+     23
+    ],
+    "PER": [
+     0.2143,
+     0.2347
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "bef5b4ebeb26a7a2",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.1667
+    ],
+    "PER_edit_distance": [
+     34,
+     35
+    ],
+    "PER": [
+     0.2329,
+     0.2397
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "828af7b38f291190",
+   "changes": {
+    "PER_edit_distance": [
+     83,
+     85
+    ],
+    "PER": [
+     0.2814,
+     0.2881
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "1b5836c3d5bd0877",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2295,
+     0.2377
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "7fa406f99bf8f418",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     3,
+     4
+    ],
+    "RF_accuracy": [
+     0.2,
+     0.0
+    ],
+    "PER_edit_distance": [
+     27,
+     28
+    ],
+    "PER": [
+     0.1862,
+     0.1931
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "0dfb75b1783d3a0e",
+   "changes": {
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.2364,
+     0.2455
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "ae07ea298feb65b0",
+   "changes": {
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.2,
+     0.208
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "ac39fbba5cf30003",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     30
+    ],
+    "PER": [
+     0.1783,
+     0.1911
+    ]
+   }
+  },
+  {
+   "config": "bn_in",
+   "clip_id": "8c7d46212aa92f94",
+   "changes": {
+    "PER_edit_distance": [
+     35,
+     37
+    ],
+    "PER": [
+     0.2273,
+     0.2403
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "03c5215669082235",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     31,
+     30
+    ],
+    "PER": [
+     0.2279,
+     0.2206
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "dee8d99dff6a8256",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "PER_edit_distance": [
+     30,
+     31
+    ],
+    "PER": [
+     0.2174,
+     0.2246
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "251526d2899a2e56",
+   "changes": {
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.1791,
+     0.1866
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "64e036d024f0f385",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     42,
+     41
+    ],
+    "PER": [
+     0.2958,
+     0.2887
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "4260b14ba8fdcf9a",
+   "changes": {
+    "PER_edit_distance": [
+     45,
+     46
+    ],
+    "PER": [
+     0.2473,
+     0.2527
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "84a11a73a261c39e",
+   "changes": {
+    "PER_edit_distance": [
+     18,
+     19
+    ],
+    "PER": [
+     0.2466,
+     0.2603
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "efc83b750f73cc4f",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "69c675e7cd7eb213",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.4,
+     0.2
+    ],
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2533,
+     0.2667
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "d8f2e3f6ea1da274",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "PER_edit_distance": [
+     22,
+     24
+    ],
+    "PER": [
+     0.1864,
+     0.2034
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "4c30044b6d34eb0d",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     35,
+     37
+    ],
+    "PER": [
+     0.2011,
+     0.2126
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "b03098d41114f362",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_deleted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.6667
+    ],
+    "PER_edit_distance": [
+     22,
+     23
+    ],
+    "PER": [
+     0.2075,
+     0.217
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "a0c6f51557246395",
+   "changes": {
+    "PER_edit_distance": [
+     45,
+     46
+    ],
+    "PER": [
+     0.232,
+     0.2371
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "6d2f133dc9b23d26",
+   "changes": {
+    "PER_edit_distance": [
+     23,
+     24
+    ],
+    "PER": [
+     0.25,
+     0.2609
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "3abee2581c7a8079",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     25,
+     24
+    ],
+    "PER": [
+     0.2358,
+     0.2264
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "e7e1656bae0e5507",
+   "changes": {
+    "PER_edit_distance": [
+     33,
+     34
+    ],
+    "PER": [
+     0.2245,
+     0.2313
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "78bbdf4d0807c1ac",
+   "changes": {
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.266,
+     0.2766
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "6dfe8ebe8b26b924",
+   "changes": {
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.1972,
+     0.2113
+    ]
+   }
+  },
+  {
+   "config": "gu_in",
+   "clip_id": "6f02402405ce872d",
+   "changes": {
+    "PER_edit_distance": [
+     27,
+     28
+    ],
+    "PER": [
+     0.2195,
+     0.2276
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "3e6d415fe9c7ee5e",
+   "changes": {
+    "PER_edit_distance": [
+     27,
+     28
+    ],
+    "PER": [
+     0.2308,
+     0.2393
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "4e5c108bc98936da",
+   "changes": {
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.2315,
+     0.2407
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "dbe83dbec29cbdab",
+   "changes": {
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_deleted": [
+     0,
+     1
+    ],
+    "PER_edit_distance": [
+     20,
+     21
+    ],
+    "PER": [
+     0.2151,
+     0.2258
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "eee4600b99c97fba",
+   "changes": {
+    "PER_edit_distance": [
+     37,
+     38
+    ],
+    "PER": [
+     0.2357,
+     0.242
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "e81404601bb4c504",
+   "changes": {
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.1927,
+     0.2018
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "a8d34fca7f76c505",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     40,
+     39
+    ],
+    "PER": [
+     0.2326,
+     0.2267
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "731fdaf9ab02de2f",
+   "changes": {
+    "PER_edit_distance": [
+     18,
+     20
+    ],
+    "PER": [
+     0.1714,
+     0.1905
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "3eb19f1c2dbbbd36",
+   "changes": {
+    "PER_edit_distance": [
+     30,
+     35
+    ],
+    "PER": [
+     0.2158,
+     0.2518
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "5e65646002fe8a6a",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.125,
+     0.0
+    ],
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2424,
+     0.2525
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "d9c131de24bed38c",
+   "changes": {
+    "RF_correct": [
+     0,
+     1
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_deleted": [
+     2,
+     0
+    ],
+    "RF_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.2414,
+     0.2586
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "b8528462f6649c63",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     40,
+     41
+    ],
+    "PER": [
+     0.2703,
+     0.277
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "06af65b2851f49eb",
+   "changes": {
+    "PER_edit_distance": [
+     29,
+     30
+    ],
+    "PER": [
+     0.2148,
+     0.2222
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "f2ddd51ac5193e85",
+   "changes": {
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_deleted": [
+     0,
+     1
+    ],
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.1667,
+     0.0
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "eee9638f1b460555",
+   "changes": {
+    "PER_edit_distance": [
+     16,
+     17
+    ],
+    "PER": [
+     0.2319,
+     0.2464
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "8338a38dcf796d9a",
+   "changes": {
+    "PER_edit_distance": [
+     23,
+     25
+    ],
+    "PER": [
+     0.2421,
+     0.2632
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "f44d92a8933d45e1",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.0
+    ],
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.2295,
+     0.2459
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "b5051b71a54b437c",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2088,
+     0.2198
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "91fde66e0b3927f1",
+   "changes": {
+    "PER_edit_distance": [
+     31,
+     33
+    ],
+    "PER": [
+     0.1962,
+     0.2089
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "b4046aca5fdc66c5",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "a8b28681f8c06eea",
+   "changes": {
+    "PER_edit_distance": [
+     31,
+     32
+    ],
+    "PER": [
+     0.2296,
+     0.237
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "0c60952d30e0865a",
+   "changes": {
+    "PER_edit_distance": [
+     22,
+     23
+    ],
+    "PER": [
+     0.2136,
+     0.2233
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "2e7076e05a4489da",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.3333,
+     0.0
+    ],
+    "PER_edit_distance": [
+     17,
+     18
+    ],
+    "PER": [
+     0.1848,
+     0.1957
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "398b60b6c84006fa",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     31
+    ],
+    "PER": [
+     0.2456,
+     0.2719
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "da00b40f7e81c9cb",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2154,
+     0.2231
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "598d562da9904482",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     29,
+     28
+    ],
+    "PER": [
+     0.2101,
+     0.2029
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "b2d519d696655d93",
+   "changes": {
+    "PER_edit_distance": [
+     17,
+     20
+    ],
+    "PER": [
+     0.2,
+     0.2353
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "7523301a9fe8998d",
+   "changes": {
+    "PER_edit_distance": [
+     35,
+     36
+    ],
+    "PER": [
+     0.2349,
+     0.2416
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "305a040a750e4628",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.0
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "317ac38415056fc2",
+   "changes": {
+    "PER_edit_distance": [
+     23,
+     25
+    ],
+    "PER": [
+     0.1667,
+     0.1812
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "cf12d1b2dc6c3185",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2235,
+     0.2353
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "43077a26db3d6397",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     3
+    ],
+    "BR_deleted": [
+     3,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.2
+    ],
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.25
+    ],
+    "PER_edit_distance": [
+     30,
+     33
+    ],
+    "PER": [
+     0.2027,
+     0.223
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "5de84213b2c2bc2c",
+   "changes": {
+    "PER_edit_distance": [
+     36,
+     39
+    ],
+    "PER": [
+     0.1967,
+     0.2131
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "7ff51c1e8c765b63",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2222,
+     0.2302
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "bd79f0cbfb59950d",
+   "changes": {
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2051,
+     0.2137
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "650d4909a85b5045",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     6,
+     4
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     29,
+     27
+    ],
+    "PER": [
+     0.2522,
+     0.2348
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "f31095159259d297",
+   "changes": {
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.1842,
+     0.193
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "f724852b68f60be0",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.25
+    ],
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2243,
+     0.2336
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "a11c81aab37cb24a",
+   "changes": {
+    "PER_edit_distance": [
+     30,
+     31
+    ],
+    "PER": [
+     0.2273,
+     0.2348
+    ]
+   }
+  },
+  {
+   "config": "hi_in",
+   "clip_id": "2e76ee1b907a2e7b",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "58b69d19adef5936",
+   "changes": {
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.2222,
+     0.2308
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "62972edb86e7647b",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "2617ba5cbf393511",
+   "changes": {
+    "PER_edit_distance": [
+     38,
+     39
+    ],
+    "PER": [
+     0.2517,
+     0.2583
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "6dfc233ba2bf07a4",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     45,
+     46
+    ],
+    "PER": [
+     0.2557,
+     0.2614
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "0be7de908ee5ad04",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "RF_substituted": [
+     2,
+     4
+    ],
+    "RF_deleted": [
+     3,
+     1
+    ],
+    "PER_edit_distance": [
+     35,
+     34
+    ],
+    "PER": [
+     0.2035,
+     0.1977
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "9e3f18d62095668a",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "2459eab57aa9d330",
+   "changes": {
+    "PER_edit_distance": [
+     35,
+     36
+    ],
+    "PER": [
+     0.2023,
+     0.2081
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "d5d5047cfd904198",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     1,
+     3
+    ],
+    "RF_deleted": [
+     1,
+     0
+    ],
+    "RF_accuracy": [
+     0.6,
+     0.4
+    ],
+    "PER_edit_distance": [
+     16,
+     17
+    ],
+    "PER": [
+     0.1778,
+     0.1889
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "22bad9b27f6188d2",
+   "changes": {
+    "PER_edit_distance": [
+     15,
+     16
+    ],
+    "PER": [
+     0.2381,
+     0.254
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "bdd5da67c89061d0",
+   "changes": {
+    "PER_edit_distance": [
+     46,
+     48
+    ],
+    "PER": [
+     0.2233,
+     0.233
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "6438f8aff4648a00",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "d9f06542c8322c6c",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     30
+    ],
+    "PER": [
+     0.1795,
+     0.1923
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "d4267abf371b33c9",
+   "changes": {
+    "RF_substituted": [
+     7,
+     5
+    ],
+    "RF_deleted": [
+     2,
+     4
+    ],
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.2155,
+     0.2241
+    ]
+   }
+  },
+  {
+   "config": "kn_in",
+   "clip_id": "210f4043fb43fc3f",
+   "changes": {
+    "PER_edit_distance": [
+     31,
+     32
+    ],
+    "PER": [
+     0.1722,
+     0.1778
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "0504f57c5a478e79",
+   "changes": {
+    "RF_correct": [
+     5,
+     4
+    ],
+    "RF_substituted": [
+     5,
+     6
+    ],
+    "RF_accuracy": [
+     0.4167,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     42,
+     44
+    ],
+    "PER": [
+     0.2295,
+     0.2404
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "3720b7f4562dc118",
+   "changes": {
+    "PER_edit_distance": [
+     42,
+     43
+    ],
+    "PER": [
+     0.2642,
+     0.2704
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "618779519ab94071",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2043,
+     0.2151
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "7fc827d0dcbb70e6",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     4,
+     5
+    ],
+    "RF_accuracy": [
+     0.375,
+     0.25
+    ],
+    "PER_edit_distance": [
+     38,
+     39
+    ],
+    "PER": [
+     0.2923,
+     0.3
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "6481fd86ef3a0cbe",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ],
+    "RF_substituted": [
+     5,
+     4
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "PER_edit_distance": [
+     32,
+     34
+    ],
+    "PER": [
+     0.2963,
+     0.3148
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "1c22d8e106bfc237",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.6,
+     0.4
+    ],
+    "PER_edit_distance": [
+     31,
+     33
+    ],
+    "PER": [
+     0.2605,
+     0.2773
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "59e0f573113d5b94",
+   "changes": {
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_deleted": [
+     0,
+     1
+    ],
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     0,
+     2
+    ],
+    "RF_deleted": [
+     3,
+     2
+    ],
+    "RF_accuracy": [
+     0.4,
+     0.2
+    ],
+    "PER_edit_distance": [
+     39,
+     41
+    ],
+    "PER": [
+     0.2806,
+     0.295
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "1e34571d37f0d6f8",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     0.75,
+     0.5
+    ],
+    "PER_edit_distance": [
+     24,
+     26
+    ],
+    "PER": [
+     0.2727,
+     0.2955
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "4a17ef5dd6ac4d8d",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     20,
+     19
+    ],
+    "PER": [
+     0.2941,
+     0.2794
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "ed8a8c7928eeceb3",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.25
+    ],
+    "PER_edit_distance": [
+     22,
+     23
+    ],
+    "PER": [
+     0.2588,
+     0.2706
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "808b8a25b6c251ce",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     56,
+     60
+    ],
+    "PER": [
+     0.2617,
+     0.2804
+    ]
+   }
+  },
+  {
+   "config": "mr_in",
+   "clip_id": "b07be787dc5ff227",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "bb4c44b64a2e48df",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     6,
+     7
+    ],
+    "RF_accuracy": [
+     0.1429,
+     0.0
+    ],
+    "PER_edit_distance": [
+     42,
+     45
+    ],
+    "PER": [
+     0.2545,
+     0.2727
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "edff82aee0d188cf",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     22,
+     21
+    ],
+    "PER": [
+     0.1864,
+     0.178
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "344692bf008e2ee9",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     5,
+     4
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.1667
+    ],
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2373,
+     0.2458
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "3595713823e26e4f",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.3333
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "1f95d0a7391dc20c",
+   "changes": {
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_deleted": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "f868ccdcbe62ed19",
+   "changes": {
+    "PER_edit_distance": [
+     50,
+     51
+    ],
+    "PER": [
+     0.2924,
+     0.2982
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "45fc94ed3fefb424",
+   "changes": {
+    "RF_substituted": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "PER_edit_distance": [
+     37,
+     39
+    ],
+    "PER": [
+     0.245,
+     0.2583
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "c611e8178f74262a",
+   "changes": {
+    "PER_edit_distance": [
+     18,
+     19
+    ],
+    "PER": [
+     0.2143,
+     0.2262
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "a89db89118529f94",
+   "changes": {
+    "PER_edit_distance": [
+     22,
+     24
+    ],
+    "PER": [
+     0.2558,
+     0.2791
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "27f0b13ea2c13bbb",
+   "changes": {
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.1818,
+     0.1894
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "2096f70dd23cccad",
+   "changes": {
+    "PER_edit_distance": [
+     31,
+     32
+    ],
+    "PER": [
+     0.2279,
+     0.2353
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "a06e666fc2393569",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_deleted": [
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "01d72b17ae2d0c20",
+   "changes": {
+    "PER_edit_distance": [
+     7,
+     8
+    ],
+    "PER": [
+     0.14,
+     0.16
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "c9893fb9dd0c4bb7",
+   "changes": {
+    "PER_edit_distance": [
+     33,
+     35
+    ],
+    "PER": [
+     0.1701,
+     0.1804
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "e4b9800faf45b727",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.25,
+     0.0
+    ],
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.209,
+     0.2164
+    ]
+   }
+  },
+  {
+   "config": "ne_np",
+   "clip_id": "da54f39c0018959d",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     2,
+     4
+    ],
+    "RF_accuracy": [
+     0.25,
+     0.0
+    ],
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.2308,
+     0.2418
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "df2faca65fe0de95",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.6667
+    ],
+    "PER_edit_distance": [
+     31,
+     32
+    ],
+    "PER": [
+     0.2246,
+     0.2319
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "ddd143125f911366",
+   "changes": {
+    "BR_correct": [
+     0,
+     4
+    ],
+    "BR_substituted": [
+     6,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.3,
+     0.2
+    ],
+    "PER_edit_distance": [
+     37,
+     38
+    ],
+    "PER": [
+     0.2327,
+     0.239
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "68d6d0b9a9642051",
+   "changes": {
+    "PER_edit_distance": [
+     30,
+     31
+    ],
+    "PER": [
+     0.283,
+     0.2925
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "e764167845549cca",
+   "changes": {
+    "PER_edit_distance": [
+     35,
+     36
+    ],
+    "PER": [
+     0.216,
+     0.2222
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "b702b84df4effadd",
+   "changes": {
+    "PER_edit_distance": [
+     29,
+     30
+    ],
+    "PER": [
+     0.2458,
+     0.2542
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "bfdf4bd19f7ef83b",
+   "changes": {
+    "RF_substituted": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     4,
+     5
+    ],
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.2838,
+     0.2973
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "74c443e3341da347",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     4,
+     3
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "197071ec8f860f53",
+   "changes": {
+    "BR_correct": [
+     0,
+     4
+    ],
+    "BR_substituted": [
+     5,
+     2
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.6667
+    ],
+    "RF_correct": [
+     4,
+     3
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.375
+    ],
+    "PER_edit_distance": [
+     44,
+     47
+    ],
+    "PER": [
+     0.3056,
+     0.3264
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "28cea490bc855c85",
+   "changes": {
+    "PER_edit_distance": [
+     32,
+     33
+    ],
+    "PER": [
+     0.2238,
+     0.2308
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "e6e50ec95668fb5e",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     3,
+     4
+    ],
+    "RF_accuracy": [
+     0.4,
+     0.2
+    ],
+    "PER_edit_distance": [
+     20,
+     22
+    ],
+    "PER": [
+     0.2469,
+     0.2716
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "2a5710392abf3119",
+   "changes": {
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.2321,
+     0.2411
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "db816a5da9ddc6c1",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_deleted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.375,
+     0.25
+    ],
+    "PER_edit_distance": [
+     40,
+     41
+    ],
+    "PER": [
+     0.2094,
+     0.2147
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "9451db962ea92b37",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     2,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "a6743944cd1a092d",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     33,
+     32
+    ],
+    "PER": [
+     0.2946,
+     0.2857
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "feffc7cb1cbaf593",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2264,
+     0.2358
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "0a8aede6be36b694",
+   "changes": {
+    "PER_edit_distance": [
+     27,
+     29
+    ],
+    "PER": [
+     0.1753,
+     0.1883
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "f67aa87122cd61c5",
+   "changes": {
+    "BR_substituted": [
+     1,
+     2
+    ],
+    "BR_deleted": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     2,
+     0
+    ],
+    "RF_deleted": [
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "743b0a298e30d8de",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     3,
+     4
+    ],
+    "RF_accuracy": [
+     0.3333,
+     0.1667
+    ],
+    "PER_edit_distance": [
+     35,
+     37
+    ],
+    "PER": [
+     0.2612,
+     0.2761
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "375d94fcf7ecc8b4",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ],
+    "PER_edit_distance": [
+     27,
+     26
+    ],
+    "PER": [
+     0.216,
+     0.208
+    ]
+   }
+  },
+  {
+   "config": "or_in",
+   "clip_id": "79cfafe5b0198ad9",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     3,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.6667
+    ],
+    "PER_edit_distance": [
+     25,
+     24
+    ],
+    "PER": [
+     0.2525,
+     0.2424
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "6c32fc2700519ef0",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.0
+    ],
+    "PER_edit_distance": [
+     16,
+     17
+    ],
+    "PER": [
+     0.2424,
+     0.2576
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "680e0f91119d905f",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     5,
+     6
+    ],
+    "RF_accuracy": [
+     0.25,
+     0.125
+    ],
+    "PER_edit_distance": [
+     35,
+     37
+    ],
+    "PER": [
+     0.2333,
+     0.2467
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "3ff6996b3f2003b7",
+   "changes": {
+    "PER_edit_distance": [
+     24,
+     26
+    ],
+    "PER": [
+     0.2553,
+     0.2766
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "0c5ab780d931517b",
+   "changes": {
+    "PER_edit_distance": [
+     39,
+     40
+    ],
+    "PER": [
+     0.2294,
+     0.2353
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "33deba7cf948384f",
+   "changes": {
+    "PER_edit_distance": [
+     36,
+     38
+    ],
+    "PER": [
+     0.2308,
+     0.2436
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "12af46a797c8f5b4",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.3333,
+     0.0
+    ],
+    "PER_edit_distance": [
+     30,
+     31
+    ],
+    "PER": [
+     0.2083,
+     0.2153
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "1d26e0f988b022cf",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.6667
+    ],
+    "PER_edit_distance": [
+     18,
+     19
+    ],
+    "PER": [
+     0.2571,
+     0.2714
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "8c1d08e1d2544b32",
+   "changes": {
+    "RF_correct": [
+     2,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.0
+    ],
+    "PER_edit_distance": [
+     22,
+     23
+    ],
+    "PER": [
+     0.2178,
+     0.2277
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "6ce0d0a9ed3c7999",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.2442,
+     0.2558
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "f3822c91f5adc731",
+   "changes": {
+    "BR_correct": [
+     0,
+     2
+    ],
+    "BR_substituted": [
+     3,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.6667
+    ],
+    "PER_edit_distance": [
+     26,
+     24
+    ],
+    "PER": [
+     0.2385,
+     0.2202
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "2fe0731938ddd8e6",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     3,
+     2
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.25
+    ],
+    "PER_edit_distance": [
+     39,
+     38
+    ],
+    "PER": [
+     0.2203,
+     0.2147
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "7c5a3445c52f67bf",
+   "changes": {
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.1818,
+     0.1948
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "1409a754df1c1fa9",
+   "changes": {
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.2456,
+     0.2632
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "9a1c7e3d1c426e71",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     2,
+     1
+    ],
+    "BR_accuracy": [
+     0.0,
+     0.5
+    ],
+    "PER_edit_distance": [
+     31,
+     30
+    ],
+    "PER": [
+     0.2067,
+     0.2
+    ]
+   }
+  },
+  {
+   "config": "sd_in",
+   "clip_id": "28ee7c5c0fb501cb",
+   "changes": {
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.2385,
+     0.2477
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "9e0dfaf4ef00f240",
+   "changes": {
+    "PER_edit_distance": [
+     29,
+     33
+    ],
+    "PER": [
+     0.2132,
+     0.2426
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "d3457601a58a9f8c",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.2065,
+     0.2174
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "2459c6985751b017",
+   "changes": {
+    "PER_edit_distance": [
+     19,
+     20
+    ],
+    "PER": [
+     0.125,
+     0.1316
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "7dcc47a18a9eee46",
+   "changes": {
+    "BR_substituted": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     2,
+     1
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "PER_edit_distance": [
+     26,
+     31
+    ],
+    "PER": [
+     0.1793,
+     0.2138
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "eb2f12ebf56e01f4",
+   "changes": {
+    "RF_correct": [
+     3,
+     2
+    ],
+    "RF_substituted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     30,
+     33
+    ],
+    "PER": [
+     0.1961,
+     0.2157
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "c83ecaa680e87bd5",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_substituted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.197,
+     0.2045
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "01d78fce8efcb4f6",
+   "changes": {
+    "PER_edit_distance": [
+     34,
+     35
+    ],
+    "PER": [
+     0.2576,
+     0.2652
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "d35dd2fb9f855398",
+   "changes": {
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.1972,
+     0.2113
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "40bcc88728af2b27",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     3,
+     6
+    ],
+    "RF_deleted": [
+     2,
+     0
+    ],
+    "RF_accuracy": [
+     0.1667,
+     0.0
+    ],
+    "PER_edit_distance": [
+     25,
+     26
+    ],
+    "PER": [
+     0.1667,
+     0.1733
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "edcae76d515f1c5b",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     2,
+     3
+    ],
+    "RF_accuracy": [
+     0.2857,
+     0.1429
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "716cea641decac90",
+   "changes": {
+    "PER_edit_distance": [
+     29,
+     30
+    ],
+    "PER": [
+     0.2214,
+     0.229
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "0e696da71e6a4072",
+   "changes": {
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_deleted": [
+     1,
+     0
+    ],
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.2059,
+     0.2132
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "a99d643bc9cfee0f",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     4,
+     5
+    ],
+    "RF_accuracy": [
+     0.125,
+     0.0
+    ],
+    "PER_edit_distance": [
+     26,
+     27
+    ],
+    "PER": [
+     0.197,
+     0.2045
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "5d6755f70525833a",
+   "changes": {
+    "PER_edit_distance": [
+     35,
+     36
+    ],
+    "PER": [
+     0.2,
+     0.2057
+    ]
+   }
+  },
+  {
+   "config": "te_in",
+   "clip_id": "b0dce737f0503448",
+   "changes": {
+    "BR_substituted": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "RF_correct": [
+     0,
+     1
+    ],
+    "RF_deleted": [
+     2,
+     1
+    ],
+    "RF_accuracy": [
+     0.0,
+     0.3333
+    ],
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.1892,
+     0.1982
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "104bc884cebe1839",
+   "changes": {
+    "RF_substituted": [
+     2,
+     1
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "PER_edit_distance": [
+     20,
+     21
+    ],
+    "PER": [
+     0.2,
+     0.21
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "0ad9e5e88799eb62",
+   "changes": {
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.2,
+     0.2095
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "0841669f44062506",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.0
+    ],
+    "PER_edit_distance": [
+     14,
+     15
+    ],
+    "PER": [
+     0.1944,
+     0.2083
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "971a3d5afd121927",
+   "changes": {
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_deleted": [
+     1,
+     0
+    ],
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2286,
+     0.2381
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "068ac2acebfbea47",
+   "changes": {
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.253,
+     0.2651
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "56f85ddb97f8769d",
+   "changes": {
+    "PER_edit_distance": [
+     21,
+     22
+    ],
+    "PER": [
+     0.1963,
+     0.2056
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "9f4a3e41005d9e53",
+   "changes": {
+    "PER_edit_distance": [
+     15,
+     16
+    ],
+    "PER": [
+     0.2143,
+     0.2286
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "1475c5891018979c",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "PER_edit_distance": [
+     14,
+     13
+    ],
+    "PER": [
+     0.2593,
+     0.2407
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "ef3377279ede8a16",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     1.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "f559686359db0319",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     3,
+     4
+    ],
+    "RF_accuracy": [
+     0.25,
+     0.0
+    ],
+    "PER_edit_distance": [
+     39,
+     41
+    ],
+    "PER": [
+     0.2468,
+     0.2595
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "2b0acc061d731723",
+   "changes": {
+    "PER_edit_distance": [
+     28,
+     29
+    ],
+    "PER": [
+     0.1854,
+     0.1921
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "d029fdac12fbf8bb",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.3333,
+     0.0
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "e94ba0ff9c27d87f",
+   "changes": {
+    "PER_edit_distance": [
+     22,
+     23
+    ],
+    "PER": [
+     0.1818,
+     0.1901
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "bf3852e632b9623f",
+   "changes": {
+    "PER_edit_distance": [
+     29,
+     31
+    ],
+    "PER": [
+     0.299,
+     0.3196
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "10cf89af298adfdd",
+   "changes": {
+    "BR_correct": [
+     0,
+     1
+    ],
+    "BR_deleted": [
+     1,
+     0
+    ],
+    "BR_accuracy": [
+     0.0,
+     1.0
+    ],
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_deleted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.0
+    ],
+    "PER_edit_distance": [
+     45,
+     46
+    ],
+    "PER": [
+     0.3041,
+     0.3108
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "faa6b6d418d14b33",
+   "changes": {
+    "PER_edit_distance": [
+     32,
+     33
+    ],
+    "PER": [
+     0.1988,
+     0.205
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "832350b9ad59b429",
+   "changes": {
+    "RF_correct": [
+     1,
+     0
+    ],
+    "RF_substituted": [
+     1,
+     2
+    ],
+    "RF_accuracy": [
+     0.5,
+     0.0
+    ],
+    "PER_edit_distance": [
+     15,
+     16
+    ],
+    "PER": [
+     0.1974,
+     0.2105
+    ]
+   }
+  },
+  {
+   "config": "ur_pk",
+   "clip_id": "c599fa6d78ca4114",
+   "changes": {
+    "RF_correct": [
+     2,
+     1
+    ],
+    "RF_substituted": [
+     0,
+     1
+    ],
+    "RF_accuracy": [
+     0.4,
+     0.2
+    ],
+    "PER_edit_distance": [
+     24,
+     25
+    ],
+    "PER": [
+     0.2526,
+     0.2632
+    ]
+   }
+  }
+ ],
+ "field_change_counts": {
+  "PER_edit_distance": 180,
+  "PER": 180,
+  "RF_substituted": 48,
+  "RF_deleted": 39,
+  "BR_correct": 50,
+  "BR_deleted": 25,
+  "BR_accuracy": 50,
+  "BR_substituted": 44,
+  "RF_correct": 47,
+  "RF_accuracy": 47
+ }
+}

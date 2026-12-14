@@ -1,0 +1,12 @@
+{
+ "config": "id_id",
+ "manifest": "manifests\\phone\\id_id.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5976,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 37.82,
+ "wall_seconds": 140.8,
+ "parquet_deleted": true
+}

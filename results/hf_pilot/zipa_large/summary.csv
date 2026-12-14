@@ -1,0 +1,5 @@
+language_key,model,target,n_clips,n_reference_tokens,correct,substituted,deleted,category_accuracy,note
+assamese,zipa_large,BR,2,0,0,0,0,,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+assamese,zipa_large,RF,2,2,0,2,0,0.0,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+telugu,zipa_large,BR,2,4,0,4,0,0.0,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+telugu,zipa_large,RF,2,16,16,0,0,1.0,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.

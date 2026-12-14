@@ -1,0 +1,27 @@
+{
+ "note": "three correlations; report all three and do not select the significant one",
+ "overall_inventory": {
+  "x": "phoible_inventory_size",
+  "y": "per",
+  "rho": -0.1004,
+  "p": 0.618462,
+  "n_languages": 27,
+  "confirmatory": true
+ },
+ "retroflex": {
+  "x": "phoible_retroflex_phones",
+  "y": "rf_accuracy",
+  "rho": 0.4441,
+  "p": 0.0972369,
+  "n_languages": 15,
+  "confirmatory": false
+ },
+ "breathy": {
+  "x": "phoible_breathy_phones",
+  "y": "br_accuracy",
+  "rho": 0.2952,
+  "p": 0.351544,
+  "n_languages": 12,
+  "confirmatory": false
+ }
+}

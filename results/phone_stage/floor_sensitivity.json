@@ -1,0 +1,93 @@
+{
+ "note": "Re-analysis of frozen summaries; floor 25 was pre-registered in configs/phone_stage_analysis.json before test decode. Floors 10/50 are sensitivity only.",
+ "models": {
+  "zipa_large": {
+   "10": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.7529,
+    "retroflex_p": 0.0012,
+    "breathy_n": 12,
+    "breathy_rho": 0.0,
+    "breathy_p": 1.0,
+    "scopeA_languages": 11,
+    "scopeA_br_tokens": 835,
+    "scopeA_br_correct": 1,
+    "scopeA_recall": 0.0012,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,sd_in,te_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   },
+   "25": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.7529,
+    "retroflex_p": 0.0012,
+    "breathy_n": 12,
+    "breathy_rho": 0.0,
+    "breathy_p": 1.0,
+    "scopeA_languages": 11,
+    "scopeA_br_tokens": 835,
+    "scopeA_br_correct": 1,
+    "scopeA_recall": 0.0012,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,sd_in,te_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   },
+   "50": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.7529,
+    "retroflex_p": 0.0012,
+    "breathy_n": 8,
+    "breathy_rho": -0.083,
+    "breathy_p": 0.8451,
+    "scopeA_languages": 8,
+    "scopeA_br_tokens": 724,
+    "scopeA_br_correct": 1,
+    "scopeA_recall": 0.0014,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,mr_in,ne_np,or_in,pa_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   }
+  },
+  "allosaurus": {
+   "10": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.4441,
+    "retroflex_p": 0.0972,
+    "breathy_n": 12,
+    "breathy_rho": 0.2952,
+    "breathy_p": 0.3515,
+    "scopeA_languages": 11,
+    "scopeA_br_tokens": 835,
+    "scopeA_br_correct": 56,
+    "scopeA_recall": 0.0671,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,sd_in,te_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   },
+   "25": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.4441,
+    "retroflex_p": 0.0972,
+    "breathy_n": 12,
+    "breathy_rho": 0.2952,
+    "breathy_p": 0.3515,
+    "scopeA_languages": 11,
+    "scopeA_br_tokens": 835,
+    "scopeA_br_correct": 56,
+    "scopeA_recall": 0.0671,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,sd_in,te_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   },
+   "50": {
+    "retroflex_n": 15,
+    "retroflex_rho": 0.4441,
+    "retroflex_p": 0.0972,
+    "breathy_n": 8,
+    "breathy_rho": 0.2994,
+    "breathy_p": 0.4713,
+    "scopeA_languages": 8,
+    "scopeA_br_tokens": 724,
+    "scopeA_br_correct": 50,
+    "scopeA_recall": 0.0691,
+    "breathy_languages": "as_in,bn_in,gu_in,hi_in,mr_in,ne_np,or_in,pa_in",
+    "retroflex_languages": "as_in,bn_in,gu_in,hi_in,kn_in,ml_in,mr_in,ne_np,or_in,pa_in,ru_ru,sd_in,ta_in,te_in,ur_pk"
+   }
+  }
+ }
+}

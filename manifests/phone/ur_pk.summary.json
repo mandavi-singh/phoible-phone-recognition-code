@@ -1,0 +1,12 @@
+{
+ "config": "ur_pk",
+ "manifest": "manifests\\phone\\ur_pk.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5675,
+ "n_retroflex_total": 99,
+ "n_breathy_total": 21,
+ "audio_mb": 30.61,
+ "wall_seconds": 69.8,
+ "parquet_deleted": true
+}

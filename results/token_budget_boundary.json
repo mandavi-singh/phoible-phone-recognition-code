@@ -1,0 +1,167 @@
+{
+  "model_id": "openai/whisper-tiny",
+  "transformers": "5.15.0",
+  "raw_transcription": "When you call someone who is thousands of miles away, you are using a satellite.",
+  "cases": [
+    {
+      "case": "cap17",
+      "path": "direct",
+      "effective_max_new_tokens": 17,
+      "n_prefix": 4,
+      "n_total": 21,
+      "n_new": 17,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": true,
+      "trailing_eos_id": false,
+      "n_text_tokens_verified": null,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": false,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite."
+      ]
+    },
+    {
+      "case": "cap18",
+      "path": "direct",
+      "effective_max_new_tokens": 18,
+      "n_prefix": 4,
+      "n_total": 22,
+      "n_new": 18,
+      "eos_positions": [
+        21
+      ],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": true,
+      "trailing_eos_id": true,
+      "n_text_tokens_verified": 17,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": true,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite.<|endoftext|>"
+      ]
+    },
+    {
+      "case": "cap19",
+      "path": "direct",
+      "effective_max_new_tokens": 19,
+      "n_prefix": 4,
+      "n_total": 22,
+      "n_new": 18,
+      "eos_positions": [
+        21
+      ],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": true,
+      "trailing_eos_id": true,
+      "n_text_tokens_verified": 17,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": true,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite.<|endoftext|>"
+      ]
+    },
+    {
+      "case": "cap17",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "17",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 17,
+      "n_new": 17,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": false,
+      "trailing_eos_id": false,
+      "n_text_tokens_verified": null,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": false,
+      "text": " When you call someone who is thousands of miles away, you're using a satellite."
+    },
+    {
+      "case": "cap18",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "18",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 17,
+      "n_new": 17,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": false,
+      "trailing_eos_id": false,
+      "n_text_tokens_verified": null,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": false,
+      "text": " When you call someone who is thousands of miles away, you're using a satellite."
+    },
+    {
+      "case": "cap19",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "19",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 17,
+      "n_new": 17,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "exact_prompt_ids": false,
+      "trailing_eos_id": false,
+      "n_text_tokens_verified": null,
+      "special_tokens_inside_text": [],
+      "token_partition_verified": false,
+      "text": " When you call someone who is thousands of miles away, you're using a satellite."
+    }
+  ]
+}

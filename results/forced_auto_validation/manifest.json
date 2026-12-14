@@ -1,0 +1,81 @@
+{
+  "model_id": "openai/whisper-tiny",
+  "transformers_version": "5.15.0",
+  "torch_version": "2.10.0+cpu",
+  "seed": 42,
+  "clips_requested_per_language": 20,
+  "forced_decoder_ids": "[[1, None], [2, 50359]]",
+  "max_length_default": 448,
+  "max_new_tokens": "not overridden; max_length default used",
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "return_timestamps": false
+  },
+  "selection": "FLEURS validation, stable seed:language:dataset-id clip hash; >30s excluded before inference",
+  "languages": {
+    "kannada": {
+      "validation_n": 368,
+      "clips_evaluated": 20
+    },
+    "tamil": {
+      "validation_n": 377,
+      "clips_evaluated": 20
+    }
+  },
+  "forced_vs_auto": {
+    "kannada": {
+      "forced_wrong": 20,
+      "auto_wrong": 20,
+      "forced_wrong_auto_wrongscript": 20,
+      "forced_wilson": [
+        0.8388698745050667,
+        1.0
+      ],
+      "auto_wilson": [
+        0.8388698745050667,
+        1.0
+      ],
+      "auto_detected_language": {
+        "ml": 1,
+        "kn": 13,
+        "te": 2,
+        "si": 3,
+        "mr": 1
+      }
+    },
+    "tamil": {
+      "forced_wrong": 0,
+      "auto_wrong": 9,
+      "forced_correct_auto_correctscript": 11,
+      "forced_correct_auto_wrongscript": 9,
+      "forced_wilson": [
+        -1.3877787807814457e-17,
+        0.16113012549493322
+      ],
+      "auto_wilson": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "auto_detected_language": {
+        "ta": 11,
+        "ml": 6,
+        "bn": 1,
+        "si": 2
+      }
+    }
+  },
+  "direct_vs_pipeline_text_equality": {
+    "kannada": {
+      "raw_text_equal": 20,
+      "trimmed_text_equal": 20
+    },
+    "tamil": {
+      "raw_text_equal": 20,
+      "trimmed_text_equal": 20
+    }
+  },
+  "selection_version": "v1_sentence_id_hash",
+  "status": "superseded_duplicate_sentences",
+  "provenance_note": "Selection hashed the FLEURS sentence id, so the 20 slots contained only 8 unique sentences (speakers share sentence ids). CIs from this run are not valid as n=20."
+}

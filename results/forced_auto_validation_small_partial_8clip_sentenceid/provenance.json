@@ -1,0 +1,14 @@
+{
+  "directory": "results\\forced_auto_validation_small_partial_8clip_sentenceid",
+  "selection_version": "v1_sentence_id_hash",
+  "status": "superseded_duplicate_sentences",
+  "note": "Partial 8-unique-sentence run from the sentence-id selection; preserved as provenance, superseded by the v2 unique-clip run.",
+  "files": [
+    "kannada_rows.jsonl",
+    "tamil_rows.jsonl",
+    "kannada_per_clip.csv",
+    "tamil_per_clip.csv",
+    "per_clip.csv",
+    "manifest.json"
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "flag_config": {
+    "path": "configs\\loop_flags.json",
+    "sha256": "93e5085c3cae31ce7767b5160d0802aa2bfc9f851dac013fbdbdd431b8f98088",
+    "created_utc": "2026-12-05T07:37:01Z"
+  },
+  "ci_config": {
+    "path": "configs\\validation_ci.json",
+    "sha256": "cec5468625c6267c42e675b859d48f7df58e0ec5333a3a6c720d7cc19c3894b3",
+    "created_utc": "2026-12-05T08:10:00Z",
+    "primary": "sentence_cluster_bootstrap",
+    "secondary": "sentence_level_wilson"
+  },
+  "runs": {
+    "small": {
+      "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+      "languages": {
+        "kannada": {
+          "forced": {
+            "n": 20,
+            "n_sentences": 20,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 20,
+            "cap_hit_share": 1.0,
+            "cap_hit_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "periodic_loop": 20,
+            "periodic_loop_share": 1.0,
+            "periodic_loop_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 444.0,
+            "median_condition_seconds": 46.0
+          },
+          "auto": {
+            "n": 20,
+            "n_sentences": 20,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 20,
+            "cap_hit_share": 1.0,
+            "cap_hit_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "periodic_loop": 20,
+            "periodic_loop_share": 1.0,
+            "periodic_loop_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 444.0,
+            "median_condition_seconds": 47.8
+          },
+          "paired_script_cells": {
+            "forced_correct_auto_correctscript": 20
+          },
+          "auto_detected_language": {
+            "kn": 20
+          },
+          "equality_audit": {
+            "n_audited": 5,
+            "raw_equal": 5,
+            "trimmed_equal": 5
+          },
+          "manifest_language": {
+            "validation_records": 368,
+            "validation_unique_clips": 368,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 2,
+            "validation_eligible": 366,
+            "clips_selected": 20,
+            "exclusion_rate": 0.0054,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+            "equal_sentence_ids_in_selection": 20,
+            "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+            "equality_audit_clips": 0,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        },
+        "tamil": {
+          "forced": {
+            "n": 20,
+            "n_sentences": 19,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.1682
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 0,
+            "cap_hit_share": 0.0,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "periodic_loop": 0,
+            "periodic_loop_share": 0.0,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "ambiguous_periodic": 2,
+            "ambiguous_examples": [
+              {
+                "clip": "9c78dbb536f2dbf1",
+                "fleurs_id": 1548,
+                "periodic_mass": 0.147,
+                "compression_ratio": 2.05,
+                "n_sequence_tokens": 97,
+                "text_head": " வாயிரக்கணக்கான மையில்கள் தலைவில் ஒருவரை நீங்கள் அழைக்கும்போது நீங்கள் ஒரு சேர்க்கைக் கோலை உபயோகிக்கிறீர்கள்."
+              },
+              {
+                "clip": "c009f97ba2ae5f0f",
+                "fleurs_id": 1577,
+                "periodic_mass": 0.163,
+                "compression_ratio": null,
+                "n_sequence_tokens": 43,
+                "text_head": " அது எனக்குப் புரியவில்லை, அது நியாயமானதாக இல்லை."
+              }
+            ],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 137.5,
+            "median_condition_seconds": 15.5
+          },
+          "auto": {
+            "n": 20,
+            "n_sentences": 19,
+            "sentence_level_wrong": 2,
+            "sentence_level_share": 0.1053,
+            "sentence_level_wilson": [
+              0.0294,
+              0.3139
+            ],
+            "wrong_script": 2,
+            "wrong_script_share": 0.1,
+            "wrong_script_wilson": [
+              0.0279,
+              0.301
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.25
+            ],
+            "cap_hit": 1,
+            "cap_hit_share": 0.05,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.1579
+            ],
+            "periodic_loop": 1,
+            "periodic_loop_share": 0.05,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.1579
+            ],
+            "ambiguous_periodic": 2,
+            "ambiguous_examples": [
+              {
+                "clip": "9c78dbb536f2dbf1",
+                "fleurs_id": 1548,
+                "periodic_mass": 0.147,
+                "compression_ratio": 2.05,
+                "n_sequence_tokens": 97,
+                "text_head": " வாயிரக்கணக்கான மையில்கள் தலைவில் ஒருவரை நீங்கள் அழைக்கும்போது நீங்கள் ஒரு சேர்க்கைக் கோலை உபயோகிக்கிறீர்கள்."
+              },
+              {
+                "clip": "c009f97ba2ae5f0f",
+                "fleurs_id": 1577,
+                "periodic_mass": 0.163,
+                "compression_ratio": null,
+                "n_sequence_tokens": 43,
+                "text_head": " அது எனக்குப் புரியவில்லை, அது நியாயமானதாக இல்லை."
+              }
+            ],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 143.0,
+            "median_condition_seconds": 22.1
+          },
+          "paired_script_cells": {
+            "forced_correct_auto_correctscript": 18,
+            "forced_correct_auto_wrongscript": 2
+          },
+          "auto_detected_language": {
+            "ta": 18,
+            "ml": 2
+          },
+          "equality_audit": {
+            "n_audited": 0,
+            "raw_equal": 0,
+            "trimmed_equal": 0
+          },
+          "manifest_language": {
+            "validation_records": 377,
+            "validation_unique_clips": 377,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 3,
+            "validation_eligible": 374,
+            "clips_selected": 20,
+            "exclusion_rate": 0.008,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+            "equal_sentence_ids_in_selection": 19,
+            "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+            "equality_audit_clips": 0,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        }
+      }
+    },
+    "tiny_v2": {
+      "model_id": "openai/whisper-tiny",
+      "languages": {
+        "kannada": {
+          "forced": {
+            "n": 20,
+            "n_sentences": 20,
+            "sentence_level_wrong": 20,
+            "sentence_level_share": 1.0,
+            "sentence_level_wilson": [
+              0.8389,
+              1.0
+            ],
+            "wrong_script": 20,
+            "wrong_script_share": 1.0,
+            "wrong_script_wilson": [
+              0.8389,
+              1.0
+            ],
+            "wrong_script_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "cap_hit": 0,
+            "cap_hit_share": 0.0,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "periodic_loop": 0,
+            "periodic_loop_share": 0.0,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "ambiguous_periodic": 4,
+            "ambiguous_examples": [
+              {
+                "clip": "d73ad9cdb21dd5d6",
+                "fleurs_id": 1647,
+                "periodic_mass": 0.198,
+                "compression_ratio": 1.49,
+                "n_sequence_tokens": 74,
+                "text_head": " Pekta parisida bhi prayalu, ytta nade gya dora yuva visrita bhi prayadamun de bhahupalu, mell notada samanya mattu, ati sarali kuta vada vada vada vada vada gi"
+              },
+              {
+                "clip": "da48a43c7603a341",
+                "fleurs_id": 1549,
+                "periodic_mass": 0.246,
+                "compression_ratio": null,
+                "n_sequence_tokens": 19,
+                "text_head": " today we will learn how to make a round dough with a round dough"
+              },
+              {
+                "clip": "c4c85da6530421e5",
+                "fleurs_id": 1555,
+                "periodic_mass": 0.193,
+                "compression_ratio": null,
+                "n_sequence_tokens": 38,
+                "text_head": " Turchyarindali, Gurigala milli, Parivala millaqar shakavaa da marbal shilpa kalivi"
+              },
+              {
+                "clip": "d9fa2ec1d433355e",
+                "fleurs_id": 1533,
+                "periodic_mass": 0.172,
+                "compression_ratio": null,
+                "n_sequence_tokens": 49,
+                "text_head": " Anayka Swamanya Swarupa-Galu APS-Sarini Swarupa-Galu Iakara Anupata-Ki Samana-Atava-Andha-Ju"
+              }
+            ],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 48.0,
+            "median_condition_seconds": 2.0
+          },
+          "auto": {
+            "n": 20,
+            "n_sentences": 20,
+            "sentence_level_wrong": 20,
+            "sentence_level_share": 1.0,
+            "sentence_level_wilson": [
+              0.8389,
+              1.0
+            ],
+            "wrong_script": 20,
+            "wrong_script_share": 1.0,
+            "wrong_script_wilson": [
+              0.8389,
+              1.0
+            ],
+            "wrong_script_cluster_ci": [
+              1.0,
+              1.0
+            ],
+            "cap_hit": 0,
+            "cap_hit_share": 0.0,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "periodic_loop": 0,
+            "periodic_loop_share": 0.0,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "ambiguous_periodic": 4,
+            "ambiguous_examples": [
+              {
+                "clip": "d73ad9cdb21dd5d6",
+                "fleurs_id": 1647,
+                "periodic_mass": 0.198,
+                "compression_ratio": 1.49,
+                "n_sequence_tokens": 74,
+                "text_head": " Pekta parisida bhi prayalu, ytta nade gya dora yuva visrita bhi prayadamun de bhahupalu, mell notada samanya mattu, ati sarali kuta vada vada vada vada vada gi"
+              },
+              {
+                "clip": "da48a43c7603a341",
+                "fleurs_id": 1549,
+                "periodic_mass": 0.246,
+                "compression_ratio": null,
+                "n_sequence_tokens": 19,
+                "text_head": " today we will learn how to make a round dough with a round dough"
+              },
+              {
+                "clip": "93d6543f6b1bd3e2",
+                "fleurs_id": 1588,
+                "periodic_mass": 0.216,
+                "compression_ratio": null,
+                "n_sequence_tokens": 16,
+                "text_head": " Poliser heluvante photografer begin."
+              },
+              {
+                "clip": "d9fa2ec1d433355e",
+                "fleurs_id": 1533,
+                "periodic_mass": 0.178,
+                "compression_ratio": null,
+                "n_sequence_tokens": 40,
+                "text_head": " Aneka Swamanya Swarupagalu APS Sarinya Swarupagalu Iakara Anupata ki Samana Atava Andhaju"
+              }
+            ],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 48.5,
+            "median_condition_seconds": 2.8
+          },
+          "paired_script_cells": {
+            "forced_wrong_auto_wrongscript": 20
+          },
+          "auto_detected_language": {
+            "kn": 11,
+            "ml": 4,
+            "es": 1,
+            "si": 3,
+            "hi": 1
+          },
+          "equality_audit": {
+            "n_audited": 5,
+            "raw_equal": 5,
+            "trimmed_equal": 5
+          },
+          "manifest_language": {
+            "validation_records": 368,
+            "validation_unique_clips": 368,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 2,
+            "validation_eligible": 366,
+            "clips_selected": 20,
+            "exclusion_rate": 0.0054,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+            "equal_sentence_ids_in_selection": 20,
+            "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+            "equality_audit_clips": 5,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        },
+        "tamil": {
+          "forced": {
+            "n": 20,
+            "n_sentences": 19,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.1682
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.1611
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 5,
+            "cap_hit_share": 0.25,
+            "cap_hit_cluster_ci": [
+              0.0952,
+              0.4737
+            ],
+            "periodic_loop": 2,
+            "periodic_loop_share": 0.1,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.2632
+            ],
+            "ambiguous_periodic": 7,
+            "ambiguous_examples": [
+              {
+                "clip": "69881a46d5e450c8",
+                "fleurs_id": 1602,
+                "periodic_mass": 0.369,
+                "compression_ratio": 8.06,
+                "n_sequence_tokens": 448,
+                "text_head": " மைத்துக் காண் சாபேர்களை மத்தியை தரிக்கிற்று உள்ளத்து போலைத்துக்குக் காய்கிறீர்கள் மற்றும் இருக்கிறீர்கள் புரிப்பாக வண்டு இருக்கிறீர்கள் பார்க்கும் பண்டு இருக்க"
+              },
+              {
+                "clip": "fabd20112cf4ce60",
+                "fleurs_id": 1616,
+                "periodic_mass": 0.483,
+                "compression_ratio": 7.16,
+                "n_sequence_tokens": 448,
+                "text_head": " இன்னும் முன்பும் காரம்பு பொற்றாரம் கடந்து 20-20 நடுவில்லாம் நீத்து பெரி மனத்துயாதி. அதுரித்தான் தெரியான் நல்லை விள்ளுக்கும் தெரிந்து உங்கள் வியுக்கும் கொடுத்தை"
+              },
+              {
+                "clip": "c009f97ba2ae5f0f",
+                "fleurs_id": 1577,
+                "periodic_mass": 0.17,
+                "compression_ratio": null,
+                "n_sequence_tokens": 43,
+                "text_head": " அதை எனக்கு புரியவில்லை, அது நியாயமானதாக இல்லை."
+              },
+              {
+                "clip": "ae3ed38429ca8197",
+                "fleurs_id": 1600,
+                "periodic_mass": 0.179,
+                "compression_ratio": 3.18,
+                "n_sequence_tokens": 201,
+                "text_head": " பிரட்டியாடுதல் மீன் பிடித்தல் புகாய் படம் படித்தல் பரவைக் கலை பார்த்தல் மாட்டும் பும்மாக் கலை பரவையிடுதல் மாட்டும் சுத்துவிட்டும் படித்தல் படித்தல் அவள் கலை பட"
+              },
+              {
+                "clip": "c3202eda541fb1ad",
+                "fleurs_id": 1546,
+                "periodic_mass": 0.145,
+                "compression_ratio": 3.03,
+                "n_sequence_tokens": 241,
+                "text_head": " இது வலை அமைப்பு அவைப்பார்பத்து படவில்லை மாறாவே, பிப்பத்தை கட்டுப்பத்து வதருக்கும் அல்லது காட்சிக்கு எனக்குகிறேன் இருக்கிறேன். இது ஒரு இலம் தயனாம் சரிக்கும் வாழ"
+              },
+              {
+                "clip": "7b729742750d139f",
+                "fleurs_id": 1582,
+                "periodic_mass": 0.327,
+                "compression_ratio": 11.68,
+                "n_sequence_tokens": 448,
+                "text_head": " இப்போது கொடும்பத்தின் பேரம் பார்த்தின் வாழ்க்கிறார்கள் இருந்தே வலிரும் இங்கே இருந்தே வலிரும் இங்கே இருந்தே வலிரும் இங்கே இருந்தே வலிரும் இங்கே இருந்தே வலிரும் "
+              },
+              {
+                "clip": "c27c18fff3a7d1fa",
+                "fleurs_id": 1607,
+                "periodic_mass": 0.19,
+                "compression_ratio": null,
+                "n_sequence_tokens": 40,
+                "text_head": " புதிரானாக நக்கும் தேப்படியாக இருக்கிறாயா?"
+              }
+            ],
+            "cap_hit_without_loop_categories": {
+              "non_periodic_hallucination_or_repetition": 3
+            },
+            "median_n_new": 169.0,
+            "median_condition_seconds": 5.2
+          },
+          "auto": {
+            "n": 20,
+            "n_sentences": 19,
+            "sentence_level_wrong": 11,
+            "sentence_level_share": 0.5789,
+            "sentence_level_wilson": [
+              0.3628,
+              0.7686
+            ],
+            "wrong_script": 11,
+            "wrong_script_share": 0.55,
+            "wrong_script_wilson": [
+              0.3421,
+              0.7418
+            ],
+            "wrong_script_cluster_ci": [
+              0.3333,
+              0.7895
+            ],
+            "cap_hit": 4,
+            "cap_hit_share": 0.2,
+            "cap_hit_cluster_ci": [
+              0.0476,
+              0.4
+            ],
+            "periodic_loop": 3,
+            "periodic_loop_share": 0.15,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.3158
+            ],
+            "ambiguous_periodic": 6,
+            "ambiguous_examples": [
+              {
+                "clip": "9c78dbb536f2dbf1",
+                "fleurs_id": 1548,
+                "periodic_mass": 0.178,
+                "compression_ratio": null,
+                "n_sequence_tokens": 16,
+                "text_head": " Today we will be able to see the next video."
+              },
+              {
+                "clip": "69881a46d5e450c8",
+                "fleurs_id": 1602,
+                "periodic_mass": 0.369,
+                "compression_ratio": 8.06,
+                "n_sequence_tokens": 448,
+                "text_head": " மைத்துக் காண் சாபேர்களை மத்தியை தரிக்கிற்று உள்ளத்து போலைத்துக்குக் காய்கிறீர்கள் மற்றும் இருக்கிறீர்கள் புரிப்பாக வண்டு இருக்கிறீர்கள் பார்க்கும் பண்டு இருக்க"
+              },
+              {
+                "clip": "c009f97ba2ae5f0f",
+                "fleurs_id": 1577,
+                "periodic_mass": 0.17,
+                "compression_ratio": null,
+                "n_sequence_tokens": 25,
+                "text_head": " ADIya naqku puriya villay ADIya maanadaa illay"
+              },
+              {
+                "clip": "44a110415f0208f1",
+                "fleurs_id": 1552,
+                "periodic_mass": 0.203,
+                "compression_ratio": null,
+                "n_sequence_tokens": 42,
+                "text_head": " baraivu pakopai min modi vu, oto, oto, oto podo maletanad dittku mali idapatum"
+              },
+              {
+                "clip": "c3202eda541fb1ad",
+                "fleurs_id": 1546,
+                "periodic_mass": 0.145,
+                "compression_ratio": 3.03,
+                "n_sequence_tokens": 241,
+                "text_head": " இது வலை அமைப்பு அவைப்பார்பத்து படவில்லை மாறாவே, பிப்பத்தை கட்டுப்பத்து வதருக்கும் அல்லது காட்சிக்கு எனக்குகிறேன் இருக்கிறேன். இது ஒரு இலம் தயனாம் சரிக்கும் வாழ"
+              },
+              {
+                "clip": "7b729742750d139f",
+                "fleurs_id": 1582,
+                "periodic_mass": 0.25,
+                "compression_ratio": null,
+                "n_sequence_tokens": 33,
+                "text_head": " Hibro, kurumbatin, erumbatadi malke, grande malke, nihae, nabu."
+              }
+            ],
+            "cap_hit_without_loop_categories": {
+              "non_periodic_hallucination_or_repetition": 1
+            },
+            "median_n_new": 82.5,
+            "median_condition_seconds": 3.9
+          },
+          "paired_script_cells": {
+            "forced_correct_auto_wrongscript": 11,
+            "forced_correct_auto_correctscript": 9
+          },
+          "auto_detected_language": {
+            "tr": 1,
+            "ml": 6,
+            "ta": 9,
+            "si": 2,
+            "kn": 1,
+            "mn": 1
+          },
+          "equality_audit": {
+            "n_audited": 5,
+            "raw_equal": 5,
+            "trimmed_equal": 5
+          },
+          "manifest_language": {
+            "validation_records": 377,
+            "validation_unique_clips": 377,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 3,
+            "validation_eligible": 374,
+            "clips_selected": 20,
+            "exclusion_rate": 0.008,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 20",
+            "equal_sentence_ids_in_selection": 19,
+            "data_source": "Hub datasets-server rows API + per-clip WAV URLs (no Parquet shard)",
+            "equality_audit_clips": 5,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        }
+      }
+    },
+    "hindi": {
+      "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+      "languages": {
+        "hindi": {
+          "forced": {
+            "n": 5,
+            "n_sentences": 5,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.4345
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.4345
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 1,
+            "cap_hit_share": 0.2,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.6
+            ],
+            "periodic_loop": 1,
+            "periodic_loop_share": 0.2,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.6
+            ],
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 138.0,
+            "median_condition_seconds": null
+          },
+          "auto": {
+            "n": 5,
+            "n_sentences": 5,
+            "sentence_level_wrong": 0,
+            "sentence_level_share": 0.0,
+            "sentence_level_wilson": [
+              0.0,
+              0.4345
+            ],
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              0.0,
+              0.4345
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 1,
+            "cap_hit_share": 0.2,
+            "cap_hit_cluster_ci": [
+              0.0,
+              0.6
+            ],
+            "periodic_loop": 1,
+            "periodic_loop_share": 0.2,
+            "periodic_loop_cluster_ci": [
+              0.0,
+              0.6
+            ],
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {},
+            "median_n_new": 138.0,
+            "median_condition_seconds": null
+          },
+          "paired_script_cells": {
+            "forced_correct_auto_correctscript": 5
+          },
+          "auto_detected_language": {
+            "hi": 5
+          },
+          "equality_audit": {
+            "n_audited": 1,
+            "raw_equal": 1,
+            "trimmed_equal": 1
+          },
+          "manifest_language": {
+            "validation_records": 239,
+            "validation_unique_clips": 239,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 0,
+            "validation_eligible": 239,
+            "clips_selected": 5,
+            "exclusion_rate": 0.0,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 5",
+            "equality_audit_clips": 1,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        }
+      }
+    }
+  },
+  "flag_definitions": {
+    "cap_hit": "row cap reached with no EOS: n_new == row cap, or n_sequence_tokens == 448 when the row has no cap",
+    "periodic_loop": "periodic_mass >= 0.5 and compression_ratio >= 4.0 for texts >= 100 chars",
+    "ambiguous_periodic": "periodic_mass in [0.13, 0.5]: reported with strings, not labeled loop or natural",
+    "wrong_script": "target_script_share < 0.5",
+    "note": "wrong_script, cap_hit and periodic_loop are independent, non-exclusive flags"
+  }
+}

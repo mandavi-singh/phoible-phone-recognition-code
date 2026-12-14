@@ -1,0 +1,376 @@
+{
+ "config": "ta_in",
+ "split": "test",
+ "group": "indic_core",
+ "policy_id": "phone_stage_v1",
+ "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "stop_reason": "category_target_met",
+ "n_sentences": 25,
+ "n_tokens_total": 3212,
+ "n_retroflex_total": 355,
+ "n_breathy_total": 3,
+ "n_recordings_over_30s": 9,
+ "n_g2p_failed": 9,
+ "g2p_failed_sentences": [
+  {
+   "sentence_id": 1835,
+   "source_file": "12183657339166169827.wav",
+   "row_index": 79,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1786,
+   "source_file": "5514569255931928980.wav",
+   "row_index": 425,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1932,
+   "source_file": "1984970572473936830.wav",
+   "row_index": 313,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1670,
+   "source_file": "5486985658792634550.wav",
+   "row_index": 422,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1929,
+   "source_file": "597957759874817642.wav",
+   "row_index": 439,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1979,
+   "source_file": "18412661288916981658.wav",
+   "row_index": 307,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1864,
+   "source_file": "4042059876970210382.wav",
+   "row_index": 378,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1928,
+   "source_file": "17374407601478922660.wav",
+   "row_index": 280,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1832,
+   "source_file": "9734588464284380613.wav",
+   "row_index": 581,
+   "error": "IndexError"
+  }
+ ],
+ "n_test_rows": 591,
+ "n_unique_sentences_under_30s": 333,
+ "sentence_cap": 100,
+ "recordings": [
+  {
+   "sentence_id": 1687,
+   "source_file": "13128467251960030845.wav",
+   "row_index": 115,
+   "duration_s": 6.72,
+   "raw_transcription": "இரண்டு தலைமுறைகளுக்கு இடையே பாகுபாடானது பிரித்தல் மற்றும் மறுசீரமைப்பு செய்தல் மூலம் முன்னும் பின்னுமாக கலந்து மாறுபாடு செய்கிறது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i r a nx tx u t a l ai m u rx ai k a lx u k k u i tx ai y ee p aa k u p aa tx aa nd a t u p i r i t t a l m a rx rx u m m a rx u c ii r a m ai p p u c e y t a l m uu l a m m u nd nd u m p i nd nd u m aa k a k a l a n t u m aa rx u p aa tx u c e y k i rx a t u",
+   "n_tokens": 115,
+   "n_retroflex": 12,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1830,
+   "source_file": "15713746371999757149.wav",
+   "row_index": 226,
+   "duration_s": 11.58,
+   "raw_transcription": "ஆளும் கட்சியான சௌத் வெஸ்ட் ஆஃப்ரிக்கா பீபிள்ஸ் ஆர்கனைசேஷன்                   (ஸ்வேபோ) பாராளுமன்ற தேர்தலில் தனது பெரும்பான்மையை தக்க வைத்துக் கொண்டது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "aa lx u m k a tx c i y aa nd a c ou t w e s tx aa hq p r i k k aa p ii p i lx s aa r k a nd ai c ee sx a nd s w ee p oo p aa r aa lx u m a nd rx a t ee r t a l i l t a nd a t u p e r u m p aa nd m ai y ai t a k k a w ai t t u k k o nx tx a t u",
+   "n_tokens": 105,
+   "n_retroflex": 9,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1812,
+   "source_file": "7080503501820907101.wav",
+   "row_index": 468,
+   "duration_s": 9.06,
+   "raw_transcription": "எபோலாவினால் ஏற்படும் உயிரிழப்புகளைக் குறைக்கும் என நம்பப்படும் ஒரே ஒரு சோதனை தடுப்பூசியைத் தவிர, வேறு எந்த மருந்தும் தற்போதுள்ள தொற்றிற்கு ஏற்ப சிகிச்சை அளிப்பவையாக செயல்படவில்லை.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "e p oo l aa w i nd aa l ee rx p a tx u m u y i r i zh a p p u k a lx ai k k u rx ai k k u m e nd a n a m p a p p a tx u m o r ee o r u c oo t a nd ai t a tx u p p uu c i y ai t t a w i r a w ee rx u e n t a m a r u n t u m t a rx p oo t u lx lx a t o rx rx i rx k u ee rx p a c i k i c c ai a lx i p p a w ai y aa k a c e y a l p a tx a w i l l ai",
+   "n_tokens": 155,
+   "n_retroflex": 16,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1884,
+   "source_file": "7389200587265006145.wav",
+   "row_index": 479,
+   "duration_s": 8.16,
+   "raw_transcription": "குறிப்பாக, ஒரு நபரின் மைக்ரோ- உணர்ச்சிகளின் உட்பொருளை சரியாக விளக்குவதன் மூலம் அவர் பொய் சொல்கிறாரா என்பதை கண்டறிய இயலும் என்று கூறப்படுகிறது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k u rx i p p aa k a o r u n a p a r i nd m ai k r oo bh a u nx a r c c i k a lx i nd u tx p o r u lx ai c a r i y aa k a w i lx a k k u w a t a nd m uu l a m a w a r p o y c o l k i rx aa r aa e nd p a t ai k a nx tx a rx i y a i y a l u m e nd rx u k uu rx a p p a tx u k i rx a t u",
+   "n_tokens": 127,
+   "n_retroflex": 14,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1746,
+   "source_file": "18252226810558657904.wav",
+   "row_index": 303,
+   "duration_s": 11.7,
+   "raw_transcription": "தாவரங்கள் ஒளிச்சேர்க்கை மூலம் சூரியனிடம் இருந்து தங்கள் உணவை உருவாக்குகின்றன. அவை நிழலையும் வழங்குகின்றன.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t aa w a r a ng k a lx o lx i c c ee r k k ai m uu l a m c uu r i y a nd i tx a m i r u n t u t a ng k a lx u nx a w ai u r u w aa k k u k i nd rx a nd a a w ai n i zh a l ai y u m w a zh a ng k u k i nd rx a nd a",
+   "n_tokens": 94,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1726,
+   "source_file": "7339399181198455870.wav",
+   "row_index": 474,
+   "duration_s": 10.98,
+   "raw_transcription": "கள பயணங்கள் என்பது அனைத்து வகுப்பறையிலும் ஒரு பெரிய பகுதியாகும். ஒரு ஆசிரியர் பேருந்து பயணம் செய்ய முடியாத இடங்களுக்கு அடிக்கடி தனது மாணவர்களை அழைத்துச் செல்ல விரும்புவார்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k a lx a p a y a nx a ng k a lx e nd p a t u a nd ai t t u w a k u p p a rx ai y i l u m o r u p e r i y a p a k u t i y aa k u m o r u aa c i r i y a r p ee r u n t u p a y a nx a m c e y y a m u tx i y aa t a i tx a ng k a lx u k k u a tx i k k a tx i t a nd a t u m aa nx a w a r k a lx ai a zh ai t t u c c e l l a w i r u m p u w aa r",
+   "n_tokens": 156,
+   "n_retroflex": 12,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1863,
+   "source_file": "10508356059066935692.wav",
+   "row_index": 16,
+   "duration_s": 22.86,
+   "raw_transcription": "திபெத்திய தியானத்தின் மையம் தெய்வ யோகா ஆகும். பல்வேறு தெய்வங்களை காட்டுவதன் மூலம் ஆற்றல் தடங்கள் சுத்தம் செய்யப்படுகின்றன, சக்கரங்கள் செயல்படுத்தப்படுகின்றன மற்றும் அறிவொளி உணர்வு உருவாக்கப்படுகிறது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t i p e t t i y a t i y aa nd a t t i nd m ai y a m t e y w a y oo k aa aa k u m p a l w ee rx u t e y w a ng k a lx ai k aa tx tx u w a t a nd m uu l a m aa rx rx a l t a tx a ng k a lx c u t t a m c e y y a p p a tx u k i nd rx a nd a c a k k a r a ng k a lx c e y a l p a tx u t t a p p a tx u k i nd rx a nd a m a rx rx u m a rx i w o lx i u nx a r w u u r u w aa k k a p p a tx u k i rx a t u",
+   "n_tokens": 178,
+   "n_retroflex": 21,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1888,
+   "source_file": "16879833925859512390.wav",
+   "row_index": 264,
+   "duration_s": 18.96,
+   "raw_transcription": "ரீ-எண்ட்ரீ அதிர்ச்சி கலாச்சார அதிர்ச்சியை விட விரைவில் வரும் (தேனிலவுக் கட்டத்தை விடக் குறைவாக இருக்கும்), நீண்ட காலம் நீடிக்கும், மேலும் கடுமையானதாக இருக்கும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "r ii bh a e nx tx r ii a t i r c c i k a l aa c c aa r a a t i r c c i y ai w i tx a w i r ai w i l w a r u m t ee nd i l a w u k k a tx tx a t t ai w i tx a k k u rx ai w aa k a i r u k k u m n ii nx tx a k aa l a m n ii tx i k k u m m ee l u m k a tx u m ai y aa nd a t aa k a i r u k k u m",
+   "n_tokens": 131,
+   "n_retroflex": 11,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1998,
+   "source_file": "148697395184867068.wav",
+   "row_index": 182,
+   "duration_s": 10.86,
+   "raw_transcription": "அவற்றுக்குச் செதில்கள் மற்றும் நகங்களைக் கொண்ட கால்கள் உள்ளன, அவை முட்டையிடுகின்றன, மேலும் அவை டி-ரெக்ஸ் போன்ற இரண்டு பின்புற கால்களிலும் நடக்கின்றன.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a w a rx rx u k k u c c e t i l k a lx m a rx rx u m n a k a ng k a lx ai k k o nx tx a k aa l k a lx u lx lx a nd a a w ai m u tx tx ai y i tx u k i nd rx a nd a m ee l u m a w ai tx i bh a r e k s p oo nd rx a i r a nx tx u p i nd p u rx a k aa l k a lx i l u m n a tx a k k i nd rx a nd a",
+   "n_tokens": 126,
+   "n_retroflex": 23,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 2002,
+   "source_file": "553381887562307305.wav",
+   "row_index": 426,
+   "duration_s": 9.06,
+   "raw_transcription": "காணொலி விளையாட்டுகளில் விளையாட்டுக் கருவியை காற்றில் நகர்த்துவதன் மூலம், விளையாட்டு வீரர்களால் செயல்களையும் இயக்கங்களையும் கட்டுப்படுத்த இயலும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k aa nx o l i w i lx ai y aa tx tx u k a lx i l w i lx ai y aa tx tx u k k a r u w i y ai k aa rx rx i l n a k a r t t u w a t a nd m uu l a m w i lx ai y aa tx tx u w ii r a r k a lx aa l c e y a l k a lx ai y u m i y a k k a ng k a lx ai y u m k a tx tx u p p a tx u t t a i y a l u m",
+   "n_tokens": 126,
+   "n_retroflex": 19,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1691,
+   "source_file": "7453516172157178135.wav",
+   "row_index": 482,
+   "duration_s": 12.06,
+   "raw_transcription": "சில வழித்தடங்களில், பெரிய நிறுவனங்கள் தங்கள் சொந்த விமானங்களைக் கொண்டுள்ளன, ஆனால் மற்ற வழித்தடங்கள் மற்றும் சிறிய நிறுவனங்களுக்கு ஒரு பிரச்சனை இருந்தது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c i l a w a zh i t t a tx a ng k a lx i l p e r i y a n i rx u w a nd a ng k a lx t a ng k a lx c o n t a w i m aa nd a ng k a lx ai k k o nx tx u lx lx a nd a aa nd aa l m a rx rx a w a zh i t t a tx a ng k a lx m a rx rx u m c i rx i y a n i rx u w a nd a ng k a lx u k k u o r u p i r a c c a nd ai i r u n t a t u",
+   "n_tokens": 140,
+   "n_retroflex": 19,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1908,
+   "source_file": "9938012566507374279.wav",
+   "row_index": 588,
+   "duration_s": 7.8,
+   "raw_transcription": "சில வினைச்சொற்கள் மற்றும் ஆப்ஜெக்ட் எனப்படும் வாக்கிய பகுதியை வேறுபடுத்துவதற்கு இது ஒரு முக்கியமான வழியாகும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c i l a w i nd ai c c o rx k a lx m a rx rx u m aa p j e k tx e nd a p p a tx u m w aa k k i y a p a k u t i y ai w ee rx u p a tx u t t u w a t a rx k u i t u o r u m u k k i y a m aa nd a w a zh i y aa k u m",
+   "n_tokens": 95,
+   "n_retroflex": 9,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1894,
+   "source_file": "1286226306355676414.wav",
+   "row_index": 106,
+   "duration_s": 11.7,
+   "raw_transcription": "கறி என்பது இறைச்சி அல்லது காய்கறிகளுடன், மூலிகைகள் மற்றும் மசாலாப் பொருட்களை அடிப்படையாகக் கொண்ட ஒரு உணவாகும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k a rx i e nd p a t u i rx ai c c i a l l a t u k aa y k a rx i k a lx u tx a nd m uu l i k ai k a lx m a rx rx u m m a c aa l aa p p o r u tx k a lx ai a tx i p p a tx ai y aa k a k k o nx tx a o r u u nx a w aa k u m",
+   "n_tokens": 96,
+   "n_retroflex": 15,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1943,
+   "source_file": "5541457809155141632.wav",
+   "row_index": 427,
+   "duration_s": 18.3,
+   "raw_transcription": "குறைந்த மன இறுக்கம், அதிக நேர்மறை வாழ்க்கையைக் கொடுக்கும் ஒவ்வொரு மனிதரிடமும் முழுமையான அமைதி மற்றும் திருப்தியைக் காணும் திறன் உள்ளது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k u rx ai n t a m a nd a i rx u k k a m a t i k a n ee r m a rx ai w aa zh k k ai y ai k k o tx u k k u m o w w o r u m a nd i t a r i tx a m u m m u zh u m ai y aa nd a a m ai t i m a rx rx u m t i r u p t i y ai k k aa nx u m t i rx a nd u lx lx a t u",
+   "n_tokens": 113,
+   "n_retroflex": 11,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 2006,
+   "source_file": "10720993349250886722.wav",
+   "row_index": 19,
+   "duration_s": 7.44,
+   "raw_transcription": "கால்சியம் மற்றும் பொட்டாசியம் போன்ற தனிமங்கள் உலோகங்களாக கருதப்படுகின்றன. நிச்சயமாக, தங்கம் வெள்ளி போன்ற உலோகங்களும் அதில் உள்ளன.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k aa l c i y a m m a rx rx u m p o tx tx aa c i y a m p oo nd rx a t a nd i m a ng k a lx u l oo k a ng k a lx aa k a k a r u t a p p a tx u k i nd rx a nd a n i c c a y a m aa k a t a ng k a m w e lx lx i p oo nd rx a u l oo k a ng k a lx u m a t i l u lx lx a nd a",
+   "n_tokens": 117,
+   "n_retroflex": 15,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1949,
+   "source_file": "14714936363394630115.wav",
+   "row_index": 178,
+   "duration_s": 8.58,
+   "raw_transcription": "பக் என்ற சொல், இந்தப் பூச்சிக் குழுவுக்கான முறையான பொருளில் பூச்சியியல் வல்லுநர்களால் பயன்படுத்தப்படுகிறது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p a k e nd rx a c o l i n t a p p uu c c i k k u zh u w u k k aa nd a m u rx ai y aa nd a p o r u lx i l p uu c c i y i y a l w a l l u n a r k a lx aa l p a y a nd p a tx u t t a p p a tx u k i rx a t u",
+   "n_tokens": 93,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1729,
+   "source_file": "3094192148850612622.wav",
+   "row_index": 343,
+   "duration_s": 21.3,
+   "raw_transcription": "உதாரணமாக, ஒவ்வொரு ஆண்டும் வட கரோலினாவின் பென்னட் பள்ளி மாணவர்கள் தங்கள் மாநில தலைநகருக்கான பயணத்தைப் பற்றிய ஒரு வலைதளத்தை வடிவமைப்பர், ஒவ்வொரு ஆண்டும் வலைதளம் மறுவடிவமைக்கப்படுகிறது, ஆனால் பழைய பதிப்புகள் ஆன்லைனில் ஸ்கிராப்புக்காக வழங்கப்படுகின்றன.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "u t aa r a nx a m aa k a o w w o r u aa nx tx u m w a tx a k a r oo l i nd aa w i nd p e nd nd a tx p a lx lx i m aa nx a w a r k a lx t a ng k a lx m aa n i l a t a l ai n a k a r u k k aa nd a p a y a nx a t t ai p p a rx rx i y a o r u w a l ai t a lx a t t ai w a tx i w a m ai p p a r o w w o r u aa nx tx u m w a l ai t a lx a m m a rx u w a tx i w a m ai k k a p p a tx u k i rx a t u aa nd aa l p a zh ai y a p a t i p p u k a lx aa nd l ai nd i l s k i r aa p p u k k aa k a w a zh a ng k a p p a tx u k i nd rx a nd a",
+   "n_tokens": 233,
+   "n_retroflex": 25,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1817,
+   "source_file": "5317334454355026116.wav",
+   "row_index": 417,
+   "duration_s": 7.44,
+   "raw_transcription": "எப்படியாக இருப்பினும், ஷெங்கன் மண்டலம் இந்த விஷயத்தில் ஒரு நாட்டைப் போலவே செயல்படுகிறது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "e p p a tx i y aa k a i r u p p i nd u m sx e ng k a nd m a nx tx a l a m i n t a w i sx a y a t t i l o r u n aa tx tx ai p p oo l a w ee c e y a l p a tx u k i rx a t u",
+   "n_tokens": 77,
+   "n_retroflex": 9,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1843,
+   "source_file": "14215427005583898234.wav",
+   "row_index": 158,
+   "duration_s": 11.4,
+   "raw_transcription": "\"டண்டி பல்கலைக் கழகத்தின் பேராசிரியர் பமீலா ஃபெர்கூஸன், \"\"பத்திரிகையாளர்கள் சந்தேகிக்கப்படுபவர்களின் புகைப்படத்தை வெளியிடுவதால், ஆபத்தான பாதையில் நடப்பதாக கூறினார்.\"\"\"",
+   "reference_alphabet": "cls",
+   "reference_tokens": "tx a nx tx i p a l k a l ai k k a zh a k a t t i nd p ee r aa c i r i y a r p a m ii l aa hq p e r k uu s a nd p a t t i r i k ai y aa lx a r k a lx c a n t ee k i k k a p p a tx u p a w a r k a lx i nd p u k ai p p a tx a t t ai w e lx i y i tx u w a t aa l aa p a t t aa nd a p aa t ai y i l n a tx a p p a t aa k a k uu rx i nd aa r",
+   "n_tokens": 149,
+   "n_retroflex": 12,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1770,
+   "source_file": "3764259525303911832.wav",
+   "row_index": 367,
+   "duration_s": 7.62,
+   "raw_transcription": "இது விவேகமானதாகத் தோன்றுகிறது, ஏனென்றால் பூமி நகர்வதைப் போல உணரவில்லை, இல்லையா?",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i t u w i w ee k a m aa nd a t aa k a t t oo nd rx u k i rx a t u ee nd e nd rx aa l p uu m i n a k a r w a t ai p p oo l a u nx a r a w i l l ai i l l ai y aa",
+   "n_tokens": 70,
+   "n_retroflex": 4,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1942,
+   "source_file": "15258169853003978230.wav",
+   "row_index": 208,
+   "duration_s": 11.88,
+   "raw_transcription": "நாம் வீடு, துணி ஆகியவற்றை தாவரங்களிலிருந்து உருவாக்குகிறோம். நாம் உண்ணும் பெரும்பாலான உணவுகள் தாவரங்கள். தாவரங்கள் இல்லாமல், விலங்குகளால் வாழ முடியாது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "n aa m w ii tx u t u nx i aa k i y a w a rx rx ai t aa w a r a ng k a lx i l i r u n t u u r u w aa k k u k i rx oo m n aa m u nx nx u m p e r u m p aa l aa nd a u nx a w u k a lx t aa w a r a ng k a lx t aa w a r a ng k a lx i l l aa m a l w i l a ng k u k a lx aa l w aa zh a m u tx i y aa t u",
+   "n_tokens": 130,
+   "n_retroflex": 14,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1944,
+   "source_file": "15419539021787829827.wav",
+   "row_index": 213,
+   "duration_s": 10.26,
+   "raw_transcription": "இவை சில நேரங்களில் கரையோரத்தில் வரிசையாக உள்ள கடைகளுடன் கூடிய நீச்சல் பாதுகாப்பான நெரிசலான குடும்ப கடற்கரைகளாகும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i w ai c i l a n ee r a ng k a lx i l k a r ai y oo r a t t i l w a r i c ai y aa k a u lx lx a k a tx ai k a lx u tx a nd k uu tx i y a n ii c c a l p aa t u k aa p p aa nd a n e r i c a l aa nd a k u tx u m p a k a tx a rx k a r ai k a lx aa k u m",
+   "n_tokens": 110,
+   "n_retroflex": 11,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 2008,
+   "source_file": "785579863290367698.wav",
+   "row_index": 501,
+   "duration_s": 13.32,
+   "raw_transcription": "பலி நிகழ்ச்சி நிரலில் உள்ள பிற தலைப்புகளில், உலகில் மீதமிருக்கும் காடுகளைக் காப்பாற்றுவது, வளரும் நாடுகள் மாசுபாட்டுக்கான காரணங்களைக் குறைப்பதற்கு, தொழில்நுட்பங்களைப் பகிர்வது ஆகியவையும் அடங்கும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p a l i n i k a zh c c i n i r a l i l u lx lx a p i rx a t a l ai p p u k a lx i l u l a k i l m ii t a m i r u k k u m k aa tx u k a lx ai k k aa p p aa rx rx u w a t u w a lx a r u m n aa tx u k a lx m aa c u p aa tx tx u k k aa nd a k aa r a nx a ng k a lx ai k k u rx ai p p a t a rx k u t o zh i l n u tx p a ng k a lx ai p p a k i r w a t u aa k i y a w ai y u m a tx a ng k u m",
+   "n_tokens": 172,
+   "n_retroflex": 20,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1804,
+   "source_file": "14443944745083116029.wav",
+   "row_index": 167,
+   "duration_s": 12.12,
+   "raw_transcription": "நீதி மற்றும் குடியுரிமைக்கான ஹைடியன் நிறுவனம், நேபாளிய ஐக்கிய நாட்டு அமைதிப்படை அறியாமலே ஹைடியிற்கு நோயைக் கொண்டு வந்ததைக் குறிப்பிடும் தனிப்பட்ட ஆராய்ச்சியை மேற்கோள் காட்டியுள்ளது.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "n ii t i m a rx rx u m k u tx i y u r i m ai k k aa nd a h ai tx i y a nd n i rx u w a nd a m n ee p aa lx i y a ai k k i y a n aa tx tx u a m ai t i p p a tx ai a rx i y aa m a l ee h ai tx i y i rx k u n oo y ai k k o nx tx u w a n t a t ai k k u rx i p p i tx u m t a nd i p p a tx tx a aa r aa y c c i y ai m ee rx k oo lx k aa tx tx i y u lx lx a t u",
+   "n_tokens": 153,
+   "n_retroflex": 24,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1841,
+   "source_file": "10514693308136502515.wav",
+   "row_index": 17,
+   "duration_s": 14.16,
+   "raw_transcription": "மேலே தெளிவான, அழகான வானம் மற்றும் பல மலைகளால் சூழப்பட்டுள்ளதைத் தவிர வேறு எதையும் காண இயலாது. குகைக்குள் இருந்து மிகக் குறைந்த அளவே உலகினைக் காணவோ அல்லது கேட்கவோ முடியும்.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m ee l ee t e lx i w aa nd a a zh a k aa nd a w aa nd a m m a rx rx u m p a l a m a l ai k a lx aa l c uu zh a p p a tx tx u lx lx a t ai t t a w i r a w ee rx u e t ai y u m k aa nx a i y a l aa t u k u k ai k k u lx i r u n t u m i k a k k u rx ai n t a a lx a w ee u l a k i nd ai k k aa nx a w oo a l l a t u k ee tx k a w oo m u tx i y u m",
+   "n_tokens": 151,
+   "n_retroflex": 16,
+   "n_breathy": 0
+  }
+ ],
+ "note": "Selection uses reference text only. No recognizer output exists at this stage. Category counts are reference tokens in the study alphabet (CLS for Indic, espeak-ng IPA for controls), not PHOIBLE inventory counts."
+}

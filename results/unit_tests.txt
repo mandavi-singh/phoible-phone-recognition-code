@@ -1,0 +1,27 @@
+test_no_targets_is_missing (test_bootstrap_existing.BootstrapTests.test_no_targets_is_missing) ... ok
+test_ratio_is_bounded_for_deterministic_binary_values (test_bootstrap_existing.BootstrapTests.test_ratio_is_bounded_for_deterministic_binary_values) ... ok
+test_breathy_is_narrower_than_aspiration (test_categorical.CategoricalTests.test_breathy_is_narrower_than_aspiration) ... ok
+test_deletion_is_not_correct (test_categorical.CategoricalTests.test_deletion_is_not_correct) ... ok
+test_no_targets_is_missing_not_zero (test_categorical.CategoricalTests.test_no_targets_is_missing_not_zero) ... ok
+test_stop_plus_h_is_counted_not_correct (test_categorical.CategoricalTests.test_stop_plus_h_is_counted_not_correct) ... ok
+test_tied_and_modified_tokens (test_categorical.CategoricalTests.test_tied_and_modified_tokens) ... ok
+test_breathy_split (test_error_directions.ErrorDirectionTests.test_breathy_split) ... ok
+test_no_split_for_plain_single_substitution (test_error_directions.ErrorDirectionTests.test_no_split_for_plain_single_substitution) ... ok
+test_non_target_tokens_are_excluded (test_error_directions.ErrorDirectionTests.test_non_target_tokens_are_excluded) ... ok
+test_retroflex_bare_plain_is_not_assumed_dental (test_error_directions.ErrorDirectionTests.test_retroflex_bare_plain_is_not_assumed_dental) ... ok
+test_retroflex_explicit_dental (test_error_directions.ErrorDirectionTests.test_retroflex_explicit_dental) ... ok
+test_default_public_expansion_sources (test_hf_pilot.DatasetRegistryTests.test_default_public_expansion_sources) ... ok
+test_parser_failure_is_not_silent (test_legacy_adapter.LegacyAdapterTests.test_parser_failure_is_not_silent) ... ok
+test_reference_and_word_count (test_legacy_adapter.LegacyAdapterTests.test_reference_and_word_count) ... ok
+test_legacy_and_empty_subsystem (test_legacy_features.LegacyFeatureTests.test_legacy_and_empty_subsystem) ... ok
+test_largest_inventory_wins_and_vowel_index (test_phoible.PhoibleTests.test_largest_inventory_wins_and_vowel_index) ... ok
+test_unknown_language_is_reported (test_phoible.PhoibleTests.test_unknown_language_is_reported) ... ok
+test_bh (test_stats_and_text.StatsTextTests.test_bh) ... ok
+test_indic_combining_marks_survive (test_stats_and_text.StatsTextTests.test_indic_combining_marks_survive) ... ok
+test_low_n_does_not_create_a_correlation (test_stats_and_text.StatsTextTests.test_low_n_does_not_create_a_correlation) ... ok
+test_perfect_correlation (test_stats_and_text.StatsTextTests.test_perfect_correlation) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.096s
+
+OK

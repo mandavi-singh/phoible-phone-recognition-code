@@ -1,0 +1,12 @@
+{
+ "config": "ml_in",
+ "manifest": "manifests\\phone\\ml_in.csv",
+ "n_clips": 25,
+ "n_unique_sentences": 25,
+ "n_tokens_total": 3336,
+ "n_retroflex_total": 321,
+ "n_breathy_total": 39,
+ "audio_mb": 22.04,
+ "wall_seconds": 230.6,
+ "parquet_deleted": true
+}

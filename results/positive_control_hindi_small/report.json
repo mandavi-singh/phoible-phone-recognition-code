@@ -1,0 +1,86 @@
+{
+  "flag_config": {
+    "path": "configs\\loop_flags.json",
+    "sha256": "93e5085c3cae31ce7767b5160d0802aa2bfc9f851dac013fbdbdd431b8f98088",
+    "created_utc": "2026-12-05T07:37:01Z"
+  },
+  "runs": {
+    "hindi_small": {
+      "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+      "languages": {
+        "hindi": {
+          "forced": {
+            "n": 5,
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              -0.0,
+              0.4345
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 1,
+            "cap_hit_share": 0.2,
+            "periodic_loop": 1,
+            "periodic_loop_share": 0.2,
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {}
+          },
+          "auto": {
+            "n": 5,
+            "wrong_script": 0,
+            "wrong_script_share": 0.0,
+            "wrong_script_wilson": [
+              -0.0,
+              0.4345
+            ],
+            "wrong_script_cluster_ci": [
+              0.0,
+              0.0
+            ],
+            "cap_hit": 1,
+            "cap_hit_share": 0.2,
+            "periodic_loop": 1,
+            "periodic_loop_share": 0.2,
+            "ambiguous_periodic": 0,
+            "ambiguous_examples": [],
+            "cap_hit_without_loop_categories": {}
+          },
+          "paired_script_cells": {
+            "forced_correct_auto_correctscript": 5
+          },
+          "auto_detected_language": {
+            "hi": 5
+          },
+          "equality_audit": {
+            "n_audited": 1,
+            "raw_equal": 1,
+            "trimmed_equal": 1
+          },
+          "manifest_language": {
+            "validation_records": 239,
+            "validation_unique_clips": 239,
+            "duplicate_records_by_audio": 0,
+            "validation_unique_clips_over_max_seconds": 0,
+            "validation_eligible": 239,
+            "clips_selected": 5,
+            "exclusion_rate": 0.0,
+            "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 5",
+            "equality_audit_clips": 1,
+            "scope_note": "results apply to utterances <= 30s only"
+          }
+        }
+      }
+    }
+  },
+  "flag_definitions": {
+    "cap_hit": "n_sequence_tokens == generation max_length (448); EOS never emitted",
+    "periodic_loop": "periodic_mass >= 0.5 and compression_ratio >= 4.0 for texts >= 100 chars",
+    "ambiguous_periodic": "periodic_mass in [0.13, 0.5]: reported with strings, not labeled loop or natural",
+    "wrong_script": "target_script_share < 0.5",
+    "note": "wrong_script, cap_hit and periodic_loop are independent, non-exclusive flags"
+  }
+}

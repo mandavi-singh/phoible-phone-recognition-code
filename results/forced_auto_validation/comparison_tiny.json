@@ -1,0 +1,71 @@
+{
+  "runs": {
+    "tiny": "openai/whisper-tiny"
+  },
+  "rows": [
+    {
+      "model": "openai/whisper-tiny",
+      "run_label": "tiny",
+      "language": "kannada",
+      "n_evaluated": 20,
+      "forced_wrong_n": 20,
+      "forced_wrong_share": 1.0,
+      "forced_wilson": [
+        0.8388698745050667,
+        1.0
+      ],
+      "auto_wrong_n": 20,
+      "auto_wrong_share": 1.0,
+      "auto_wilson": [
+        0.8388698745050667,
+        1.0
+      ],
+      "paired_cells": {
+        "forced_wrong_auto_wrongscript": 20
+      },
+      "auto_detected_language": {
+        "ml": 1,
+        "kn": 13,
+        "te": 2,
+        "si": 3,
+        "mr": 1
+      },
+      "direct_vs_pipeline_equal": {
+        "raw_text_equal": 20,
+        "trimmed_text_equal": 20
+      }
+    },
+    {
+      "model": "openai/whisper-tiny",
+      "run_label": "tiny",
+      "language": "tamil",
+      "n_evaluated": 20,
+      "forced_wrong_n": 0,
+      "forced_wrong_share": 0.0,
+      "forced_wilson": [
+        -1.3877787807814457e-17,
+        0.16113012549493322
+      ],
+      "auto_wrong_n": 9,
+      "auto_wrong_share": 0.45,
+      "auto_wilson": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "paired_cells": {
+        "forced_correct_auto_correctscript": 11,
+        "forced_correct_auto_wrongscript": 9
+      },
+      "auto_detected_language": {
+        "ta": 11,
+        "ml": 6,
+        "bn": 1,
+        "si": 2
+      },
+      "direct_vs_pipeline_equal": {
+        "raw_text_equal": 20,
+        "trimmed_text_equal": 20
+      }
+    }
+  ]
+}

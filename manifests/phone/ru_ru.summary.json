@@ -1,0 +1,12 @@
+{
+ "config": "ru_ru",
+ "manifest": "manifests\\phone\\ru_ru.csv",
+ "n_clips": 37,
+ "n_unique_sentences": 37,
+ "n_tokens_total": 4758,
+ "n_retroflex_total": 200,
+ "n_breathy_total": 0,
+ "audio_mb": 26.42,
+ "wall_seconds": 235.1,
+ "parquet_deleted": true
+}

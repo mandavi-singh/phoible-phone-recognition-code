@@ -1,0 +1,36 @@
+{
+  "dataset": "google/fleurs",
+  "id_field": "sentence id",
+  "source": "datasets-server rows API (ids only, no Parquet download)",
+  "splits_checked": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "languages": {
+    "hindi": {
+      "train": 1311,
+      "validation": 126,
+      "test": 265,
+      "train_intersect_validation": 0,
+      "train_intersect_test": 0,
+      "validation_intersect_test": 0
+    },
+    "kannada": {
+      "train": 1319,
+      "validation": 148,
+      "test": 344,
+      "train_intersect_validation": 0,
+      "train_intersect_test": 0,
+      "validation_intersect_test": 0
+    },
+    "tamil": {
+      "train": 1400,
+      "validation": 150,
+      "test": 336,
+      "train_intersect_validation": 0,
+      "train_intersect_test": 0,
+      "validation_intersect_test": 0
+    }
+  }
+}

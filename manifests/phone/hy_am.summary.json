@@ -1,0 +1,12 @@
+{
+ "config": "hy_am",
+ "manifest": "manifests\\phone\\hy_am.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 6676,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 34.44,
+ "wall_seconds": 261.0,
+ "parquet_deleted": true
+}

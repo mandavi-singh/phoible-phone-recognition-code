@@ -1,0 +1,24 @@
+{
+ "run_id": "a543fa8ab7720620",
+ "config_sha256": "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b",
+ "config": {
+  "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+  "scoring_sha256": "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42",
+  "analysis_sha256": "a3de0432c6b4a153cdea3ebaadb0eac6d1b9194c0f1be6b938e46712e0c28af1",
+  "model": "zipa_large",
+  "model_id": "anyspeech/zipa-large-crctc-ns-800k",
+  "model_sha256": "6d4a5f6b9830322e0befe7eee56246d8974b541b064c0c50073942899726aeac",
+  "tokens_sha256": "f8e042a0c9130532b22d03ec7cae2f75a23fbec70c450c31a8efb51787b2b8fe",
+  "dtype": "int8",
+  "device": "cpu",
+  "decoding": "ctc_greedy",
+  "language_mode": "forced",
+  "intra_op_num_threads": 8,
+  "inter_op_num_threads": 1
+ },
+ "manifest": "manifests\\phone\\sd_in.csv",
+ "manifest_sha256": "36d4cd6855cf400996f4684130a9ab5f2226d2e7f7be313494a20dbe2b0374f5",
+ "rows_requested": 46,
+ "rows_reused": 0,
+ "created_utc": "2026-12-06T08:01:26+00:00"
+}

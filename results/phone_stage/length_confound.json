@@ -1,0 +1,46 @@
+{
+ "zipa_large": {
+  "inventory_vs_mean_tokens": {
+   "rho": -0.14869245203613388,
+   "p": 0.4591794533253585,
+   "n": 27
+  },
+  "inventory_vs_mean_duration": {
+   "rho": 0.023864220697157285,
+   "p": 0.9059479866475412,
+   "n": 27
+  },
+  "per_vs_mean_tokens": {
+   "rho": -0.013738360715702906,
+   "p": 0.9457763126535056,
+   "n": 27
+  },
+  "inventory_vs_per_controlling_mean_tokens": {
+   "rho_partial": 0.015573688455206798,
+   "p": 0.9385451587496152,
+   "n": 27
+  }
+ },
+ "allosaurus": {
+  "inventory_vs_mean_tokens": {
+   "rho": -0.14869245203613388,
+   "p": 0.4591794533253585,
+   "n": 27
+  },
+  "inventory_vs_mean_duration": {
+   "rho": 0.023864220697157285,
+   "p": 0.9059479866475412,
+   "n": 27
+  },
+  "per_vs_mean_tokens": {
+   "rho": 0.0641025641025641,
+   "p": 0.7507486743218753,
+   "n": 27
+  },
+  "inventory_vs_per_controlling_mean_tokens": {
+   "rho_partial": -0.09203077538124596,
+   "p": 0.6479953322291283,
+   "n": 27
+  }
+ }
+}

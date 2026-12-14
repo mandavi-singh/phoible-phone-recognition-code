@@ -1,0 +1,12 @@
+{
+ "config": "gu_in",
+ "manifest": "manifests\\phone\\gu_in.csv",
+ "n_clips": 48,
+ "n_unique_sentences": 48,
+ "n_tokens_total": 5082,
+ "n_retroflex_total": 202,
+ "n_breathy_total": 79,
+ "audio_mb": 28.82,
+ "wall_seconds": 932.2,
+ "parquet_deleted": true
+}

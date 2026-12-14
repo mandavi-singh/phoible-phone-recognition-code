@@ -1,0 +1,5 @@
+language_key,model,allosaurus_lang_id,target,n_clips,n_reference_tokens,correct,substituted,deleted,category_accuracy,note
+assamese,allosaurus,asm,BR,2,0,0,0,0,,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+assamese,allosaurus,asm,RF,2,2,0,1,1,0.0,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+telugu,allosaurus,tel,BR,2,4,0,4,0,0.0,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.
+telugu,allosaurus,tel,RF,2,16,3,12,1,0.1875,Pilot only. CLS orthographic reference + existing text-level category aligner; not full phone or acoustic accuracy.

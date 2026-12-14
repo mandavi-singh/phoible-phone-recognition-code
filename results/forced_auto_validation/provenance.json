@@ -1,0 +1,12 @@
+{
+  "directory": "results\\forced_auto_validation",
+  "selection_version": "v1_sentence_id_hash",
+  "status": "superseded_duplicate_sentences",
+  "note": "Selection hashed the FLEURS sentence id, so the 20 slots contained only 8 unique sentences (speakers share sentence ids). CIs from this run are not valid as n=20.",
+  "files": [
+    "kannada_per_clip.csv",
+    "tamil_per_clip.csv",
+    "per_clip.csv",
+    "manifest.json"
+  ]
+}

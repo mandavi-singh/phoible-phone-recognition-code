@@ -1,0 +1,127 @@
+{
+  "run": "results/forced_auto_validation_small",
+  "language": "kannada",
+  "cer_definition": "character edit distance (raw strings, no normalisation) / reference length",
+  "conditions": {
+    "forced": {
+      "clips": 20,
+      "sentences": 20,
+      "median_cer_all": 1.7429,
+      "median_cer_cluster_ci_all": [
+        1.4559,
+        2.3317
+      ],
+      "pooled_cer_secondary": 1.7026,
+      "clean_clips": 0,
+      "median_cer_clean": null,
+      "median_cer_clean_cluster_ci": null,
+      "cer_min": 0.9447,
+      "cer_max": 3.5333
+    },
+    "auto": {
+      "clips": 20,
+      "sentences": 20,
+      "median_cer_all": 1.7429,
+      "median_cer_cluster_ci_all": [
+        1.4559,
+        2.3317
+      ],
+      "pooled_cer_secondary": 1.7026,
+      "clean_clips": 0,
+      "median_cer_clean": null,
+      "median_cer_clean_cluster_ci": null,
+      "cer_min": 0.9447,
+      "cer_max": 3.5333
+    }
+  },
+  "loop_onset": {
+    "clips": 20,
+    "zero_prefix_match": 20,
+    "at_least_3_prefix_words": 0,
+    "zero_char_prefix": 20,
+    "median_char_prefix": 0.0,
+    "clips_with_any_first3_ref_word": 0,
+    "median_hypothesis_words": 1.0,
+    "median_prefix_match": 0.0,
+    "examples": [
+      {
+        "clip_id": "d73ad9cdb21dd5d6",
+        "sentence_id": 1647,
+        "cer": 1.7459,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 3.623,
+        "max_8gram_count": 101,
+        "hypothesis_head": " ಸಾರಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲ",
+        "reference_head": "ವ್ಯಕ್ತಪಡಿಸಿದ ಅಭಿಪ್ರಾಯಗಳು, ಇತರೆಡೆಗೆ ದೊರೆಯುವ ವಿಸ್ತ್ರಿತ ಅಭಿಪ್ರಾ"
+      },
+      {
+        "clip_id": "da48a43c7603a341",
+        "sentence_id": 1549,
+        "cer": 1.7398,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 3.839,
+        "max_8gram_count": 107,
+        "hypothesis_head": " ಇರಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿ",
+        "reference_head": "ಈ ಸಿದ್ದಾಂತಗಳು ಸೂಚಿಸುವಂತೆ ಜನರು ಪ್ರೌಢಾವಸ್ಥೆಗೆ ತಲುಪುವಾಗ ಅವರ ಹಲವ"
+      },
+      {
+        "clip_id": "651eb1cc8b697555",
+        "sentence_id": 1581,
+        "cer": 2.2316,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 3.839,
+        "max_8gram_count": 107,
+        "hypothesis_head": " ಎರಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿ",
+        "reference_head": "ಅಮೇಜಾನ್ ಭೂಮಿಯ ಮೇಲಿನ ಅತ್ಯಂತ ಅಗಲದ ನದಿ ಕೂಡಾ ಆಗಿದ್ದು, ಕೆಲವು ಕಡೆಗ"
+      },
+      {
+        "clip_id": "75c58329f2aed01e",
+        "sentence_id": 1602,
+        "cer": 1.1582,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 3.803,
+        "max_8gram_count": 106,
+        "hypothesis_head": " ಸಾರಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲಿಲ",
+        "reference_head": "ಮೇಜರ್ ಕ್ಯಾನ್ ಪಾಕಪದ್ದತಿಯು, ಮೆಡಿಟರೇನಿಯನ್‍‌ನಲ್ಲಿನ ಸಹಜವಾದ ಪ್ರದೇಶ"
+      },
+      {
+        "clip_id": "a95c07fb1b1d8c06",
+        "sentence_id": 1512,
+        "cer": 1.005,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 3.803,
+        "max_8gram_count": 106,
+        "hypothesis_head": " ಸಿರಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕಿಕ",
+        "reference_head": "ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಫರ್"
+      },
+      {
+        "clip_id": "93d6543f6b1bd3e2",
+        "sentence_id": 1588,
+        "cer": 2.0833,
+        "word_prefix_match": 0,
+        "char_prefix_match": 0,
+        "first3_ref_words_in_hypothesis": 0,
+        "hypothesis_word_count": 1,
+        "periodic_mass": 1.327,
+        "max_8gram_count": 37,
+        "hypothesis_head": " ಸಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರಿಕಾರ",
+        "reference_head": "ಪೋಲಿಸರು ಹೇಳುವಂತೆ, ಫೋಟೋಗ್ರಾಫರ್‍‌ನಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದ ವಾಹನ ಚಾಲಕ ಕ"
+      }
+    ]
+  }
+}

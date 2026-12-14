@@ -1,0 +1,33 @@
+{
+  "computed": {
+    "n": 104,
+    "set": [
+      "a",
+      "aː",
+      "e",
+      "i",
+      "iː",
+      "o",
+      "u",
+      "uː",
+      "ɔ",
+      "ə"
+    ],
+    "mean_cov": 0.5683,
+    "macro_cov": 0.5413,
+    "fam_cov": {
+      "Austroasiatic": 0.4231,
+      "Dravidian": 0.5637,
+      "Indo-Aryan": 0.4438,
+      "Tibeto-Burman": 0.7345
+    },
+    "langs_under_50pct": 42
+  },
+  "checks": {
+    "mean_cov": true,
+    "macro_cov": true,
+    "fam_cov": true,
+    "langs_under_50pct": true
+  },
+  "all_passed": true
+}

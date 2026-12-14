@@ -1,0 +1,41 @@
+{
+ "status": "fresh decode determinism check",
+ "clips_per_language": 2,
+ "languages": [
+  "ta_in",
+  "ru_ru",
+  "vi_vn"
+ ],
+ "reports": {
+  "ta_in": {
+   "clips": [
+    "2316c5e5feab496f",
+    "e3ee078c31d085ee"
+   ],
+   "compared": 2,
+   "mismatches": [],
+   "a_equals_b": true,
+   "a_equals_shipped": true
+  },
+  "ru_ru": {
+   "clips": [
+    "3f850b9843376f88",
+    "8fa8d112e1d8cd36"
+   ],
+   "compared": 2,
+   "mismatches": [],
+   "a_equals_b": true,
+   "a_equals_shipped": true
+  },
+  "vi_vn": {
+   "clips": [
+    "3cfc002a85ca9246",
+    "a7ce1ebe14802c9d"
+   ],
+   "compared": 2,
+   "mismatches": [],
+   "a_equals_b": true,
+   "a_equals_shipped": true
+  }
+ }
+}

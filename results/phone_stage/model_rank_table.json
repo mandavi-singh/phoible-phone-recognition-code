@@ -1,0 +1,42 @@
+{
+ "note": "Descriptive only. Three models; no correlation, no p-value, no quality ranking. PER and RF recall are both pooled over the 12 Indic-core languages so the ranks share a scope. Rank 1 is best: lowest PER, highest RF recall. The prior all-27 PER / scored-language RF table and its ascending RF rank were wrong and are superseded.",
+ "scope": "indic_core_12_languages",
+ "models": [
+  {
+   "model": "zipa_large",
+   "role": "primary",
+   "scope": "indic_core_12_languages",
+   "n_languages": 12,
+   "class_per_pooled": 0.1659,
+   "rf_recall_pooled": 0.5689,
+   "br_recall_pooled": 0.0012,
+   "per_rank": 1,
+   "rf_rank": 1,
+   "rank_gap_per_minus_rf": 0
+  },
+  {
+   "model": "allosaurus",
+   "role": "primary",
+   "scope": "indic_core_12_languages",
+   "n_languages": 12,
+   "class_per_pooled": 0.2382,
+   "rf_recall_pooled": 0.1545,
+   "br_recall_pooled": 0.0671,
+   "per_rank": 3,
+   "rf_rank": 2,
+   "rank_gap_per_minus_rf": 1
+  },
+  {
+   "model": "wav2vec2_espeak",
+   "role": "extension_posthoc",
+   "scope": "indic_core_12_languages",
+   "n_languages": 12,
+   "class_per_pooled": 0.1956,
+   "rf_recall_pooled": 0.1021,
+   "br_recall_pooled": 0.0,
+   "per_rank": 2,
+   "rf_rank": 3,
+   "rank_gap_per_minus_rf": -1
+  }
+ ]
+}

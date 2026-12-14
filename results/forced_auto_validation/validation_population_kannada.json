@@ -1,0 +1,5 @@
+{
+  "dataset": "google/fleurs",
+  "config": "kn_in",
+  "available_validation_clips": 368
+}

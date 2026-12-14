@@ -1,0 +1,122 @@
+[
+  {
+    "language_key": "telugu",
+    "model": "allosaurus",
+    "utterance_id": "telugu_000012",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 26,
+    "reference": "lx",
+    "hypothesis_window": [
+      "l̪"
+    ]
+  },
+  {
+    "language_key": "telugu",
+    "model": "allosaurus",
+    "utterance_id": "telugu_000063",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 22,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  },
+  {
+    "language_key": "gujarati",
+    "model": "allosaurus",
+    "utterance_id": "gujarati_000086",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 22,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪ʰ"
+    ]
+  },
+  {
+    "language_key": "gujarati",
+    "model": "allosaurus",
+    "utterance_id": "gujarati_000086",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 116,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  },
+  {
+    "language_key": "gujarati",
+    "model": "allosaurus",
+    "utterance_id": "gujarati_000037",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 64,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  },
+  {
+    "language_key": "gujarati",
+    "model": "allosaurus",
+    "utterance_id": "gujarati_000037",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 79,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  },
+  {
+    "language_key": "kannada",
+    "model": "allosaurus",
+    "utterance_id": "kannada_000024",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 62,
+    "reference": "lx",
+    "hypothesis_window": [
+      "l̪"
+    ]
+  },
+  {
+    "language_key": "kannada",
+    "model": "allosaurus",
+    "utterance_id": "kannada_000044",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 49,
+    "reference": "dx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  },
+  {
+    "language_key": "kannada",
+    "model": "allosaurus",
+    "utterance_id": "kannada_000044",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 75,
+    "reference": "lx",
+    "hypothesis_window": [
+      "l̪"
+    ]
+  },
+  {
+    "language_key": "malayalam",
+    "model": "allosaurus",
+    "utterance_id": "malayalam_000014",
+    "target": "RF",
+    "error_type": "dental",
+    "reference_position": 20,
+    "reference": "tx",
+    "hypothesis_window": [
+      "t̪"
+    ]
+  }
+]

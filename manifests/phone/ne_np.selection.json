@@ -1,0 +1,682 @@
+{
+ "config": "ne_np",
+ "split": "test",
+ "group": "indic_core",
+ "policy_id": "phone_stage_v1",
+ "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "stop_reason": "category_target_met",
+ "n_sentences": 44,
+ "n_tokens_total": 4535,
+ "n_retroflex_total": 126,
+ "n_breathy_total": 100,
+ "n_recordings_over_30s": 2,
+ "n_g2p_failed": 22,
+ "g2p_failed_sentences": [
+  {
+   "sentence_id": 1827,
+   "source_file": "18318404259390081982.wav",
+   "row_index": 387,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1786,
+   "source_file": "8748885303696885260.wav",
+   "row_index": 680,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1722,
+   "source_file": "1814342787762284764.wav",
+   "row_index": 375,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1716,
+   "source_file": "6158771091387079253.wav",
+   "row_index": 572,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1875,
+   "source_file": "8035095140067232824.wav",
+   "row_index": 654,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1979,
+   "source_file": "8020838285406864543.wav",
+   "row_index": 651,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1712,
+   "source_file": "5480676495543831672.wav",
+   "row_index": 544,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1684,
+   "source_file": "18320240045341951995.wav",
+   "row_index": 388,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1835,
+   "source_file": "13092295651200621887.wav",
+   "row_index": 138,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1830,
+   "source_file": "6878430676137163356.wav",
+   "row_index": 607,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1779,
+   "source_file": "3701764843384107511.wav",
+   "row_index": 473,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1708,
+   "source_file": "14377635137968639855.wav",
+   "row_index": 203,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1988,
+   "source_file": "11881678486077572515.wav",
+   "row_index": 84,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1782,
+   "source_file": "8138205526569741967.wav",
+   "row_index": 657,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1955,
+   "source_file": "3736364659127530859.wav",
+   "row_index": 476,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1967,
+   "source_file": "3063922228147773004.wav",
+   "row_index": 443,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1946,
+   "source_file": "3346388297487456217.wav",
+   "row_index": 456,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1710,
+   "source_file": "3398059502162473321.wav",
+   "row_index": 459,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1846,
+   "source_file": "1141841159536450259.wav",
+   "row_index": 59,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1896,
+   "source_file": "5620145334105908822.wav",
+   "row_index": 549,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1705,
+   "source_file": "13325049536589181239.wav",
+   "row_index": 148,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1832,
+   "source_file": "15955946461175592372.wav",
+   "row_index": 280,
+   "error": "IndexError"
+  }
+ ],
+ "n_test_rows": 726,
+ "n_unique_sentences_under_30s": 342,
+ "sentence_cap": 100,
+ "recordings": [
+  {
+   "sentence_id": 1742,
+   "source_file": "6173900012917548292.wav",
+   "row_index": 573,
+   "duration_s": 8.16,
+   "raw_transcription": "हङकङ टापूले हङकङको क्षेत्रलाई यसको नाम दिन्छ र यस ठाउँमा धेरै पर्यटकहरू केन्द्रित छन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h a ng k a ng tx aa p uu l ee h a ng k a ng k o k sx ee t r a l aa ii y a s k o n aa m d i n ch r a y a s txh aa u mq m aa dh ee r ei p a r y a tx k a h r uu k ee n d r i t ch a n",
+   "n_tokens": 77,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1677,
+   "source_file": "7049391692249286035.wav",
+   "row_index": 614,
+   "duration_s": 8.76,
+   "raw_transcription": "आज, आफ्नो पखेटा खुम्च्याउन नसक्ने एकमात्र कीराहरू फिरफिरे ड्र्यागन फ्लाई र मेफ्लाईहरू हुन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "aa j aa ph n o p a kh ee tx aa kh u m c y aa u n n a s a k n ee ee k m aa t r k ii r aa h r uu ph i r ph i r ee dx r a y aa g a n ph l aa ii r a m ee ph l aa ii h r uu h u n",
+   "n_tokens": 73,
+   "n_retroflex": 2,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1774,
+   "source_file": "10900366832754657020.wav",
+   "row_index": 39,
+   "duration_s": 15.96,
+   "raw_transcription": "ब्रिटिस र संयुक्त राज्यको मुद्रा लिएको भए तापनि टाढाका टापुहरूमा क्रेडिट कार्डहरू सम्भवतः स्वीकार्य नहुन सक्छन्; स्वीकार्य भुक्तानी विधि के हो भनी निर्धारण गर्न मालिकसँग अग्रिम रूपमा कुरा गर्नुहोस्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "b r i tx i s r a s a q y u k t r aa j y a k o m u d r aa l i ee k o bh a ee t aa p n i tx aa dxh aa k aa tx aa p u h r uu m aa k r ee dx i tx k aa r dx a h r uu s a m bh a w t a hq s w ii k aa r y n a h u n s a k ch a n s w ii k aa r y bh u k t aa n ii w i dh i k ee h o bh a n ii n i r dh aa r a nx g a r n m aa l i k s a mq g a g r i m r uu p m aa k u r aa g a r n u h o s",
+   "n_tokens": 165,
+   "n_retroflex": 7,
+   "n_breathy": 7
+  },
+  {
+   "sentence_id": 1806,
+   "source_file": "5141848892480637999.wav",
+   "row_index": 520,
+   "duration_s": 11.4,
+   "raw_transcription": "पहिले हालको जस्तो प्रकाश प्रदूषणको समस्या थिएन। आधुनिक समयमा बनेकोभन्दा पुग्न सजिला तिनीहरू प्राय: शहर वा क्याम्पसहरूमा अवस्थित थिए।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p a h i l ee h aa l k o j a s t o p r a k aa sh p r a d uu sx a nx k o s a m a s y aa th i ee n aa dh u n i k s a m a y m aa b a n ee k o bh a n d aa p u g n s a j i l aa t i n ii h r uu p r aa y sh a h a r w aa k y aa m p a s a h r uu m aa a w a s th i t th i ee",
+   "n_tokens": 118,
+   "n_retroflex": 2,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1713,
+   "source_file": "17102462686039502569.wav",
+   "row_index": 331,
+   "duration_s": 13.86,
+   "raw_transcription": "गोमा यथोचित सुरक्षित भए तापनि गोमा बाहिरका कुनै पनि भ्रमणहरूमा उत्तरी किभु प्रान्तमा रहेको संघर्षको अवस्था बुझ्न अनुसन्धान गर्नु पर्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "g o m aa y a th o c i t s u r a k sx i t bh a ee t aa p n i g o m aa b aa h i r k aa k u n ei p a n i bh r a m nx a h r uu m aa u t t r ii k i bh u p r aa n t a m aa r a h ee k o s a q gh a r sx a k o a w a s th aa b u jh n a n u s a n dh aa n g a r n u p a r ch",
+   "n_tokens": 118,
+   "n_retroflex": 3,
+   "n_breathy": 6
+  },
+  {
+   "sentence_id": 1717,
+   "source_file": "14273634583742374690.wav",
+   "row_index": 200,
+   "duration_s": 11.52,
+   "raw_transcription": "पानी भित्रको भू-बनोटको कारण फिर्ता प्रवाह केही गहिरो खण्डहरूमा केन्द्रित हुन्छ, र त्यहाँ पानीको गहिराइमा एक द्रुत प्रवाह उत्पन्न हुन सक्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p aa n ii bh i t r a k o bh uu bh b a n o tx k o k aa r a nx ph i r t aa p r a w aa h k ee h ii g a h i r o kh a nx dx a h a r uu m aa k ee n d r i t h u n ch r a t y a h aa mq p aa n ii k o g a h i r aa i m aa ee k d r u t p r a w aa h u t p a n n h u n s a k ch",
+   "n_tokens": 117,
+   "n_retroflex": 4,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1958,
+   "source_file": "3048444123262894110.wav",
+   "row_index": 442,
+   "duration_s": 10.08,
+   "raw_transcription": "शहर देशका अन्य शहरहरूभन्दा बिल्कुलै विपरित हो किनभने यसमा अफ्रिकीभन्दा अरबी मौलिकता बढी छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "sh a h a r d ee sh k aa a n y sh a h r a h r uu bh a n d aa b i l k u l ei w i p r i t h o k i n a bh n ee y a s m aa a ph r i k ii bh a n d aa a r a b ii m ou l i k t aa b a dxh ii ch a",
+   "n_tokens": 82,
+   "n_retroflex": 0,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1926,
+   "source_file": "6222541828913242783.wav",
+   "row_index": 574,
+   "duration_s": 8.04,
+   "raw_transcription": "मनोविज्ञानसहित विज्ञानका सबै मुद्दाहरूमा एरिसटोटलको विचार स्वीकारियो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m a n o w i j nj aa n s a h i t w i j nj aa n k aa s a b ei m u d d aa h r uu m aa ee r i s tx o tx a l k o w i c aa r s w ii k aa r i y o",
+   "n_tokens": 62,
+   "n_retroflex": 2,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1992,
+   "source_file": "10238937973437112566.wav",
+   "row_index": 9,
+   "duration_s": 13.02,
+   "raw_transcription": "लोकप्रिय रूपमा प्रयोगमा रहेको सफारी शब्दले विशेषगरी सवानामा सानदार अफ्रिकी वन्यजन्तुहरू हेर्नका लागि गरिने जमिन माथिको यात्रालाई बुझाउँछ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "l o k a p r i y r uu p m aa p r a y o g m aa r a h ee k o s a ph aa r ii sh a b d a l ee w i sh ee sx a g r ii s a w aa n aa m aa s aa n d aa r a ph r i k ii w a n y a j a n t u h r uu h ee r n a k aa l aa g i g a r i n ee j a m i n m aa th i k o y aa t r aa l aa ii b u jh aa u mq ch",
+   "n_tokens": 125,
+   "n_retroflex": 1,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1757,
+   "source_file": "5448920941829862876.wav",
+   "row_index": 539,
+   "duration_s": 13.8,
+   "raw_transcription": "अन्यत्र परिवर्तनले सेल मृत्यु वा क्यान्सर निम्त्याउन सक्ने हुनाले जीवाणु रेखा कोषहरूमा हुने उत्परिवर्तन बच्चालाई दिन सकिन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a n y a t r p a r i w a r t a n l ee s ee l m rq t y u w aa k y aa n s a r n i m t y aa u n s a k n ee h u n aa l ee j ii w aa nx u r ee kh aa k o sx h a r uu m aa h u n ee u t p a r i w a r t a n b a c c aa l aa ii d i n s a k i n ch",
+   "n_tokens": 106,
+   "n_retroflex": 2,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1755,
+   "source_file": "847796258515695326.wav",
+   "row_index": 669,
+   "duration_s": 3.96,
+   "raw_transcription": "गभर्नर जनरलको कार्यालयबाहिर बम विस्फोट भयो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "g a bh a r n a r j a n r a l k o k aa r y aa l y a b aa h i r b a m w i s ph o tx bh a y o",
+   "n_tokens": 42,
+   "n_retroflex": 1,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1681,
+   "source_file": "3134533728810076623.wav",
+   "row_index": 448,
+   "duration_s": 15.36,
+   "raw_transcription": "यद्यपि यो एक्लो छैन, परीक्षण (परीक्षण भनेको एक जाँच हो जुन एक वा बढी सम्भावित परिकल्पनाहरू हटाउन प्रयोग गरिन्छ), प्रश्नहरू सोध्नाले र अवलोकन गर्नाले पनि वैज्ञानिक अनुसन्धानलाई मार्गदर्शन गर्दछ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "y a d y a p i y o ee k l o ch ei n p a r ii k sx a nx p a r ii k sx a nx bh a n ee k o ee k j aa mq c h o j u n ee k w aa b a dxh ii s a m bh aa w i t p a r i k a l p a n aa h r uu h a tx aa u n p r a y o g g a r i n ch p r a sh n a h r uu s o dh n aa l ee r a a w a l o k a n g a r n aa l ee p a n i w ei j nj aa n i k a n u s a n dh aa n l aa ii m aa r g a d a r sh a n g a r d a ch",
+   "n_tokens": 171,
+   "n_retroflex": 5,
+   "n_breathy": 5
+  },
+  {
+   "sentence_id": 1821,
+   "source_file": "14203218721577768526.wav",
+   "row_index": 196,
+   "duration_s": 10.26,
+   "raw_transcription": "मस्तिष्क प्याथोलोजी र व्यवहारबिचको पारस्परिक सम्बन्धले वैज्ञानिकहरूलाई उनीहरूको अनुसन्धानमा सहयोग गर्दछ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m a s t i sx k p y aa th o l o j ii r a w y a w a h aa r b i c k o p aa r a s p a r i k s a m b a n dh a l ee w ei j nj aa n i k h a r uu l aa ii u n ii h r uu k o a n u s a n dh aa n m aa s a h y o g g a r d a ch",
+   "n_tokens": 97,
+   "n_retroflex": 1,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1972,
+   "source_file": "13853483289221015431.wav",
+   "row_index": 178,
+   "duration_s": 3.24,
+   "raw_transcription": "उनीहरूका प्वाँख भएको र उड्न सक्ने भएका हुनाले धेरै मान्छेहरूले तिनीहरूलाई डायनासोरको रूपमा सोच्दैनन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "u n ii h r uu k aa p w aa mq kh bh a ee k o r a u dx n s a k n ee bh a ee k aa h u n aa l ee dh ee r ei m aa n ch ee h r uu l ee t i n ii h r uu l aa ii dx aa y n aa s o r k o r uu p m aa s o c d ei n a n",
+   "n_tokens": 86,
+   "n_retroflex": 2,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1916,
+   "source_file": "5213594074368470895.wav",
+   "row_index": 524,
+   "duration_s": 14.7,
+   "raw_transcription": "जर्मनीमा बेक गरिएका धेरैजसो खानेकुरामा बदाम, हेजलनट र रूखमा फल्ने ओखर जातका अन्य फलहरू पनि हालिएका हुन्छन्। लोकप्रिय केकहरू विशेष गरी एक कप कडा कफीसँग खाँदा जोडी मिल्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a r m a n ii m aa b ee k g a r i ee k aa dh ee r ei j s o kh aa n ee k u r aa m aa b a d aa m h ee j a l n a tx r a r uu kh m aa ph a l n ee o kh a r j aa t k aa a n y ph a l a h r uu p a n i h aa l i ee k aa h u n ch a n l o k a p r i y k ee k a h r uu w i sh ee sx g a r ii ee k k a p k a dx aa k a ph ii s a mq g kh aa mq d aa j o dx ii m i l ch",
+   "n_tokens": 151,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1824,
+   "source_file": "3531970244660944494.wav",
+   "row_index": 470,
+   "duration_s": 17.88,
+   "raw_transcription": "इजिप्टको भ्याली अफ द डेडको गिजा पठार वा “गिजा नेक्रोपोलिस” मा थुप्रै पिरामिडहरू अवस्थित छन् (जसमध्ये द ग्रेट पिरामिड सबैभन्दा ठूलो हो), धेरै साना चिहानहरू, धेरै मन्दिरहरू र ग्रेट स्फिङ्क्स छन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i j i p tx a k o bh y aa l ii a ph d a dx ee dx k o g i j aa p a txh aa r w aa g i j aa n ee k r o p o l i s m aa th u p r ei p i r aa m i dx a h r uu a w a s th i t ch a n j a s m a dh y ee d a g r ee tx p i r aa m i dx s a b ei bh a n d aa txh uu l o h o dh ee r ei s aa n aa c i h aa n a h r uu dh ee r ei m a n d i r a h r uu r a g r ee tx s ph i ng k s ch a n",
+   "n_tokens": 157,
+   "n_retroflex": 9,
+   "n_breathy": 5
+  },
+  {
+   "sentence_id": 1867,
+   "source_file": "16768160816883633784.wav",
+   "row_index": 316,
+   "duration_s": 9.36,
+   "raw_transcription": "बिरूवाहरूले अक्सिजन बनाउँछन् जुन मानवले श्वास फेर्दा लिन्छ र तिनीहरूले कार्बन‍-डाइअक्साइड लिन्छन् जुन मानवले फ्याँक्छन् (अर्थात्, श्वास फ्याँक्छन्)।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "b i r uu w aa h r uu l ee a k s i j a n b a n aa u mq ch a n j u n m aa n a w l ee sh w aa s ph ee r d aa l i n ch r a t i n ii h r uu l ee k aa r b a n a bh dx aa i a k s aa i dx l i n ch a n j u n m aa n a w l ee ph y aa mq k ch a n a r th aa t sh w aa s ph y aa mq k ch a n",
+   "n_tokens": 119,
+   "n_retroflex": 2,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1895,
+   "source_file": "15542759993886792948.wav",
+   "row_index": 255,
+   "duration_s": 10.44,
+   "raw_transcription": "ग्रिकको ज्ञानमा गिरावट आउँदा, पश्चिमले आफूलाई आफ्नो ग्रिक दार्शनिक र वैज्ञानिक जराबाट टाढा भएको पायो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "g r i k k o j nj aa n m aa g i r aa w a tx aa u mq d aa p a sh c i m l ee aa ph uu l aa ii aa ph n o g r i k d aa r sh a n i k r a w ei j nj aa n i k j a r aa b aa tx tx aa dxh aa bh a ee k o p aa y o",
+   "n_tokens": 84,
+   "n_retroflex": 3,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1793,
+   "source_file": "2043653606395203268.wav",
+   "row_index": 399,
+   "duration_s": 13.62,
+   "raw_transcription": "यदि तपाईंले देशका सडकहरू सवारी चलाउनका लागि प्रयोग गर्नुहुन्न भने, आफ्नो बारेमा विवेकशक्ति राख्नुहोस् जसमा ठाडो श्रेणी, साँघुरो मार्ग र धारिलो वक्र प्रमुख हुन्छन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "y a d i t a p aa ii q l ee d ee sh k aa s a dx k a h r uu s a w aa r ii c a l aa u n k aa l aa g i p r a y o g g a r n u h u n n bh a n ee aa ph n o b aa r ee m aa w i w ee k sh a k t i r aa kh n u h o s j a s m aa txh aa dx o sh r ee nx ii s aa mq gh u r o m aa r g r a dh aa r i l o w a k r p r a m u kh h u n ch a n",
+   "n_tokens": 139,
+   "n_retroflex": 4,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1700,
+   "source_file": "10153402529052213066.wav",
+   "row_index": 3,
+   "duration_s": 5.7,
+   "raw_transcription": "यो मारियामुनि पातलो र हाइल्यान्डहरू मुनि बाक्लो हुन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "y o m aa r i y aa m u n i p aa t l o r a h aa i l y aa n dx a h r uu m u n i b aa k l o h u n ch",
+   "n_tokens": 44,
+   "n_retroflex": 1,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1819,
+   "source_file": "718130257464284564.wav",
+   "row_index": 619,
+   "duration_s": 10.68,
+   "raw_transcription": "प्राचीन चीनसँग विभिन्न समय अवधिहरू देखाउने फरक तरिका थियो; चीनको प्रत्येक चरण वा सत्तामा रहेको परिवार विशिष्ट वंश थियो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p r aa c ii n c ii n s a mq g w i bh i n n s a m a y a w a dh i h r uu d ee kh aa u n ee ph a r a k t a r i k aa th i y o c ii n k o p r a t y ee k c a r a nx w aa s a t t aa m aa r a h ee k o p a r i w aa r w i sh i sx tx w a q sh th i y o",
+   "n_tokens": 107,
+   "n_retroflex": 3,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1943,
+   "source_file": "6258334558749581066.wav",
+   "row_index": 577,
+   "duration_s": 10.32,
+   "raw_transcription": "जति तनाव कम, त्यति बढी जीवन सकारात्मक हुने अवस्था रहेको हुन्छ। प्रत्येक व्यक्तिसँग पूर्ण शान्ति र सन्तुष्टि पाउने क्षमता रहेको हुन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a t i t a n aa w k a m t y a t i b a dxh ii j ii w a n s a k aa r aa t m a k h u n ee a w a s th aa r a h ee k o h u n ch p r a t y ee k w y a k t i s a mq g p uu r nx sh aa n t i r a s a n t u sx tx i p aa u n ee k sx a m t aa r a h ee k o h u n ch",
+   "n_tokens": 113,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1921,
+   "source_file": "16812840213906896264.wav",
+   "row_index": 319,
+   "duration_s": 9.72,
+   "raw_transcription": "अर्कोतर्फ, धेरै देशहरूमा बर्फिलो र हिउँ परेको अवस्था सामान्य हुन्छन् र वर्षभरि ट्राफिक अवरोध हुन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a r k o t a r ph dh ee r ei d ee sh h a r uu m aa b a r ph i l o r a h i u mq p a r ee k o a w a s th aa s aa m aa n y h u n ch a n r a w a r sx a bh r i tx r aa ph i k a w a r o dh h u n ch",
+   "n_tokens": 84,
+   "n_retroflex": 2,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1844,
+   "source_file": "9208452991125761242.wav",
+   "row_index": 701,
+   "duration_s": 7.92,
+   "raw_transcription": "चन्द्रमाको सतह चट्टानहरू र धूलोले बनेको छ। चन्द्रमाको बाहिरी सतहलाई क्रस्ट भनिन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c a n d r a m aa k o s a t a h c a tx tx aa n a h r uu r a dh uu l o l ee b a n ee k o ch a c a n d r a m aa k o b aa h i r ii s a t h a l aa ii k r a s tx bh a n i n ch",
+   "n_tokens": 76,
+   "n_retroflex": 3,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1799,
+   "source_file": "4108800875389248622.wav",
+   "row_index": 488,
+   "duration_s": 8.16,
+   "raw_transcription": "बुधबारको कार्यक्रमबाहेक कार्पानेडोले च्याम्पियनसिपमा दुई अलग दौडहरूमा प्रतिस्पर्धा गरे।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "b u dh b aa r k o k aa r y a k r a m a b aa h ee k k aa r p aa n ee dx o l ee c y aa m p i y n a s i p m aa d u ii a l a g d ou dx h a r uu m aa p r a t i s p a r dh aa g a r ee",
+   "n_tokens": 79,
+   "n_retroflex": 2,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1825,
+   "source_file": "12274660201212149535.wav",
+   "row_index": 107,
+   "duration_s": 7.8,
+   "raw_transcription": "तपाईं कार्यको नजिक हुन चाहनुहुन्छ भने सङ्गीतको नजिक एउटा क्याम्पिङ क्षेत्र प्राप्त गर्न छिट्टै पुग्नु पर्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a p aa ii q k aa r y a k o n a j i k h u n c aa h n u h u n ch bh a n ee s a ng g ii t k o n a j i k ee u tx aa k y aa m p i ng k sx ee t r p r aa p t g a r n ch i tx tx ei p u g n u p a r ch",
+   "n_tokens": 86,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1822,
+   "source_file": "15593109315103632499.wav",
+   "row_index": 257,
+   "duration_s": 15.24,
+   "raw_transcription": "मोरक्कोको सुल्तानले शहरलाई डारः एल बडय़ाको रूपमा पुनर्निर्माण गरे र यसलाई त्यहाँ व्यापारिक आधारहरू बनाउने स्पेनका व्यापारीहरूले क्यासाब्लान्काको नाम दिए।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m o r a k k o k o s u l t aa n l ee sh a h r a l aa ii dx aa r hq ee l b a dx y aa k o r uu p m aa p u n a r n i r m aa nx g a r ee r a y a s l aa ii t y a h aa mq w y aa p aa r i k aa dh aa r a h r uu b a n aa u n ee s p ee n k aa w y aa p aa r ii h r uu l ee k y aa s aa b l aa n k aa k o n aa m d i ee",
+   "n_tokens": 132,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1938,
+   "source_file": "5499678271011650611.wav",
+   "row_index": 545,
+   "duration_s": 12.9,
+   "raw_transcription": "अस्पतालले अरू मानिसहरूलाई सम्भाव्य संक्रमणको रोकथाम गर्न बिरामीलाई अलग गर्नु पर्ने कुरा समावेश गर्दै, संक्रमण नियन्त्रणको लागि प्रोटोकलको पालना गरेको छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a s p a t aa l l ee a r uu m aa n i s h a r uu l aa ii s a m bh aa w y s a q k r a m a nx k o r o k th aa m g a r n b i r aa m ii l aa ii a l a g g a r n u p a r n ee k u r aa s a m aa w ee sh g a r d ei s a q k r a m a nx n i y a n t r a nx k o l aa g i p r o tx o k a l k o p aa l n aa g a r ee k o ch a",
+   "n_tokens": 138,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1818,
+   "source_file": "7078370180470727640.wav",
+   "row_index": 616,
+   "duration_s": 8.28,
+   "raw_transcription": "मानिसहरूले यो अनुमान गर्दैनन् कि घर फर्कने यात्रीहरूका लागि धैर्य र समझ पनि आवश्यक छन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m aa n i s h a r uu l ee y o a n u m aa n g a r d ei n a n k i gh a r ph a r k a n ee y aa t r ii h r uu k aa l aa g i dh ei r y r a s a m a jh p a n i aa w a sh y a k ch a n",
+   "n_tokens": 78,
+   "n_retroflex": 0,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1675,
+   "source_file": "2654532460547677228.wav",
+   "row_index": 426,
+   "duration_s": 7.68,
+   "raw_transcription": "तपाईंका लागि सिए शब्द सँगसँगै वाक्यको बीचमा पनि सबै नामहरू सधैँ ठूलो अक्षरबाट सुरु हुन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a p aa ii q k aa l aa g i s i ee sh a b d s a mq g s a mq g ei w aa k y a k o b ii c m aa p a n i s a b ei n aa m a h r uu s a dh ei mq txh uu l o a k sx a r a b aa tx s u r u h u n ch",
+   "n_tokens": 81,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1691,
+   "source_file": "7290445670600651136.wav",
+   "row_index": 623,
+   "duration_s": 9.24,
+   "raw_transcription": "केहि मार्गहरूमा ठूला कम्पनीहरूका आफ्नै विमानहरू छन् तर अन्य मार्ग र साना फर्महरूका लागि समस्या थियो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k ee h i m aa r g a h a r uu m aa txh uu l aa k a m p a n ii h r uu k aa aa ph n ei w i m aa n a h r uu ch a n t a r a n y m aa r g r a s aa n aa ph a r m a h a r uu k aa l aa g i s a m a s y aa th i y o",
+   "n_tokens": 89,
+   "n_retroflex": 1,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1699,
+   "source_file": "10989871381599787596.wav",
+   "row_index": 41,
+   "duration_s": 12.72,
+   "raw_transcription": "समूहका मानिसहरू सडकमा घुम्दै उपभोक्ताका सामानहरू लुट्न थालेपछि एक जना पर्यवेक्षकले बिश्केकलाई “अराजकता” राज्यमा घुलमिल हुने व्यक्ति भनेर वर्णन गरेका थिए।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s a m uu h k aa m aa n i s a h r uu s a dx a k m aa gh u m d ei u p bh o k t aa k aa s aa m aa n a h r uu l u tx n th aa l ee p ch i ee k j a n aa p a r y a w ee k sx a k l ee b i sh k ee k l aa ii a r aa j a k t aa r aa j y a m aa gh u l m i l h u n ee w y a k t i bh a n ee r w a r nx a n g a r ee k aa th i ee",
+   "n_tokens": 136,
+   "n_retroflex": 4,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1908,
+   "source_file": "9142586165819800981.wav",
+   "row_index": 698,
+   "duration_s": 6.18,
+   "raw_transcription": "यो कुनै क्रिया र कर्मबीच फरक छुट्याउने एक महत्त्वपूर्ण तरिका हो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "y o k u n ei k r i y aa r a k a r m a b ii c ph a r a k ch u tx y aa u n ee ee k m a h a t t w a p uu r nx t a r i k aa h o",
+   "n_tokens": 56,
+   "n_retroflex": 2,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1715,
+   "source_file": "11999781342147843185.wav",
+   "row_index": 93,
+   "duration_s": 16.02,
+   "raw_transcription": "मेट्रोमा नियमित घोषणा क्याटालानमा मात्र गरिन्छ तर योजनाबद्ध अवरोध स्वचालित प्रणालीले स्पेनिश, अङ्ग्रेजी, फ्रान्सेली, अरबी र जापानीजसहित विभिन्न भाषाहरूमा घोषणा गर्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m ee tx r o m aa n i y m i t gh o sx nx aa k y aa tx aa l aa n m aa m aa t r g a r i n ch t a r y o j n aa b a d dh a w a r o dh s w a c aa l i t p r a nx aa l ii l ee s p ee n i sh a ng g r ee j ii ph r aa n s ee l ii a r a b ii r a j aa p aa n ii j s a h i t w i bh i n n bh aa sx aa h r uu m aa gh o sx nx aa g a r ch",
+   "n_tokens": 137,
+   "n_retroflex": 8,
+   "n_breathy": 6
+  },
+  {
+   "sentence_id": 1903,
+   "source_file": "3991716375431288475.wav",
+   "row_index": 486,
+   "duration_s": 9.9,
+   "raw_transcription": "जब सबै उपलब्ध संसाधनहरू प्रभावकारी ढङ्गले सङ्गठनको कार्यात्मक विभागहरूमा प्रयोग गरिन्छ, रचनात्मकता र चतुरता थाहा हुन सक्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a b s a b ei u p l a b dh s a q s aa dh n a h r uu p r a bh aa w k aa r ii dxh a ng g a l ee s a ng g a txh a n k o k aa r y aa t m a k w i bh aa g h a r uu m aa p r a y o g g a r i n ch r a c n aa t m a k t aa r a c a t u r t aa th aa h aa h u n s a k ch",
+   "n_tokens": 114,
+   "n_retroflex": 1,
+   "n_breathy": 5
+  },
+  {
+   "sentence_id": 1810,
+   "source_file": "9987790093811793011.wav",
+   "row_index": 725,
+   "duration_s": 12.36,
+   "raw_transcription": "साना बच्चाहरूलाई हिंसात्मक भिडियो खेलहरूको बिक्री वा भाडामा प्रतिबन्ध लगाइने कानूनमा क्यालिफोर्नियाका गभर्नर अर्नोल्ड श्वार्जेनेगरले हस्ताक्षर गरे।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s aa n aa b a c c aa h r uu l aa ii h i q s aa t m a k bh i dx i y o kh ee l h a r uu k o b i k r ii w aa bh aa dx aa m aa p r a t i b a n dh l a g aa i n ee k aa n uu n m aa k y aa l i ph o r n i y aa k aa g a bh a r n a r a r n o l dx sh w aa r j ee n ee g a r l ee h a s t aa k sx a r g a r ee",
+   "n_tokens": 129,
+   "n_retroflex": 4,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1905,
+   "source_file": "5408377465900096567.wav",
+   "row_index": 535,
+   "duration_s": 7.86,
+   "raw_transcription": "चिसिनाउ मोल्डोभाको राजधानी हो। रूसी व्यापक रूपमा प्रयोग भए पनि त्यहाँको स्थानीय भाषा रोमनियान हो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c i s i n aa u m o l dx o bh aa k o r aa j dh aa n ii h o r uu s ii w y aa p a k r uu p m aa p r a y o g bh a ee p a n i t y a h aa mq k o s th aa n ii y bh aa sx aa r o m n i y aa n h o",
+   "n_tokens": 81,
+   "n_retroflex": 2,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1772,
+   "source_file": "5404855863267183056.wav",
+   "row_index": 534,
+   "duration_s": 6.78,
+   "raw_transcription": "तसर्थ, सङ्केत नलाई लेबलको रूपमा थप्ने सम्भावना रहेको छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a s a r th s a ng k ee t n a l aa ii l ee b a l k o r uu p m aa th a p n ee s a m bh aa w n aa r a h ee k o ch a",
+   "n_tokens": 50,
+   "n_retroflex": 0,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1953,
+   "source_file": "11539650974985392854.wav",
+   "row_index": 69,
+   "duration_s": 5.1,
+   "raw_transcription": "उनलाई पछि क्याम्ब्रिजको अडेनब्रुकको अस्पतालमा सारियो।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "u n l aa ii p a ch i k y aa m b r i j k o a dx ee n a b r u k k o a s p a t aa l m aa s aa r i y o",
+   "n_tokens": 45,
+   "n_retroflex": 1,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1753,
+   "source_file": "4291692961485384991.wav",
+   "row_index": 492,
+   "duration_s": 22.44,
+   "raw_transcription": "जबकि यो प्रायः एक गलत परम्परागत संस्कार मात्र हो, जुन कुनै व्यक्ति जस्तै “बिएन एलेभे” (राम्रोसँग ल्याइएको) को जस्तो व्यवहार गर्दै पेरिस जाने उत्तम तरिका भनेको तपाईंको उत्तम व्यवहार हुनु हो। यसले पुग्नलाई एकदमै सजिलो बनाउने छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a b k i y o p r aa y hq ee k g a l a t p a r a m p a r aa g a t s a q s k aa r m aa t r h o j u n k u n ei w y a k t i j a s t ei b i ee n ee l ee bh ee r aa m r o s a mq g l y aa i ee k o k o j a s t o w y a w a h aa r g a r d ei p ee r i s j aa n ee u t t a m t a r i k aa bh a n ee k o t a p aa ii q k o u t t a m w y a w a h aa r h u n u h o y a s l ee p u g n a l aa ii ee k a d m ei s a j i l o b a n aa u n ee ch a",
+   "n_tokens": 194,
+   "n_retroflex": 0,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1778,
+   "source_file": "14448653996397748011.wav",
+   "row_index": 206,
+   "duration_s": 6.12,
+   "raw_transcription": "टेलिभिजन रिपोर्टहरूले प्लान्टबाट सेतो धुवाँ आउँदै गरेको देखाउँछन्।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "tx ee l i bh i j a n r i p o r tx a h a r uu l ee p l aa n tx a b aa tx s ee t o dh u w aa mq aa u mq d ei g a r ee k o d ee kh aa u mq ch a n",
+   "n_tokens": 60,
+   "n_retroflex": 4,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1801,
+   "source_file": "5473734077238672345.wav",
+   "row_index": 543,
+   "duration_s": 15.12,
+   "raw_transcription": "हङकङको क्षितिज बनाउने भवनहरूको प्रदर्शनीलाई चम्किलो स्तम्भ चित्रमा मनपराइएको छ जसलाई भिक्टोरिया बन्दरगाहको पानीको उपस्थितिद्वारा स्पष्ट बनाइन्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h a ng k a ng k o k sx i t i j b a n aa u n ee bh a w n a h r uu k o p r a d a r sh a n ii l aa ii c a m k i l o s t a m bh c i t r a m aa m a n p a r aa i ee k o ch a j a s l aa ii bh i k tx o r i y aa b a n d a r a g aa h k o p aa n ii k o u p a s th i t i d w aa r aa s p a sx tx b a n aa i n ch",
+   "n_tokens": 134,
+   "n_retroflex": 4,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1746,
+   "source_file": "4590460943498477223.wav",
+   "row_index": 502,
+   "duration_s": 9.24,
+   "raw_transcription": "सूर्यबाट बोटबिरुवाहरूले प्रकाश संश्लेषण गरेर उनीहरूको खाना बनाउँछन्। तिनीहरूले पनि छायाँ प्रदान गर्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s uu r y a b aa tx b o tx b i r u w aa h r uu l ee p r a k aa sh s a q sh l ee sx a nx g a r ee r u n ii h r uu k o kh aa n aa b a n aa u mq ch a n t i n ii h r uu l ee p a n i ch aa y aa mq p r a d aa n g a r ch",
+   "n_tokens": 91,
+   "n_retroflex": 4,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1849,
+   "source_file": "11108266527395016027.wav",
+   "row_index": 47,
+   "duration_s": 9.96,
+   "raw_transcription": "तपाईंले नेशनल ट्रेजर सिनेमा हेर्नु भएको छ भने, स्वतन्त्रताको घोषणाको पछाडि खजाना नक्सा लेखिएको थियो भन्ने तपाईंलाई लाग्न सक्छ।",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a p aa ii q l ee n ee sh n a l tx r ee j a r s i n ee m aa h ee r n u bh a ee k o ch a bh a n ee s w a t a n t r a t aa k o gh o sx nx aa k o p a ch aa dx i kh a j aa n aa n a k s aa l ee kh i ee k o th i y o bh a n n ee t a p aa ii q l aa ii l aa g n s a k ch",
+   "n_tokens": 112,
+   "n_retroflex": 4,
+   "n_breathy": 4
+  }
+ ],
+ "note": "Selection uses reference text only. No recognizer output exists at this stage. Category counts are reference tokens in the study alphabet (CLS for Indic, espeak-ng IPA for controls), not PHOIBLE inventory counts."
+}

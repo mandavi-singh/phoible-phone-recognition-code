@@ -1,0 +1,35 @@
+{
+  "directory": "results\\forced_auto_validation_small",
+  "config_sha256": "f94ed31770c884b3b41215454ff7db9cf812853640b53d8508ac779d1f1185e2",
+  "payload": {
+    "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+    "max_length": 448,
+    "decoding": {
+      "do_sample": false,
+      "num_beams": 1,
+      "return_timestamps": false
+    },
+    "cap_policy": null,
+    "cap_table_sha256": null,
+    "selection_version": "v2_unique_clip",
+    "seed": 42,
+    "max_seconds": 30.0,
+    "versions": {
+      "transformers": "5.15.0",
+      "torch": "2.10.0+cpu"
+    }
+  },
+  "files": {
+    "kannada": {
+      "rows": 40,
+      "backfilled": 40,
+      "already_tagged": 0
+    },
+    "tamil": {
+      "rows": 40,
+      "backfilled": 40,
+      "already_tagged": 0
+    }
+  },
+  "thread_count_note": "earliest 16 clips were produced with the then-default torch thread count; results/forced_auto_validation_small/resume_verify_kannada.json re-decoded 2 of them under the current settings and both matched exactly"
+}

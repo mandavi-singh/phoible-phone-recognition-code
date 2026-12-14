@@ -1,0 +1,376 @@
+{
+ "config": "ml_in",
+ "split": "test",
+ "group": "indic_core",
+ "policy_id": "phone_stage_v1",
+ "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "stop_reason": "category_target_met",
+ "n_sentences": 25,
+ "n_tokens_total": 3336,
+ "n_retroflex_total": 321,
+ "n_breathy_total": 39,
+ "n_recordings_over_30s": 14,
+ "n_g2p_failed": 9,
+ "g2p_failed_sentences": [
+  {
+   "sentence_id": 1928,
+   "source_file": "10716187348951171310.wav",
+   "row_index": 34,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1776,
+   "source_file": "14619180708140710088.wav",
+   "row_index": 256,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1885,
+   "source_file": "2477726279198783364.wav",
+   "row_index": 540,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1805,
+   "source_file": "16042066333580714302.wav",
+   "row_index": 350,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1978,
+   "source_file": "12699159913733078357.wav",
+   "row_index": 150,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1702,
+   "source_file": "4037419850161077094.wav",
+   "row_index": 644,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1854,
+   "source_file": "4849922139684164390.wav",
+   "row_index": 678,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1981,
+   "source_file": "6448622066176716322.wav",
+   "row_index": 759,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1722,
+   "source_file": "11072451921522310827.wav",
+   "row_index": 57,
+   "error": "IndexError"
+  }
+ ],
+ "n_test_rows": 958,
+ "n_unique_sentences_under_30s": 343,
+ "sentence_cap": 100,
+ "recordings": [
+  {
+   "sentence_id": 1717,
+   "source_file": "15052671938741366197.wav",
+   "row_index": 284,
+   "duration_s": 17.58,
+   "raw_transcription": "അണ്ടർവാട്ടർ ടോപ്പോളജിയുടെ കാരണത്താൽ തിരിച്ചുള്ള ഒഴുക്ക് ഏതാണ്ട് ആഴത്തിലുള്ള ഭാഗങ്ങളിൽ കേന്ദ്രീകരിക്കുന്നു. ആഴത്തിലുള്ള വെള്ളത്തിലേക്കുള്ള അതിവേഗ പ്രവാഹം അവിടെ നിന്ന് രൂപപ്പെടാം.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a nx tx a rw w aa tx tx a rw tx oo p p oo lx a j i y u tx e k aa r a nx a t t aa lw t i r i c c u lx lx a o zh u k k ee t aa nx tx aa zh a t t i l u lx lx a bh aa g a ng ng a lx i lw k ee n d r ii k a r i k k u n n u aa zh a t t i l u lx lx a w e lx lx a t t i l ee k k u lx lx a a t i w ee g a p r a w aa h a q a w i tx e n i n n r uu p a p p e tx aa q",
+   "n_tokens": 152,
+   "n_retroflex": 23,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 2006,
+   "source_file": "3888666654371049015.wav",
+   "row_index": 636,
+   "duration_s": 15.3,
+   "raw_transcription": "കാൽസ്യവും പൊട്ടാസ്യവും പോലുള്ള മൂലകങ്ങളെ ലോഹങ്ങളായി കണക്കാക്കുന്നു. തീർച്ചയായും, വെള്ളിയും സ്വർണ്ണവും പോലുള്ള ലോഹങ്ങളുമുണ്ട്.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k aa lw s y a w u q p o tx tx aa s y a w u q p oo l u lx lx a m uu l a k a ng ng a lx e l oo h a ng ng a lx aa y i k a nx a k k aa k k u n n u t ii rw c c a y aa y u q w e lx lx i y u q s w a rw nx nx a w u q p oo l u lx lx a l oo h a ng ng a lx u m u nx tx",
+   "n_tokens": 111,
+   "n_retroflex": 16,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1726,
+   "source_file": "12066461442498477986.wav",
+   "row_index": 115,
+   "duration_s": 11.52,
+   "raw_transcription": "ഏത് പഠനത്തിന്റെയും പ്രധാനപ്പെട്ട ഭാഗമാണ് പഠനയാത്രകൾ. പലപ്പോഴും ബസ് യാത്ര സാധ്യമല്ലാത്ത സ്ഥലങ്ങളിലേക്ക് വിദ്യാർത്ഥികളെ കൊണ്ടുപോകാൻ അധ്യാപകർ ഇഷ്‌ടപ്പെടുന്നു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ee t p a txh a n a t t i n rx e y u q p r a dh aa n a p p e tx tx a bh aa g a m aa nx p a txh a n a y aa t r a k a ln p a l a p p oo zh u q b a s y aa t r a s aa dh y a m a l l aa t t a s th a l a ng ng a lx i l ee k k w i d y aa rw t th i k a lx e k o nx tx u p oo k aa nn a dh y aa p a k a rw i sx tx a p p e tx u n n u",
+   "n_tokens": 140,
+   "n_retroflex": 13,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1907,
+   "source_file": "15240831771534731744.wav",
+   "row_index": 296,
+   "duration_s": 7.68,
+   "raw_transcription": "ശത്രുത പൊട്ടിപ്പുറപ്പെട്ട ഉടൻ, ബ്രിട്ടൻ ജര്‍മ്മനിയുടെ നാവിക ഉപരോധം ആരംഭിച്ചു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "sh a t r u t a p o tx tx i p p u rx a p p e tx tx a u tx a nn b r i tx tx a nn j a rw m m a n i y u tx e n aa w i k a u p a r oo dh a q aa r a q bh i c c u",
+   "n_tokens": 69,
+   "n_retroflex": 9,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1922,
+   "source_file": "5307499652168523026.wav",
+   "row_index": 696,
+   "duration_s": 11.16,
+   "raw_transcription": "ഈ പാരമ്പര്യത്തിന് തീർച്ചയായും ക്രിസ്ത്യൻ അദ്ധ്യാത്മപരമായ വിശദീകരണങ്ങൾ ഉണ്ടാകും, എന്നാൽ അത് ക്രിസ്തുമതത്തിനു മുമ്പുള്ള ഒരു പുഷ്ക്കലകാല ആചാരമാകാനാണ് സാദ്ധ്യത.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ii p aa r a m p a r y a t t i n t ii rw c c a y aa y u q k r i s t y a nn a d dh y aa t m a p a r a m aa y a w i sh a d ii k a r a nx a ng ng a ln u nx tx aa k u q e n n aa lw a t k r i s t u m a t a t t i n u m u m p u lx lx a o r u p u sx k k a l a k aa l a aa c aa r a m aa k aa n aa nx s aa d dh y a t a",
+   "n_tokens": 138,
+   "n_retroflex": 7,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1949,
+   "source_file": "13068487407775277207.wav",
+   "row_index": 172,
+   "duration_s": 9.72,
+   "raw_transcription": "പ്രാണികളുടെ ഈ കൂട്ടത്തിന് എൻ്റമോളോജിസ്റ്റുകൾ ഔപചാരികമായി ബഗ് എന്ന പദം ഉപയോഗിക്കുന്നു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p r aa nx i k a lx u tx e ii k uu tx tx a t t i n e nn rx a m oo lx oo j i s rx rx u k a ln ou p a c aa r i k a m aa y i b a g e n n a p a d a q u p a y oo g i k k u n n u",
+   "n_tokens": 76,
+   "n_retroflex": 9,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1970,
+   "source_file": "11869198015587753625.wav",
+   "row_index": 110,
+   "duration_s": 12.42,
+   "raw_transcription": "ഞങ്ങൾക്ക് തീർച്ചയില്ല, പക്ഷേ അതിന് രണ്ടായിപ്പിരിഞ്ഞ നാവ് ഉണ്ടായിരുന്നു. ആമകളും വലിയ മത്സ്യങ്ങളും ഉരഗങ്ങളും അടങ്ങിയതാണ് അതിന്റെ ഭക്ഷണം, ഒരുപക്ഷേ, ഒരു നരഭോജി ആകാനും സാദ്ധ്യതയുണ്ട്.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "nj a ng ng a ln k k t ii rw c c a y i l l a p a k sx ee a t i n r a nx tx aa y i p p i r i nj nj a n aa w u nx tx aa y i r u n n u aa m a k a lx u q w a l i y a m a t s y a ng ng a lx u q u r a g a ng ng a lx u q a tx a ng ng i y a t aa nx a t i n rx e bh a k sx a nx a q o r u p a k sx ee o r u n a r a bh oo j i aa k aa n u q s aa d dh y a t a y u nx tx",
+   "n_tokens": 156,
+   "n_retroflex": 16,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1706,
+   "source_file": "1345899033429418916.wav",
+   "row_index": 197,
+   "duration_s": 22.5,
+   "raw_transcription": "ഈസ്റ്ററിൻ്റെ വാരാന്ത്യത്തിൽ എല്ലാ പരമ്പരാഗതമായ പള്ളികളിലും ശനിയാഴ്ച രാത്രിയിൽ ഈസ്റ്റർ ഉറക്കമിളപ്പ് ഉണ്ടായിരിക്കും, പാതിരാത്രി കഴിയുമ്പോളേക്കും ക്രിസ്‌തുവിൻ്റെ ഉയിർത്തെഴുന്നേൽപ്പ് ആഘോഷിക്കുന്നതിനുള്ള ആഘോഷങ്ങളായി ഈ ഒത്തുചേരൽ മാറുന്നു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ii s rx rx a rx i nn rx e w aa r aa n t y a t t i lw e l l aa p a r a m p a r aa g a t a m aa y a p a lx lx i k a lx i l u q sh a n i y aa zh c a r aa t r i y i lw ii s rx rx a rw u rx a k k a m i lx a p p u nx tx aa y i r i k k u q p aa t i r aa t r i k a zh i y u m p oo lx ee k k u q k r i s t u w i nn rx e u y i rw t t e zh u n n ee lw p p aa gh oo sx i k k u n n a t i n u lx lx a aa gh oo sx a ng ng a lx aa y i ii o t t u c ee r a lw m aa rx u n n u",
+   "n_tokens": 199,
+   "n_retroflex": 21,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1914,
+   "source_file": "1694289786014515539.wav",
+   "row_index": 412,
+   "duration_s": 17.82,
+   "raw_transcription": "ജനിതക വ്യതിയാനത്തിന്‌ രണ്ട് തരങ്ങളുണ്ടെന്ന് ഇരുപതാം നൂറ്റാണ്ടിലെ ഗവേഷണങ്ങൾ തെളിയിച്ചിട്ടുണ്ട്: മറഞ്ഞിരിക്കുന്നതും പ്രകടമായതും.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a n i t a k a w y a t i y aa n a t t i n r a nx tx t a r a ng ng a lx u nx tx e n n i r u p a t aa q n uu rx rx aa nx tx i l e g a w ee sx a nx a ng ng a ln t e lx i y i c c i tx tx u nx tx m a rx a nj nj i r i k k u n n a t u q p r a k a tx a m aa y a t u q",
+   "n_tokens": 115,
+   "n_retroflex": 18,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1887,
+   "source_file": "67428827151255860.wav",
+   "row_index": 775,
+   "duration_s": 14.16,
+   "raw_transcription": "ലിഗ്ഗിൻസ് ആശുപത്രിയിൽ ജോലി ചെയ്തിരുന്നപ്പോൾ, അദ്ദേഹത്തിന്റെ ഒഴിവ് സമയങ്ങളിൽ, അകാല പ്രസവത്തെ കുറിച്ച് അന്വേഷിക്കാൻ ആരംഭിച്ചു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "l i g g i nn s aa sh u p a t r i y i lw j oo l i c e y t i r u n n a p p oo ln a d d ee h a t t i n rx e o zh i w s a m a y a ng ng a lx i lw a k aa l a p r a s a w a t t e k u rx i c c a n w ee sx i k k aa nn aa r a q bh i c c u",
+   "n_tokens": 104,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1689,
+   "source_file": "15587986435734475138.wav",
+   "row_index": 315,
+   "duration_s": 19.68,
+   "raw_transcription": "താരതമ്യേന ചെറുതാണെങ്കിലും ധാരാളം സ്വതന്ത്ര രാജ്യങ്ങളുള്ള ഒരു ഭൂഖണ്ഡം ആണ് യൂറോപ്പ്. സാധാരണ സാഹചര്യങ്ങളിൽ, ഒന്നിലധികം രാജ്യങ്ങളിലൂടെ സഞ്ചരിക്കുമ്പോൾ വിസ അപേക്ഷയിലൂടെയും പാസ്പോർട്ട് നിയന്ത്രണത്തിലൂടെയും ഒന്നിലധികം തവണ കടന്നുപോകേണ്ടിവരും.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t aa r a t a m y ee n a c e rx u t aa nx e ng k i l u q dh aa r aa lx a q s w a t a n t r a r aa j y a ng ng a lx u lx lx a o r u bh uu kh a nx dx a q aa nx y uu rx oo p p s aa dh aa r a nx a s aa h a c a r y a ng ng a lx i lw o n n i l a dh i k a q r aa j y a ng ng a lx i l uu tx e s a nj c a r i k k u m p oo ln w i s a a p ee k sx a y i l uu tx e y u q p aa s p oo rw tx tx n i y a n t r a nx a t t i l uu tx e y u q o n n i l a dh i k a q t a w a nx a k a tx a n n u p oo k ee nx tx i w a r u q",
+   "n_tokens": 218,
+   "n_retroflex": 24,
+   "n_breathy": 5
+  },
+  {
+   "sentence_id": 1984,
+   "source_file": "15743170450446930050.wav",
+   "row_index": 328,
+   "duration_s": 25.32,
+   "raw_transcription": "കാർ ഉടമകളുടെ എണ്ണം കൂടുന്നത്  റോഡുകളിൽ അപകടങ്ങൾ കൂടുതലായി സംഭവിക്കുന്നതിലേക്ക് നയിക്കുന്നു, അത് ഹാനി സംഭവിച്ച ശരീരങ്ങളിലെ കേടുപാടുകൾ തീർക്കുന്നതിന് ആരോഗ്യ സംരക്ഷണത്തിൽ പുതിയ സാങ്കേതിക വിദ്യകൾ കണ്ടുപിടിക്കുന്നതിലേക്ക് നയിക്കുന്നു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k aa rw u tx a m a k a lx u tx e e nx nx a q k uu tx u n n a t rx oo dx u k a lx i lw a p a k a tx a ng ng a ln k uu tx u t a l aa y i s a q bh a w i k k u n n a t i l ee k k n a y i k k u n n u a t h aa n i s a q bh a w i c c a sh a r ii r a ng ng a lx i l e k ee tx u p aa tx u k a ln t ii rw k k u n n a t i n aa r oo g y a s a q r a k sx a nx a t t i lw p u t i y a s aa ng k ee t i k a w i d y a k a ln k a nx tx u p i tx i k k u n n a t i l ee k k n a y i k k u n n u",
+   "n_tokens": 212,
+   "n_retroflex": 19,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1672,
+   "source_file": "16933718886164846413.wav",
+   "row_index": 411,
+   "duration_s": 8.1,
+   "raw_transcription": "ഫാബ്രിക് വളരെ ചൂടാകാതിരിക്കാൻ ശ്രദ്ധിക്കുക (ഇത് സങ്കോചത്തിന് കാരണമാകാം, അല്ലെങ്കിൽ തീവ്രമായ സാഹചര്യങ്ങളിൽ കരിഞ്ഞുപോകാം).",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ph aa b r i k w a lx a r e c uu tx aa k aa t i r i k k aa nn sh r a d dh i k k u k a i t s a ng k oo c a t t i n k aa r a nx a m aa k aa q a l l e ng k i lw t ii w r a m aa y a s aa h a c a r y a ng ng a lx i lw k a r i nj nj u p oo k aa q",
+   "n_tokens": 105,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1943,
+   "source_file": "11801151616731198580.wav",
+   "row_index": 105,
+   "duration_s": 10.56,
+   "raw_transcription": "ടെൻഷൻ കുറയുമ്പോൾ ജീവിതത്തോടുള്ള അഭിനിവേശം കൂടുതൽ പോസിറ്റീവാകുന്നു. ഓരോ വ്യക്തിക്കും കേവല സമാധാനവും സംതൃപ്തിയും കണ്ടെത്താനുള്ള കഴിവുണ്ട്.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "tx e nn sx a nn k u rx a y u m p oo ln j ii w i t a t t oo tx u lx lx a a bh i n i w ee sh a q k uu tx u t a lw p oo s i rx rx ii w aa k u n n u oo r oo w y a k t i k k u q k ee w a l a s a m aa dh aa n a w u q s a q t rq p t i y u q k a nx tx e t t aa n u lx lx a k a zh i w u nx tx",
+   "n_tokens": 123,
+   "n_retroflex": 15,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1734,
+   "source_file": "14416004661249704370.wav",
+   "row_index": 248,
+   "duration_s": 12.12,
+   "raw_transcription": "റെഗുലർ മാറ്റർ ചെയ്യുന്നതുപോലെ ഡാർക്ക് മെറ്ററും മറ്റ് ഡാർക്ക് മെറ്ററിനെ ബാധിക്കുന്നുവെന്ന് നിഗമനം ചെയ്യാൻ ശാസ്ത്രജ്ഞർക്ക് കഴിഞ്ഞു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "rx e g u l a rw m aa rx rx a rw c e y y u n n a t u p oo l e dx aa rw k k m e rx rx a rx u q m a rx rx dx aa rw k k m e rx rx a rx i n e b aa dh i k k u n n u w e n n n i g a m a n a q c e y y aa nn sh aa s t r a j nj a rw k k k a zh i nj nj u",
+   "n_tokens": 106,
+   "n_retroflex": 13,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1952,
+   "source_file": "12245444975748870264.wav",
+   "row_index": 126,
+   "duration_s": 13.5,
+   "raw_transcription": "ഉയർന്ന അക്ഷാംശങ്ങളിലോ മലയിടുക്കുകളിലോ വാഹനമോടിക്കാൻ പോകുന്നവർ, മഞ്ഞ്, ഐസ്, മരവിപ്പിക്കുന്ന താപനിലകൾ എന്നിവ പരിഗണിക്കണം.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "u y a rw n n a a k sx aa q sh a ng ng a lx i l oo m a l a y i tx u k k u k a lx i l oo w aa h a n a m oo tx i k k aa nn p oo k u n n a w a rw m a nj nj ai s m a r a w i p p i k k u n n a t aa p a n i l a k a ln e n n i w a p a r i g a nx i k k a nx a q",
+   "n_tokens": 114,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1939,
+   "source_file": "7077228024439809063.wav",
+   "row_index": 789,
+   "duration_s": 16.68,
+   "raw_transcription": "വിപ്ലവത്തിനുശേഷം വിജയിക്കാൻ അഭിലാഷമുള്ള എല്ലാവരെയും വിജയം നേടാൻ അനുവദിച്ചുകൊണ്ട് എല്ലാ പുരുഷ അപേക്ഷകർക്കും തൊഴിലുകൾ തുറന്നിട്ടു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "w i p l a w a t t i n u sh ee sx a q w i j a y i k k aa nn a bh i l aa sx a m u lx lx a e l l aa w a r e y u q w i j a y a q n ee tx aa nn a n u w a d i c c u k o nx tx e l l aa p u r u sx a a p ee k sx a k a rw k k u q t o zh i l u k a ln t u rx a n n i tx tx u",
+   "n_tokens": 118,
+   "n_retroflex": 12,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1973,
+   "source_file": "2041953564591640315.wav",
+   "row_index": 509,
+   "duration_s": 21.48,
+   "raw_transcription": "\"എന്നാൽ മധ്യരേഖയ്ക്ക് ഏതാനും ഡിഗ്രി വടക്ക് \"\"ഉയർന്ന ഉഷ്ണമേഖലാ പ്രദേശങ്ങളിൽ\"\" ആയിരിക്കുമ്പോൾ നിങ്ങൾ ചൂടും (എല്ലായ്പ്പോഴും) ശക്തമായ വെയിലും (ആകാശം തെളിഞ്ഞിരിക്കുമ്പോൾ, വളരെ അപൂർവമായി) നേരിടേണ്ടിവരും.\"",
+   "reference_alphabet": "cls",
+   "reference_tokens": "e n n aa lw m a dh y a r ee kh a y k k ee t aa n u q dx i g r i w a tx a k k u y a rw n n a u sx nx a m ee kh a l aa p r a d ee sh a ng ng a lx i lw aa y i r i k k u m p oo ln n i ng ng a ln c uu tx u q e l l aa y p p oo zh u q sh a k t a m aa y a w e y i l u q aa k aa sh a q t e lx i nj nj i r i k k u m p oo ln w a lx a r e a p uu rw w a m aa y i n ee r i tx ee nx tx i w a r u q",
+   "n_tokens": 166,
+   "n_retroflex": 11,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1925,
+   "source_file": "5825896590356361675.wav",
+   "row_index": 729,
+   "duration_s": 18.3,
+   "raw_transcription": "ചെയ്ത ജോലി തികച്ചും സൈദ്ധാന്തികമായിരുന്നു, പക്ഷേ ആ പ്രോഗ്രാം  സജിറ്റേറിയസ് ഗാലക്സിയിൽ ചെയ്ത നിരീക്ഷണത്തിനനുസരിച്ച് ചെയ്യാനാണ് എഴുതിയിരുന്നത്.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c e y t a j oo l i t i k a c c u q s ai d dh aa n t i k a m aa y i r u n n u p a k sx ee aa p r oo g r aa q s a j i rx rx ee rx i y s g aa l a k s i y i lw c e y t a n i r ii k sx a nx a t t i n a n u s a r i c c c e y y aa n aa nx e zh u t i y i r u n n a t",
+   "n_tokens": 118,
+   "n_retroflex": 7,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 2003,
+   "source_file": "5727538647176929089.wav",
+   "row_index": 719,
+   "duration_s": 11.04,
+   "raw_transcription": "ഹോങ്കോങിലെ മികച്ച ദൃശ്യങ്ങൾ കാണാൻ, ദ്വീപ് വിട്ട് അതിന്റെ എതിർവശത്തുള്ള കൌലൂൻ നദീതടത്തിലേക്ക് പോകണം.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h oo ng k oo ng i l e m i k a c c a d rq sh y a ng ng a ln k aa nx aa nn d w ii p w i tx tx a t i n rx e e t i rw w a sh a t t u lx lx a k ou l uu nn n a d ii t a tx a t t i l ee k k p oo k a nx a q",
+   "n_tokens": 85,
+   "n_retroflex": 8,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1957,
+   "source_file": "17168168266518127654.wav",
+   "row_index": 422,
+   "duration_s": 5.94,
+   "raw_transcription": "\"കിംവദന്തികളെ അദ്ദേഹം \"\"രാഷ്ട്രീയ സംഭാഷണവും മന്ദബുദ്ധിയും\"\" എന്നാണ് വിശേഷിപ്പിച്ചത്.\"",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k i q w a d a n t i k a lx e a d d ee h a q r aa sx tx r ii y a s a q bh aa sx a nx a w u q m a n d a b u d dh i y u q e n n aa nx w i sh ee sx i p p i c c a t",
+   "n_tokens": 72,
+   "n_retroflex": 7,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1942,
+   "source_file": "7107212454502747870.wav",
+   "row_index": 791,
+   "duration_s": 16.38,
+   "raw_transcription": "നമ്മൾ മരങ്ങളിൽ നിന്ന് നമ്മുടെ വീടുകൾ ഉണ്ടാക്കുകയും മരങ്ങളിൽ നിന്ന് വസ്ത്രങ്ങൾ ഉണ്ടാക്കുകയും ചെയ്യുന്നു. നമ്മൾ കഴിക്കുന്ന മിക്ക ഭക്ഷണങ്ങളും സസ്യങ്ങളാണ്. കാടുകളില്ലാതെ മൃഗങ്ങൾക്ക് അതിജീവനം സാധിക്കില്ല.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "n a m m a ln m a r a ng ng a lx i lw n i n n n a m m u tx e w ii tx u k a ln u nx tx aa k k u k a y u q m a r a ng ng a lx i lw n i n n w a s t r a ng ng a ln u nx tx aa k k u k a y u q c e y y u n n u n a m m a ln k a zh i k k u n n a m i k k a bh a k sx a nx a ng ng a lx u q s a s y a ng ng a lx aa nx k aa tx u k a lx i l l aa t e m rq g a ng ng a ln k k a t i j ii w a n a q s aa dh i k k i l l a",
+   "n_tokens": 178,
+   "n_retroflex": 15,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1859,
+   "source_file": "7921153917161279379.wav",
+   "row_index": 827,
+   "duration_s": 16.74,
+   "raw_transcription": "മധ്യ കാലഘട്ടത്തിന്റെ അവസാനത്തോടെ പടിഞ്ഞാറൻ യൂറോപ്പ് അവരുടേതായ ശൈലി വികസിപ്പിക്കാൻ തുടങ്ങി. കുരിശ് യുദ്ധത്തിന്റെ ഫലമായി അക്കാലത്തെ ഏറ്റവും വലിയ സംഭവവികാസങ്ങളിലൊന്ന് ആളുകൾ വസ്ത്രങ്ങൾ കൂട്ടിക്കെട്ടാൻ ബട്ടണുകൾ ഉപയോഗിക്കാൻ തുടങ്ങി എന്നതാണ്.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m a dh y a k aa l a gh a tx tx a t t i n rx e a w a s aa n a t t oo tx e p a tx i nj nj aa rx a nn y uu rx oo p p a w a r u tx ee t aa y a sh ai l i w i k a s i p p i k k aa nn t u tx a ng ng i k u r i sh y u d dh a t t i n rx e ph a l a m aa y i a k k aa l a t t e ee rx rx a w u q w a l i y a s a q bh a w a w i k aa s a ng ng a lx i l o n n aa lx u k a ln w a s t r a ng ng a ln k uu tx tx i k k e tx tx aa nn b a tx tx a nx u k a ln u p a y oo g i k k aa nn t u tx a ng ng i e n n a t aa nx",
+   "n_tokens": 214,
+   "n_retroflex": 23,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1768,
+   "source_file": "17818024763853808812.wav",
+   "row_index": 461,
+   "duration_s": 11.4,
+   "raw_transcription": "സമുച്ചയത്തിന്റെ അരികുകളിലെ മിക്ക കെട്ടിടങ്ങളും വിനോദ സഞ്ചാരികൾക്ക് യഥാർത്ഥത്തിൽ അവ എങ്ങനെ കാണപ്പെട്ടു, എന്നതിനെ കുറിച്ച് ഒരു ധാരണ നൽകുന്നതിനായി പുനർനിർമ്മിച്ചു.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s a m u c c a y a t t i n rx e a r i k u k a lx i l e m i k k a k e tx tx i tx a ng ng a lx u q w i n oo d a s a nj c aa r i k a ln k k y a th aa rw t th a t t i lw a w a e ng ng a n e k aa nx a p p e tx tx u e n n a t i n e k u rx i c c o r u dh aa r a nx a n a lw k u n n a t i n aa y i p u n a rw n i rw m m i c c u",
+   "n_tokens": 144,
+   "n_retroflex": 11,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1738,
+   "source_file": "2047119039437779647.wav",
+   "row_index": 510,
+   "duration_s": 14.04,
+   "raw_transcription": "വെള്ളത്തിൽ പ്രവേശിക്കുന്ന എന്തിനെയും ഇത് ആക്രമിച്ചു; ടി. റെക്‌സ് പോലുള്ള ഒരു ഭീമൻ ദിനോസറിന് പോലും അതിനോട് പിടിച്ചുനിൽക്കാനായില്ല.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "w e lx lx a t t i lw p r a w ee sh i k k u n n a e n t i n e y u q i t aa k r a m i c c u tx i rx e k s p oo l u lx lx a o r u bh ii m a nn d i n oo s a rx i n p oo l u q a t i n oo tx p i tx i c c u n i lw k k aa n aa y i l l a",
+   "n_tokens": 103,
+   "n_retroflex": 9,
+   "n_breathy": 1
+  }
+ ],
+ "note": "Selection uses reference text only. No recognizer output exists at this stage. Category counts are reference tokens in the study alphabet (CLS for Indic, espeak-ng IPA for controls), not PHOIBLE inventory counts."
+}

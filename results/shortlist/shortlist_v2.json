@@ -1,0 +1,952 @@
+{
+ "policy_id": "shortlist_v2",
+ "policy_sha256": "94c98ed659500df978e8e2684665416049848766c0e4060b42334e4b71022611",
+ "candidate_count": 45,
+ "selected_count": 27,
+ "anchor_languages": [
+  "hi_in",
+  "bn_in",
+  "mr_in",
+  "gu_in",
+  "pa_in",
+  "as_in",
+  "ne_np",
+  "or_in",
+  "ta_in",
+  "te_in",
+  "kn_in"
+ ],
+ "anchors_missing_from_candidates": [],
+ "anchors_failed_eligibility": [
+  "ne_np",
+  "or_in"
+ ],
+ "counts": {
+  "macroarea": {
+   "Africa": 5,
+   "Eurasia": 21,
+   "Papunesia": 1
+  },
+  "family": {
+   "Indo-European": 6,
+   "Afro-Asiatic": 4,
+   "Dravidian": 4,
+   "Atlantic-Congo": 3,
+   "Austroasiatic": 2,
+   "Tai-Kadai": 2,
+   "Uralic": 2,
+   "Austronesian": 1,
+   "Mongolic-Khitan": 1,
+   "Sino-Tibetan": 1,
+   "Turkic": 1
+  },
+  "vowel_bin": {
+   "large": 16,
+   "mid": 8,
+   "small": 3
+  }
+ },
+ "languages": [
+  {
+   "fleurs": "ha_ng",
+   "iso3": "hau",
+   "whisper": "ha",
+   "n_phonemes": 43,
+   "n_vowels": 10,
+   "n_consonants": 33,
+   "macroarea": "Africa",
+   "family": "Afro-Asiatic",
+   "name": "Hausa",
+   "phoible_iso": "hau",
+   "mms_candidates": [
+    "hau"
+   ],
+   "mms_status": {
+    "hau": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "hau",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Hausa",
+   "glottocode": "haus1257",
+   "inventory_id": 729,
+   "glottolog_name": "Hausa",
+   "macroarea_group": "Africa",
+   "vowel_bin": "mid",
+   "selection_key": "fd0302666bb6ba33"
+  },
+  {
+   "fleurs": "so_so",
+   "iso3": "som",
+   "whisper": "so",
+   "n_phonemes": 50,
+   "n_vowels": 20,
+   "n_consonants": 30,
+   "macroarea": "Africa",
+   "family": "Afro-Asiatic",
+   "name": "Somali",
+   "phoible_iso": "som",
+   "mms_candidates": [
+    "som"
+   ],
+   "mms_status": {
+    "som": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "som",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Somali",
+   "glottocode": "soma1255",
+   "inventory_id": 127,
+   "glottolog_name": "Somali",
+   "macroarea_group": "Africa",
+   "vowel_bin": "large",
+   "selection_key": "3cff9a6fd2f426bd"
+  },
+  {
+   "fleurs": "sn_zw",
+   "iso3": "sna",
+   "whisper": "sn",
+   "n_phonemes": 42,
+   "n_vowels": 5,
+   "n_consonants": 37,
+   "macroarea": "Africa",
+   "family": "Atlantic-Congo",
+   "name": "Shona",
+   "phoible_iso": "sna",
+   "mms_candidates": [
+    "sna"
+   ],
+   "mms_status": {
+    "sna": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "sna",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Shona",
+   "glottocode": "shon1251",
+   "inventory_id": 1008,
+   "glottolog_name": "Shona",
+   "macroarea_group": "Africa",
+   "vowel_bin": "small",
+   "selection_key": "2395c6acbc059c59"
+  },
+  {
+   "fleurs": "sw_ke",
+   "iso3": "swa",
+   "whisper": "sw",
+   "n_phonemes": 37,
+   "n_vowels": 5,
+   "n_consonants": 32,
+   "macroarea": "Africa",
+   "family": "Atlantic-Congo",
+   "name": "Swahili",
+   "phoible_iso": "swh",
+   "mms_candidates": [
+    "swh",
+    "swa"
+   ],
+   "mms_status": {
+    "swh": {
+     "status": 200,
+     "is_uroman": false
+    },
+    "swa": {
+     "status": 401,
+     "is_uroman": null
+    }
+   },
+   "mms_model": "swh",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Swahili",
+   "glottocode": "swah1253",
+   "inventory_id": 823,
+   "glottolog_name": "Swahili",
+   "macroarea_group": "Africa",
+   "vowel_bin": "small",
+   "selection_key": "7f72624abfd68460"
+  },
+  {
+   "fleurs": "yo_ng",
+   "iso3": "yor",
+   "whisper": "yo",
+   "n_phonemes": 31,
+   "n_vowels": 12,
+   "n_consonants": 19,
+   "macroarea": "Africa",
+   "family": "Atlantic-Congo",
+   "name": "Yorouba",
+   "phoible_iso": "yor",
+   "mms_candidates": [
+    "yor"
+   ],
+   "mms_status": {
+    "yor": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "yor",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Yorouba",
+   "glottocode": "yoru1245",
+   "inventory_id": 847,
+   "glottolog_name": "Yoruba",
+   "macroarea_group": "Africa",
+   "vowel_bin": "mid",
+   "selection_key": "dcc16b81ce774778"
+  },
+  {
+   "fleurs": "ar_eg",
+   "iso3": "ara",
+   "whisper": "ar",
+   "n_phonemes": 37,
+   "n_vowels": 8,
+   "n_consonants": 29,
+   "macroarea": "Eurasia",
+   "family": "Afro-Asiatic",
+   "name": "Arabic",
+   "phoible_iso": "arb",
+   "mms_candidates": [
+    "arb",
+    "ara"
+   ],
+   "mms_status": {
+    "arb": {
+     "status": 401,
+     "is_uroman": null
+    },
+    "ara": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "ara",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Arabic",
+   "glottocode": "stan1318",
+   "inventory_id": 2157,
+   "glottolog_name": "Standard Arabic",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "mid",
+   "selection_key": "cf17b4db6f802d8b"
+  },
+  {
+   "fleurs": "he_il",
+   "iso3": "heb",
+   "whisper": "he",
+   "n_phonemes": 30,
+   "n_vowels": 6,
+   "n_consonants": 24,
+   "macroarea": "Eurasia",
+   "family": "Afro-Asiatic",
+   "name": "Modern Hebrew",
+   "phoible_iso": "heb",
+   "mms_candidates": [
+    "heb"
+   ],
+   "mms_status": {
+    "heb": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "heb",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Modern Hebrew",
+   "glottocode": "hebr1245",
+   "inventory_id": 135,
+   "glottolog_name": "Modern Hebrew",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "small",
+   "selection_key": "46ecbf2b8a2e419a"
+  },
+  {
+   "fleurs": "km_kh",
+   "iso3": "khm",
+   "whisper": "km",
+   "n_phonemes": 46,
+   "n_vowels": 29,
+   "n_consonants": 17,
+   "macroarea": "Eurasia",
+   "family": "Austroasiatic",
+   "name": "Central Khmer",
+   "phoible_iso": "khm",
+   "mms_candidates": [
+    "khm"
+   ],
+   "mms_status": {
+    "khm": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "khm",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Central Khmer",
+   "glottocode": "cent1989",
+   "inventory_id": 2597,
+   "glottolog_name": "Central Khmer",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "67cdb94571c087e0"
+  },
+  {
+   "fleurs": "vi_vn",
+   "iso3": "vie",
+   "whisper": "vi",
+   "n_phonemes": 37,
+   "n_vowels": 16,
+   "n_consonants": 21,
+   "macroarea": "Eurasia",
+   "family": "Austroasiatic",
+   "name": "Vietnamese",
+   "phoible_iso": "vie",
+   "mms_candidates": [
+    "vie"
+   ],
+   "mms_status": {
+    "vie": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "vie",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Vietnamese",
+   "glottocode": "viet1252",
+   "inventory_id": 2233,
+   "glottolog_name": "Vietnamese",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "a5690fb1038b2a24"
+  },
+  {
+   "fleurs": "kn_in",
+   "iso3": "kan",
+   "whisper": "kn",
+   "n_phonemes": 47,
+   "n_vowels": 11,
+   "n_consonants": 36,
+   "macroarea": "Eurasia",
+   "family": "Dravidian",
+   "name": "Kannada",
+   "phoible_iso": "kan",
+   "mms_candidates": [
+    "kan"
+   ],
+   "mms_status": {
+    "kan": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "kan",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Kannada",
+   "glottocode": "nucl1305",
+   "inventory_id": 1734,
+   "glottolog_name": "Kannada",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "mid",
+   "selection_key": "fee7755087841988"
+  },
+  {
+   "fleurs": "ml_in",
+   "iso3": "mal",
+   "whisper": "ml",
+   "n_phonemes": 53,
+   "n_vowels": 15,
+   "n_consonants": 38,
+   "macroarea": "Eurasia",
+   "family": "Dravidian",
+   "name": "Malayalam",
+   "phoible_iso": "mal",
+   "mms_candidates": [
+    "mal"
+   ],
+   "mms_status": {
+    "mal": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "mal",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Malayalam",
+   "glottocode": "mala1464",
+   "inventory_id": 2559,
+   "glottolog_name": "Malayalam",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "1ae50e1cd046016d"
+  },
+  {
+   "fleurs": "ta_in",
+   "iso3": "tam",
+   "whisper": "ta",
+   "n_phonemes": 43,
+   "n_vowels": 11,
+   "n_consonants": 32,
+   "macroarea": "Eurasia",
+   "family": "Dravidian",
+   "name": "Tamil",
+   "phoible_iso": "tam",
+   "mms_candidates": [
+    "tam"
+   ],
+   "mms_status": {
+    "tam": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "tam",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Tamil",
+   "glottocode": "tami1289",
+   "inventory_id": 1788,
+   "glottolog_name": "Tamil",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "mid",
+   "selection_key": "6ebd7c63da39de5e"
+  },
+  {
+   "fleurs": "te_in",
+   "iso3": "tel",
+   "whisper": "te",
+   "n_phonemes": 68,
+   "n_vowels": 21,
+   "n_consonants": 47,
+   "macroarea": "Eurasia",
+   "family": "Dravidian",
+   "name": "Telugu",
+   "phoible_iso": "tel",
+   "mms_candidates": [
+    "tel"
+   ],
+   "mms_status": {
+    "tel": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "tel",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Telugu",
+   "glottocode": "telu1262",
+   "inventory_id": 8,
+   "glottolog_name": "Telugu",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "954a08d6af25ac9e"
+  },
+  {
+   "fleurs": "as_in",
+   "iso3": "asm",
+   "whisper": "as",
+   "n_phonemes": 37,
+   "n_vowels": 15,
+   "n_consonants": 22,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Assamese",
+   "phoible_iso": "asm",
+   "mms_candidates": [
+    "asm"
+   ],
+   "mms_status": {
+    "asm": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "asm",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Assamese",
+   "glottocode": "assa1263",
+   "inventory_id": 1706,
+   "glottolog_name": "Assamese",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "b8823ea3d209bbdb"
+  },
+  {
+   "fleurs": "bn_in",
+   "iso3": "ben",
+   "whisper": "bn",
+   "n_phonemes": 72,
+   "n_vowels": 23,
+   "n_consonants": 49,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Bengali",
+   "phoible_iso": "ben",
+   "mms_candidates": [
+    "ben"
+   ],
+   "mms_status": {
+    "ben": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "ben",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Bengali",
+   "glottocode": "beng1280",
+   "inventory_id": 2162,
+   "glottolog_name": "Bengali",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "e819aeaf49612ff0"
+  },
+  {
+   "fleurs": "gu_in",
+   "iso3": "guj",
+   "whisper": "gu",
+   "n_phonemes": 60,
+   "n_vowels": 25,
+   "n_consonants": 35,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Gujarati",
+   "phoible_iso": "guj",
+   "mms_candidates": [
+    "guj"
+   ],
+   "mms_status": {
+    "guj": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "guj",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Gujarati",
+   "glottocode": "guja1252",
+   "inventory_id": 1725,
+   "glottolog_name": "Gujarati",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "1aa10c715b2ea473"
+  },
+  {
+   "fleurs": "hi_in",
+   "iso3": "hin",
+   "whisper": "hi",
+   "n_phonemes": 94,
+   "n_vowels": 23,
+   "n_consonants": 71,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Hindi-Urdu",
+   "phoible_iso": "hin",
+   "mms_candidates": [
+    "hin"
+   ],
+   "mms_status": {
+    "hin": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "hin",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Hindi-Urdu",
+   "glottocode": "hind1269",
+   "inventory_id": 176,
+   "glottolog_name": "Hindi",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "fc94ac8e4ea48626"
+  },
+  {
+   "fleurs": "mr_in",
+   "iso3": "mar",
+   "whisper": "mr",
+   "n_phonemes": 55,
+   "n_vowels": 13,
+   "n_consonants": 42,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Marathi",
+   "phoible_iso": "mar",
+   "mms_candidates": [
+    "mar"
+   ],
+   "mms_status": {
+    "mar": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "mar",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Marathi",
+   "glottocode": "mara1378",
+   "inventory_id": 1766,
+   "glottolog_name": "Marathi",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "mid",
+   "selection_key": "73fb8cc1e0622318"
+  },
+  {
+   "fleurs": "pa_in",
+   "iso3": "pan",
+   "whisper": "pa",
+   "n_phonemes": 70,
+   "n_vowels": 20,
+   "n_consonants": 50,
+   "macroarea": "Eurasia",
+   "family": "Indo-European",
+   "name": "Punjabi",
+   "phoible_iso": "pan",
+   "mms_candidates": [
+    "pan"
+   ],
+   "mms_status": {
+    "pan": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "pan",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Punjabi",
+   "glottocode": "panj1256",
+   "inventory_id": 175,
+   "glottolog_name": "Eastern Panjabi",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "27c7c9c9163557ee"
+  },
+  {
+   "fleurs": "mn_mn",
+   "iso3": "mon",
+   "whisper": "mn",
+   "n_phonemes": 46,
+   "n_vowels": 14,
+   "n_consonants": 32,
+   "macroarea": "Eurasia",
+   "family": "Mongolic-Khitan",
+   "name": "Mongolian",
+   "phoible_iso": "mon",
+   "mms_candidates": [
+    "mon"
+   ],
+   "mms_status": {
+    "mon": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "mon",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Mongolian",
+   "glottocode": "mong1331",
+   "inventory_id": 2464,
+   "glottolog_name": "Mongolian",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "mid",
+   "selection_key": "a03cd27d49c01e2c"
+  },
+  {
+   "fleurs": "my_mm",
+   "iso3": "mya",
+   "whisper": "my",
+   "n_phonemes": 54,
+   "n_vowels": 21,
+   "n_consonants": 33,
+   "macroarea": "Eurasia",
+   "family": "Sino-Tibetan",
+   "name": "Burmese",
+   "phoible_iso": "mya",
+   "mms_candidates": [
+    "mya"
+   ],
+   "mms_status": {
+    "mya": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "mya",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Burmese",
+   "glottocode": "nucl1310",
+   "inventory_id": 2338,
+   "glottolog_name": "Burmese",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "992349f807fcacad"
+  },
+  {
+   "fleurs": "lo_la",
+   "iso3": "lao",
+   "whisper": "lo",
+   "n_phonemes": 42,
+   "n_vowels": 21,
+   "n_consonants": 21,
+   "macroarea": "Eurasia",
+   "family": "Tai-Kadai",
+   "name": "Lao",
+   "phoible_iso": "lao",
+   "mms_candidates": [
+    "lao"
+   ],
+   "mms_status": {
+    "lao": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "lao",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Lao",
+   "glottocode": "laoo1244",
+   "inventory_id": 2246,
+   "glottolog_name": "Lao",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "d233385edef7555a"
+  },
+  {
+   "fleurs": "th_th",
+   "iso3": "tha",
+   "whisper": "th",
+   "n_phonemes": 42,
+   "n_vowels": 21,
+   "n_consonants": 21,
+   "macroarea": "Eurasia",
+   "family": "Tai-Kadai",
+   "name": "Thai",
+   "phoible_iso": "tha",
+   "mms_candidates": [
+    "tha"
+   ],
+   "mms_status": {
+    "tha": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "tha",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Thai",
+   "glottocode": "thai1261",
+   "inventory_id": 2215,
+   "glottolog_name": "Thai",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "fb9dc797403e0600"
+  },
+  {
+   "fleurs": "tr_tr",
+   "iso3": "tur",
+   "whisper": "tr",
+   "n_phonemes": 40,
+   "n_vowels": 16,
+   "n_consonants": 24,
+   "macroarea": "Eurasia",
+   "family": "Turkic",
+   "name": "Turkish",
+   "phoible_iso": "tur",
+   "mms_candidates": [
+    "tur"
+   ],
+   "mms_status": {
+    "tur": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "tur",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Turkish",
+   "glottocode": "nucl1301",
+   "inventory_id": 186,
+   "glottolog_name": "Turkish",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "c5d5c4b2228ab4df"
+  },
+  {
+   "fleurs": "fi_fi",
+   "iso3": "fin",
+   "whisper": "fi",
+   "n_phonemes": 42,
+   "n_vowels": 17,
+   "n_consonants": 25,
+   "macroarea": "Eurasia",
+   "family": "Uralic",
+   "name": "Finnish",
+   "phoible_iso": "fin",
+   "mms_candidates": [
+    "fin"
+   ],
+   "mms_status": {
+    "fin": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "fin",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Finnish",
+   "glottocode": "finn1318",
+   "inventory_id": 180,
+   "glottolog_name": "Finnish",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "ac867c49d4652a96"
+  },
+  {
+   "fleurs": "hu_hu",
+   "iso3": "hun",
+   "whisper": "hu",
+   "n_phonemes": 65,
+   "n_vowels": 15,
+   "n_consonants": 50,
+   "macroarea": "Eurasia",
+   "family": "Uralic",
+   "name": "Hungarian",
+   "phoible_iso": "hun",
+   "mms_candidates": [
+    "hun"
+   ],
+   "mms_status": {
+    "hun": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "hun",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Hungarian",
+   "glottocode": "hung1274",
+   "inventory_id": 183,
+   "glottolog_name": "Hungarian",
+   "macroarea_group": "Eurasia",
+   "vowel_bin": "large",
+   "selection_key": "a27b2d65fdf411df"
+  },
+  {
+   "fleurs": "id_id",
+   "iso3": "ind",
+   "whisper": "id",
+   "n_phonemes": 31,
+   "n_vowels": 9,
+   "n_consonants": 22,
+   "macroarea": "Papunesia",
+   "family": "Austronesian",
+   "name": "Indonesian",
+   "phoible_iso": "ind",
+   "mms_candidates": [
+    "ind"
+   ],
+   "mms_status": {
+    "ind": {
+     "status": 200,
+     "is_uroman": false
+    }
+   },
+   "mms_model": "ind",
+   "mms_uroman_only": null,
+   "mms_unknown_flag": null,
+   "mms_available": true,
+   "tts_ok": true,
+   "phoible_name": "Indonesian",
+   "glottocode": "indo1316",
+   "inventory_id": 1144,
+   "glottolog_name": "Standard Indonesian",
+   "macroarea_group": "Papunesia",
+   "vowel_bin": "mid",
+   "selection_key": "a0adc69e86303fc6"
+  }
+ ]
+}

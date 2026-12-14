@@ -1,0 +1,478 @@
+{
+ "config": "mr_in",
+ "split": "test",
+ "group": "indic_core",
+ "policy_id": "phone_stage_v1",
+ "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "stop_reason": "category_target_met",
+ "n_sentences": 32,
+ "n_tokens_total": 3643,
+ "n_retroflex_total": 201,
+ "n_breathy_total": 70,
+ "n_recordings_over_30s": 10,
+ "n_g2p_failed": 12,
+ "g2p_failed_sentences": [
+  {
+   "sentence_id": 1975,
+   "source_file": "13122255887492609766.wav",
+   "row_index": 196,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1799,
+   "source_file": "15221402342496513668.wav",
+   "row_index": 311,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1914,
+   "source_file": "83909594375560511.wav",
+   "row_index": 912,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1947,
+   "source_file": "6406465191436660385.wav",
+   "row_index": 785,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1842,
+   "source_file": "5394572250960412702.wav",
+   "row_index": 723,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1790,
+   "source_file": "13571654526465623515.wav",
+   "row_index": 224,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1850,
+   "source_file": "9084476570952550421.wav",
+   "row_index": 958,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1736,
+   "source_file": "3102880835466115285.wav",
+   "row_index": 573,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1961,
+   "source_file": "6681261346829952860.wav",
+   "row_index": 807,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1827,
+   "source_file": "5669831488820688701.wav",
+   "row_index": 740,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1745,
+   "source_file": "12174669088276641423.wav",
+   "row_index": 137,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1988,
+   "source_file": "9654387430687196977.wav",
+   "row_index": 991,
+   "error": "IndexError"
+  }
+ ],
+ "n_test_rows": 1015,
+ "n_unique_sentences_under_30s": 348,
+ "sentence_cap": 100,
+ "recordings": [
+  {
+   "sentence_id": 1921,
+   "source_file": "3379374200671992355.wav",
+   "row_index": 587,
+   "duration_s": 11.04,
+   "raw_transcription": "दुसऱ्या बाजूला, बर्फ आणि हिम असण्याची परिस्थिती अनेक देशांमध्ये सामान्य आहे आणि वर्षभर कोणत्याही अडथळ्याशिवाय रहदारी सुरू असते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "d u s a rx y aa b aa j uu l aa b a r ph aa nx i h i m a s a nx y aa c ii p a r i s th i t ii a n ee k d ee sh aa q m a dh y ee s aa m aa n y aa h ee aa nx i w a r sx a bh a r k o nx a t y aa h ii a dx th a lx y aa sh i w aa y r a h d aa r ii s u r uu a s a t ee",
+   "n_tokens": 111,
+   "n_retroflex": 8,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1877,
+   "source_file": "9533828704860920231.wav",
+   "row_index": 985,
+   "duration_s": 22.92,
+   "raw_transcription": "सध्याच्या सेनेटर आणि अर्जंटिनाच्या पहिल्या महिला क्रिस्टिना फर्नांडिज डी कर्चनर यांनी काल संध्याकाळी ब्युनोस आयर्सपासून ५० किलोमीटर (३१ मैल) अंतरावर असलेल्या ला प्लाटा या शहरात राष्ट्राध्यक्षपदाची उमेदवारी जाहीर केली.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s a dh y aa c y aa s ee n ee tx a r aa nx i a r j a q tx i n aa c y aa p a h i l y aa m a h i l aa k r i s tx i n aa ph a r n aa q dx i j dx ii k a r c a n a r y aa q n ii k aa l s a q dh y aa k aa lx ii b y u n o s aa y a r s a p aa s uu n k i l o m ii tx a r m ei l a q t r aa w a r a s a l ee l y aa l aa p l aa tx aa y aa sh a h r aa t r aa sx tx r aa dh y a k sx a p a d aa c ii u m ee d w aa r ii j aa h ii r k ee l ii",
+   "n_tokens": 183,
+   "n_retroflex": 12,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1964,
+   "source_file": "16805179835791239703.wav",
+   "row_index": 399,
+   "duration_s": 16.8,
+   "raw_transcription": "अजूनही अस्तित्वात असल्याचे माहित असलेल्या, २५ डनलॅप ब्रॉडसाइड या दस्तऐवजाच्या सर्वात जुन्या हयात असलेल्या प्रती आहेत. मूळ हस्तलिखित प्रत हयात नाही.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a j uu n h ii a s t i t w aa t a s a l y aa c ee m aa h i t a s a l ee l y aa dx a n a l ae p b r ax dx s aa i dx y aa d a s t a ei w j aa c y aa s a r w aa t j u n y aa h a y aa t a s a l ee l y aa p r a t ii aa h ee t m uu lx h a s t a l i kh i t p r a t h a y aa t n aa h ii",
+   "n_tokens": 123,
+   "n_retroflex": 4,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1739,
+   "source_file": "12237851691862565756.wav",
+   "row_index": 142,
+   "duration_s": 12.66,
+   "raw_transcription": "मक्काच्या उत्तरेकडे पर्वतराजीमधील एकावर असलेली ही गुहा बाकीच्या जगापासून पूर्णपणे विलग झालेली आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m a k k aa c y aa u t t r ee k dx ee p a r w a t a r aa j ii m dh ii l ee k aa w a r a s a l ee l ii h ii g u h aa b aa k ii c y aa j a g aa p aa s uu n p uu r nx a p nx ee w i l a g jh aa l ee l ii aa h ee",
+   "n_tokens": 88,
+   "n_retroflex": 3,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1809,
+   "source_file": "3807605957427884716.wav",
+   "row_index": 618,
+   "duration_s": 12.96,
+   "raw_transcription": "ट्रॅक्स जागेवर ठेवण्यासाठी क्रॉसटीज खूप लवकर सुरू करण्यात आल्या होत्या. तथापि, हळूहळू हे समजले की जर ट्रॅक्सवर लोखंडी स्तर असेल तर अधिक कार्यक्षम होतील.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "tx r ae k s j aa g ee w a r txh ee w a nx y aa s aa txh ii k r ax s tx ii j kh uu p l a w k a r s u r uu k a r a nx y aa t aa l y aa h o t y aa t a th aa p i h a lx uu h lx uu h ee s a m a j l ee k ii j a r tx r ae k s a w a r l o kh a q dx ii s t a r a s ee l t a r a dh i k k aa r y a k sx a m h o t ii l",
+   "n_tokens": 132,
+   "n_retroflex": 11,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1903,
+   "source_file": "7599253773921328449.wav",
+   "row_index": 863,
+   "duration_s": 10.02,
+   "raw_transcription": "सर्व उपलब्ध स्त्रोत संस्थेच्या सर्व कार्यान्वित विभागांमध्ये परिणामकारक वापरल्यास कलात्मकता आणि कल्पकता दिसून येते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s a r w u p l a b dh s t a r o t s a q s th ee c y aa s a r w k aa r y aa n w i t w i bh aa g aa q m a dh y ee p a r i nx aa m k aa r a k w aa p r a l y aa s k a l aa t m a k t aa aa nx i k a l p a k t aa d i s uu n y ee t ee",
+   "n_tokens": 101,
+   "n_retroflex": 2,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1881,
+   "source_file": "4981123113244877951.wav",
+   "row_index": 701,
+   "duration_s": 11.76,
+   "raw_transcription": "एखाद्या फिल्ड ट्रीपची देव-घेव वर्चुअली करणे हा देखील त्या ट्रीपवर चर्चा करण्याचा आणि भविष्यातील वर्गांसोबत अनुभव वाटून घेण्याचा मस्त मार्ग आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ee kh aa d y aa ph i l dx tx r ii p c ii d ee w bh a gh ee w w a r c u a l ii k a r nx ee h aa d ee kh ii l t y aa tx r ii p w a r c a r c aa k a r a nx y aa c aa aa nx i bh a w i sx y aa t ii l w a r g aa q s o b a t a n u bh a w w aa tx uu n gh ee nx y aa c aa m a s t m aa r g aa h ee",
+   "n_tokens": 121,
+   "n_retroflex": 9,
+   "n_breathy": 5
+  },
+  {
+   "sentence_id": 1708,
+   "source_file": "9627606640936250715.wav",
+   "row_index": 989,
+   "duration_s": 12.0,
+   "raw_transcription": "ह्युन यांनी राजिनामा दिला आहे आणि कॅबिनेटमध्ये त्यांच्या जाागी एड डेवी एमपी येतील. नॉर्मन लँब एमपी डेवी रिक्त करत असलेला व्यवसाय मंत्रीपदाराच कारभार हाती घेण्याची अपेक्षा आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h y u n y aa q n ii r aa j i n aa m aa d i l aa aa h ee aa nx i k ae b i n ee tx m a dh y ee t y aa q c y aa j aa aa g ii ee dx dx ee w ii ee m p ii y ee t ii l n ax r m a n l a mq b ee m p ii dx ee w ii r i k t k a r a t a s a l ee l aa w y a w a s aa y m a q t r ii p d aa r aa c k aa r bh aa r h aa t ii gh ee nx y aa c ii a p ee k sx aa aa h ee",
+   "n_tokens": 146,
+   "n_retroflex": 7,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1867,
+   "source_file": "6169839451970179441.wav",
+   "row_index": 769,
+   "duration_s": 13.62,
+   "raw_transcription": "वनस्पती ऑक्सिजनची निर्मिती करतात ज्याचा उपयोग मनुष्य श्वास घेताना करतो आणि ते कार्बन-डायऑक्साईड घेतात जो मनुष्य उच्छ्वासाद्वारे बाहेर सोडतो (म्हणजेच श्वास सोडणे).",
+   "reference_alphabet": "cls",
+   "reference_tokens": "w a n a s p a t ii ax k s i j a n c ii n i r m i t ii k a r t aa t j y aa c aa u p y o g m a n u sx y sh w aa s gh ee t aa n aa k a r t o aa nx i t ee k aa r b a n a bh dx aa y a ax k s aa ii dx gh ee t aa t j o m a n u sx y u c ch w aa s aa d w aa r ee b aa h ee r s o dx t o m h a nx a j ee c sh w aa s s o dx nx ee",
+   "n_tokens": 137,
+   "n_retroflex": 9,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1785,
+   "source_file": "12863922699082082805.wav",
+   "row_index": 184,
+   "duration_s": 16.44,
+   "raw_transcription": "स्कॅफोल्डिंग ही एक अध्ययनाची पद्धत नाही तर नवे अध्ययन अनुभव घेणाऱ्या जसे कि संगणक प्रोग्राम किंवा एखादा नवीन प्रकल्प सुरु करणे अशातून जाणाऱ्या व्यक्तींना मदत करण्याचे एक साधन आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s k ae ph o l dx i q g h ii ee k a dh y a y a n aa c ii p a d dh a t n aa h ii t a r n a w ee a dh y a y a n a n u bh a w gh ee nx aa rx y aa j a s ee k i s a q g a nx a k p r o g r aa m k i q w aa ee kh aa d aa n a w ii n p r a k a l p s u r u k a r nx ee a sh aa t uu n j aa nx aa rx y aa w y a k t ii q n aa m a d a t k a r a nx y aa c ee ee k s aa dh a n aa h ee",
+   "n_tokens": 159,
+   "n_retroflex": 8,
+   "n_breathy": 6
+  },
+  {
+   "sentence_id": 1902,
+   "source_file": "10357069420670487676.wav",
+   "row_index": 16,
+   "duration_s": 10.44,
+   "raw_transcription": "त्याला सुरुवातील ग्रेट यारमाउथ येथील जेम्स पॅगेट रुग्णालयात दाखल केले होते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t y aa l aa s u r u w aa t ii l g r ee tx y aa r m aa u th y ee th ii l j ee m s p ae g ee tx r u g nx aa l y aa t d aa kh a l k ee l ee h o t ee",
+   "n_tokens": 61,
+   "n_retroflex": 3,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1944,
+   "source_file": "933746540289329871.wav",
+   "row_index": 975,
+   "duration_s": 9.66,
+   "raw_transcription": "हे काही वेळेस गर्दीचे कौटुंबिक किनारे असून इथे किनाऱ्यालगत दुकानांची एक चांगली मालिका आहे. पोहणे सुरक्षित आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h ee k aa h ii w ee lx ee s g a r d ii c ee k ou tx u q b i k k i n aa r ee a s uu n i th ee k i n aa rx y aa l g a t d u k aa n aa q c ii ee k c aa q g a l ii m aa l i k aa aa h ee p o h nx ee s u r a k sx i t aa h ee",
+   "n_tokens": 93,
+   "n_retroflex": 5,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1682,
+   "source_file": "11359334693572973218.wav",
+   "row_index": 77,
+   "duration_s": 24.48,
+   "raw_transcription": "हे कोणी लिहिले आहे कोणालाही माहिती नाही, मात्र हे माहिती आहे की त्याच्या सुरुवातीच्या आयुष्यात, मोठे चर्मपत्र दस्तऐवज (२९ ३/४ इंच ते २४ १/२ इंच आकाराचे) साठवणीसाठी आणले होते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h ee k o nx ii l i h i l ee aa h ee k o nx aa l aa h ii m aa h i t ii n aa h ii m aa t r h ee m aa h i t ii aa h ee k ii t y aa c y aa s u r u w aa t ii c y aa aa y u sx y aa t m o txh ee c a r m a p a t r d a s t a ei w a j i q c t ee i q c aa k aa r aa c ee s aa txh w a nx ii s aa txh ii aa nx l ee h o t ee",
+   "n_tokens": 130,
+   "n_retroflex": 8,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1853,
+   "source_file": "305806862056800069.wav",
+   "row_index": 570,
+   "duration_s": 7.8,
+   "raw_transcription": "जानकार्लो फिसिकेलाचा गाडीवरील ताबा सुटला आणि शर्यत सुरू झाल्यावर लगेचच संपली",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j aa n k aa r l o ph i s i k ee l aa c aa g aa dx ii w r ii l t aa b aa s u tx l aa aa nx i sh a r y a t s u r uu jh aa l y aa w a r l a g ee c a c s a q p a l ii",
+   "n_tokens": 70,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1834,
+   "source_file": "7744557314443681053.wav",
+   "row_index": 873,
+   "duration_s": 12.9,
+   "raw_transcription": "तसेच उत्तरेकडील अवर लेडी ऑफ फातिमा (तीर्थस्थान), जगभरात प्रसिद्ध मारियन अँपरिशन्स ठिकाण असेलेल्या या उत्कृष्ट अभयारण्याला भेट द्या.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a s ee c u t t r ee k dx ii l a w a r l ee dx ii ax ph ph aa t i m aa t ii r th a s th aa n j a g bh a r aa t p r a s i d dh m aa r i y a n a mq p r i sh a n s txh i k aa nx a s ee l ee l y aa y aa u t k rq sx tx a bh y aa r a nx y aa l aa bh ee tx d y aa",
+   "n_tokens": 108,
+   "n_retroflex": 8,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1972,
+   "source_file": "295357668736117322.wav",
+   "row_index": 565,
+   "duration_s": 7.38,
+   "raw_transcription": "अनेक लोकं त्याचा डायनासोर म्हणून विचार करत नाहीत कारण त्यांना पंख आहेत आणि ते उडू शकतात.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a n ee k l o k a q t y aa c aa dx aa y n aa s o r m h a nx uu n w i c aa r k a r a t n aa h ii t k aa r a nx t y aa q n aa p a q kh aa h ee t aa nx i t ee u dx uu sh a k t aa t",
+   "n_tokens": 76,
+   "n_retroflex": 5,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1697,
+   "source_file": "7468434553441098586.wav",
+   "row_index": 851,
+   "duration_s": 10.86,
+   "raw_transcription": "खेळामध्ये बंदी असल्यामुळे त्याला त्याच्या दुखण्यावर मात करणारी औषधे घेता आली नाहीत.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "kh ee lx aa m a dh y ee b a q d ii a s a l y aa m u lx ee t y aa l aa t y aa c y aa d u kh a nx y aa w a r m aa t k a r nx aa r ii ou sx a dh ee gh ee t aa aa l ii n aa h ii t",
+   "n_tokens": 72,
+   "n_retroflex": 5,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1952,
+   "source_file": "10127057899818603603.wav",
+   "row_index": 2,
+   "duration_s": 12.66,
+   "raw_transcription": "जे कोणी उंच भागात किंवा पर्वतांवरील रस्त्यावरून गाडी चालवणार आहेत, त्यांनी हिम, बर्फ किंवा गोठणबिंदूखालील तापमानाची शक्यता विचारात घ्यावी.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j ee k o nx ii u q c bh aa g aa t k i q w aa p a r w a t aa q w a r ii l r a s t y aa w r uu n g aa dx ii c aa l w a nx aa r aa h ee t t y aa q n ii h i m b a r ph k i q w aa g o txh nx a b i q d uu kh aa l ii l t aa p m aa n aa c ii sh a k y a t aa w i c aa r aa t gh y aa w ii",
+   "n_tokens": 119,
+   "n_retroflex": 5,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1970,
+   "source_file": "11521063229264361892.wav",
+   "row_index": 87,
+   "duration_s": 15.66,
+   "raw_transcription": "आम्हाला निश्चितपणे माहित नाही, परंतु कदाचित त्यास काटेरी जीभ असेल. त्याच्या आहारात कासव, मोठे मासे, इतर मोसासोर यांचा समावेश होता आणि कदाचित तो नरभक्षकही असू शकतो.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "aa m h aa l aa n i sh c i t a p nx ee m aa h i t n aa h ii p a r a q t u k a d aa c i t t y aa s k aa tx ee r ii j ii bh a s ee l t y aa c y aa aa h aa r aa t k aa s a w m o txh ee m aa s ee i t a r m o s aa s o r y aa q c aa s a m aa w ee sh h o t aa aa nx i k a d aa c i t t o n a r bh a k sx a k h ii a s uu sh a k t o",
+   "n_tokens": 139,
+   "n_retroflex": 5,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1994,
+   "source_file": "10567604602789002676.wav",
+   "row_index": 37,
+   "duration_s": 8.52,
+   "raw_transcription": "हे सांगण्याची आवश्यकता नाही की, जर तुम्हाला रोमन भाषा येत असेल तर तुमच्यासाठी पोर्तुगीज शिकणे सोपे होईल.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h ee s aa q g a nx y aa c ii aa w a sh y a k t aa n aa h ii k ii j a r t u m h aa l aa r o m a n bh aa sx aa y ee t a s ee l t a r t u m a c y aa s aa txh ii p o r t u g ii j sh i k nx ee s o p ee h o ii l",
+   "n_tokens": 88,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1798,
+   "source_file": "12777577885617582635.wav",
+   "row_index": 178,
+   "duration_s": 11.4,
+   "raw_transcription": "त्याच्या सुरुवातीच्या काळात, हा कार्यक्रम टोगीनेट रेडिओ, या टॉक रेडिओवर केंद्रित, दीर्घकाळ चालणार्‍या इंटरनेट रेडिओ साईटवर सादर केला गेला होता.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t y aa c y aa s u r u w aa t ii c y aa k aa lx aa t h aa k aa r y a k r a m tx o g ii n ee tx r ee dx i o y aa tx ax k r ee dx i o w a r k ee q d r i t d ii r gh a k aa lx c aa l nx aa r y aa i q tx r a n ee tx r ee dx i o s aa ii tx w a r s aa d a r k ee l aa g ee l aa h o t aa",
+   "n_tokens": 118,
+   "n_retroflex": 12,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1835,
+   "source_file": "13468903491764005065.wav",
+   "row_index": 216,
+   "duration_s": 17.4,
+   "raw_transcription": "त्सुनामीची कोणतीही चेतावणी देण्यात आली नाही आणि जकार्ता भूभौतिकीशास्त्र एजंसीच्या मते, त्सुनामीची कोणतीही चेतावणी देण्यात येणार नाही कारण भूकंपाने ६.५ च्या तीव्रतेची आवश्यकता पूर्ण केलेली नाही.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t s u n aa m ii c ii k o nx t ii h ii c ee t aa w nx ii d ee nx y aa t aa l ii n aa h ii aa nx i j a k aa r t aa bh uu bh ou t i k ii sh aa s t r ee j a q s ii c y aa m a t ee t s u n aa m ii c ii k o nx t ii h ii c ee t aa w nx ii d ee nx y aa t y ee nx aa r n aa h ii k aa r a nx bh uu k a q p aa n ee c y aa t ii w r a t ee c ii aa w a sh y a k t aa p uu r nx k ee l ee l ii n aa h ii",
+   "n_tokens": 159,
+   "n_retroflex": 10,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1692,
+   "source_file": "575040650599394295.wav",
+   "row_index": 743,
+   "duration_s": 11.4,
+   "raw_transcription": "जपानच्या अणू एजन्सी नुसार, प्रकल्पामध्ये किरणोत्सारी सिजीयम आणि आयोडीन आढळून आलेले आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j a p aa n a c y aa a nx uu ee j a n s ii n u s aa r p r a k a l p aa m a dh y ee k i r nx o t s aa r ii s i j ii y a m aa nx i aa y o dx ii n aa dxh lx uu n aa l ee l ee aa h ee",
+   "n_tokens": 75,
+   "n_retroflex": 5,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1763,
+   "source_file": "168782314993087535.wav",
+   "row_index": 403,
+   "duration_s": 16.74,
+   "raw_transcription": "ज्याप्रमाणे चंद्र आणि पृथ्वीमधील गुरुत्वाकर्षणामुळे समुद्राला भरती येते त्याचप्रमाणे आकाशगंगा आणि धनु आकाशगंगा यादरम्यान गुरुत्वाकर्षण असते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "j y aa p r a m aa nx ee c a q d r aa nx i p rq th w ii m dh ii l g u r u t w aa k a r sx a nx aa m u lx ee s a m u d r aa l aa bh a r t ii y ee t ee t y aa c a p r a m aa nx ee aa k aa sh g a q g aa aa nx i dh a n u aa k aa sh g a q g aa y aa d r a m y aa n g u r u t w aa k a r sx a nx a s a t ee",
+   "n_tokens": 127,
+   "n_retroflex": 9,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1894,
+   "source_file": "14826647104135560816.wav",
+   "row_index": 286,
+   "duration_s": 8.76,
+   "raw_transcription": "करी, ही एक मांस किंवा भाज्या यांसह औषधी वनस्पती आणि मसाल्यांवर आधारित डिश आहे.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k a r ii h ii ee k m aa q s k i q w aa bh aa j y aa y aa q s a h ou sx a dh ii w a n a s p a t ii aa nx i m a s aa l y aa q w a r aa dh aa r i t dx i sh aa h ee",
+   "n_tokens": 68,
+   "n_retroflex": 3,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1766,
+   "source_file": "12250446491129453553.wav",
+   "row_index": 144,
+   "duration_s": 13.8,
+   "raw_transcription": "काही अणुंचे केंद्रक अस्थिर असते याचा अर्थ ते थोड्या धक्क्याने किंवात्याशिवायही फुटण्याची शक्यता असते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k aa h ii a nx u q c ee k ee q d r a k a s th i r a s a t ee y aa c aa a r th t ee th o dx y aa dh a k k y aa n ee k i q w aa t y aa sh i w aa y h ii ph u tx a nx y aa c ii sh a k y a t aa a s a t ee",
+   "n_tokens": 85,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1683,
+   "source_file": "813623272078396456.wav",
+   "row_index": 902,
+   "duration_s": 14.46,
+   "raw_transcription": "इथे अजूनही काही पुरूष व स्त्रिया जिवंत आहेत जे त्यांच्या अस्तित्वासाठी झगडत आहेत, तसेच यहूदी आणि गैर-यहूदी सारख्या अनेकांच्या प्रियजनांची हत्या केली गेली किंवा जीवे मारले गेले होते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i th ee a j uu n h ii k aa h ii p u r uu sx w a s t a r i y aa j i w a q t aa h ee t j ee t y aa q c y aa a s t i t w aa s aa txh ii jh a g dx a t aa h ee t t a s ee c y a h uu d ii aa nx i g ei r bh a y h uu d ii s aa r a kh y aa a n ee k aa q c y aa p r i y j a n aa q c ii h a t y aa k ee l ii g ee l ii k i q w aa j ii w ee m aa r l ee g ee l ee h o t ee",
+   "n_tokens": 153,
+   "n_retroflex": 4,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1839,
+   "source_file": "16668494938003839855.wav",
+   "row_index": 388,
+   "duration_s": 5.64,
+   "raw_transcription": "एखाद्या हायकिंग मार्गाप्रमाणे स्कीइंग मार्गाचा विचार करा.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ee kh aa d y aa h aa y k i q g m aa r g aa p r a m aa nx ee s k ii i q g m aa r g aa c aa w i c aa r k a r aa",
+   "n_tokens": 47,
+   "n_retroflex": 1,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1729,
+   "source_file": "10991918335105824381.wav",
+   "row_index": 56,
+   "duration_s": 26.22,
+   "raw_transcription": "उदाहरणार्थ, प्रत्येक वर्षी  उत्तर कॅलोरिनातील बेनेट शाळेचे विद्यार्थी त्यांच्या राज्याच्या राजधानीला भेट देण्याच्या सहलीसंबंधी वेबसाइट तयार करतात, प्रत्येक वर्षी वेबसाइट पुन्हा तयार केली जाते पण तिच्या जुन्या आवृत्त्या स्क्रॅपबुक प्रमाणे ऑनलाइन ठेवल्या जातात.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "u d aa h r a nx aa r th p r a t y ee k w a r sx ii u t t a r k ae l o r i n aa t ii l b ee n ee tx sh aa lx ee c ee w i d y aa r th ii t y aa q c y aa r aa j y aa c y aa r aa j dh aa n ii l aa bh ee tx d ee nx y aa c y aa s a h l ii s a q b a q dh ii w ee b s aa i tx t a y aa r k a r t aa t p r a t y ee k w a r sx ii w ee b s aa i tx p u n h aa t a y aa r k ee l ii j aa t ee p a nx t i c y aa j u n y aa aa w rq t t y aa s k a r ae p b u k p r a m aa nx ee ax n l aa i n txh ee w a l y aa j aa t aa t",
+   "n_tokens": 214,
+   "n_retroflex": 12,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1969,
+   "source_file": "13804648008698594443.wav",
+   "row_index": 235,
+   "duration_s": 18.0,
+   "raw_transcription": "हे असे सांगते की मुख्य गोष्टीसाठी सर्वांत प्रभावी जागा प्रतिमेला उभ्या आणि आडव्या तृतीयांशात विभागणाऱ्या रेषांच्या छेदनबिंदूवर आहे (उदाहरण पाहा).",
+   "reference_alphabet": "cls",
+   "reference_tokens": "h ee a s ee s aa q g a t ee k ii m u kh y g o sx tx ii s aa txh ii s a r w aa q t p r a bh aa w ii j aa g aa p r a t i m ee l aa u bh y aa aa nx i aa dx a w y aa t rq t ii y aa q sh aa t w i bh aa g nx aa rx y aa r ee sx aa q c y aa ch ee d n a b i q d uu w a r aa h ee u d aa h r a nx p aa h aa",
+   "n_tokens": 122,
+   "n_retroflex": 9,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1807,
+   "source_file": "6975568983292372423.wav",
+   "row_index": 825,
+   "duration_s": 9.66,
+   "raw_transcription": "इटालियन ही दररोज वापरली जाणारी भाषा असून राज्यात काम करणारे बहुतांश लोकं ही भाषा वापरतात तर लॅटिन बहुतेकदा धार्मिक समारंभात वापरली जाते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "i tx aa l i y a n h ii d a r r o j w aa p a r l ii j aa nx aa r ii bh aa sx aa a s uu n r aa j y aa t k aa m k a r nx aa r ee b a h u t aa q sh l o k a q h ii bh aa sx aa w aa p r a t aa t t a r l ae tx i n b a h u t ee k d aa dh aa r m i k s a m aa r a q bh aa t w aa p a r l ii j aa t ee",
+   "n_tokens": 124,
+   "n_retroflex": 6,
+   "n_breathy": 4
+  },
+  {
+   "sentence_id": 1821,
+   "source_file": "9589554309902584426.wav",
+   "row_index": 987,
+   "duration_s": 13.32,
+   "raw_transcription": "मेंदूची पॅथॉलॉजी आणि त्याची वर्तणूक यांमधील परस्परसंबंध शास्त्रज्ञांना त्यांच्या शोधामध्ये सहाय्य करते.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m ee q d uu c ii p ae th ax l ax j ii aa nx i t y aa c ii w a r t a nx uu k y aa q m a dh ii l p a r a s p a r a s a q b a q dh sh aa s t r a j nj aa q n aa t y aa q c y aa sh o dh aa m a dh y ee s a h aa y y k a r t ee",
+   "n_tokens": 94,
+   "n_retroflex": 2,
+   "n_breathy": 4
+  }
+ ],
+ "note": "Selection uses reference text only. No recognizer output exists at this stage. Category counts are reference tokens in the study alphabet (CLS for Indic, espeak-ng IPA for controls), not PHOIBLE inventory counts."
+}

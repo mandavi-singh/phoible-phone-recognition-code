@@ -1,0 +1,113 @@
+{
+  "model_id": "openai/whisper-tiny",
+  "transformers_version": "5.15.0",
+  "torch_version": "2.10.0+cpu",
+  "generation_config": {
+    "forced_decoder_ids": "[[1, None], [2, 50359]]",
+    "task": "None",
+    "language": "None"
+  },
+  "fixed_decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "return_timestamps": false
+  },
+  "cases": [
+    {
+      "case": "tamil:forced",
+      "forced_language": "tamil",
+      "raw_prefix": [
+        "<|startoftranscript|><|ta|><|transcribe|><|notimestamps|> அ"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|ta|><|transcribe|><|notimestamps|> அவன்தான் திரும்லையைப்பன<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "அவன் தான், திருமலையப்பன்.",
+      "row_ids_shape": [
+        1,
+        27
+      ]
+    },
+    {
+      "case": "tamil:auto",
+      "forced_language": null,
+      "raw_prefix": [
+        "<|startoftranscript|><|si|><|transcribe|><|notimestamps|> avant"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|si|><|transcribe|><|notimestamps|> avantdaan tiramaleyapan<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "அவன் தான், திருமலையப்பன்.",
+      "row_ids_shape": [
+        1,
+        13
+      ]
+    },
+    {
+      "case": "kannada:forced",
+      "forced_language": "kannada",
+      "raw_prefix": [
+        "<|startoftranscript|><|kn|><|transcribe|><|notimestamps|> Kh"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|kn|><|transcribe|><|notimestamps|> Khajani yalliriwa muttu rattna gali ginta suarana barana gali ginta bale yulla do<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "ಖಜಾನೆಯಲ್ಲಿರುವ ಮುತ್ತು ರತ್ನಗಳಿಗಿಂತ, ಸ್ವರ್ಣಾಭರಣಗಳಿಗಿಂತ ಬೆಲೆಯುಳ್ಳದ್ದು",
+      "row_ids_shape": [
+        1,
+        37
+      ]
+    },
+    {
+      "case": "kannada:auto",
+      "forced_language": null,
+      "raw_prefix": [
+        "<|startoftranscript|><|kn|><|transcribe|><|notimestamps|> Kh"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|kn|><|transcribe|><|notimestamps|> Khajani yalliriwa muttu rattna gali ginta suarana barana gali ginta bale yulla do<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "ಖಜಾನೆಯಲ್ಲಿರುವ ಮುತ್ತು ರತ್ನಗಳಿಗಿಂತ, ಸ್ವರ್ಣಾಭರಣಗಳಿಗಿಂತ ಬೆಲೆಯುಳ್ಳದ್ದು",
+      "row_ids_shape": [
+        1,
+        37
+      ]
+    },
+    {
+      "case": "english:forced",
+      "forced_language": "en",
+      "raw_prefix": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite.<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "When you call someone who is thousands of miles away, you are using a satellite.",
+      "row_ids_shape": [
+        1,
+        22
+      ]
+    },
+    {
+      "case": "english:auto",
+      "forced_language": null,
+      "raw_prefix": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When"
+      ],
+      "decoded": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite.<|endoftext|>"
+      ],
+      "return_type": "GenerateEncoderDecoderOutput",
+      "raw_text": "When you call someone who is thousands of miles away, you are using a satellite.",
+      "row_ids_shape": [
+        1,
+        22
+      ]
+    }
+  ]
+}

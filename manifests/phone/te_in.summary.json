@@ -1,0 +1,12 @@
+{
+ "config": "te_in",
+ "manifest": "manifests\\phone\\te_in.csv",
+ "n_clips": 37,
+ "n_unique_sentences": 37,
+ "n_tokens_total": 4295,
+ "n_retroflex_total": 200,
+ "n_breathy_total": 32,
+ "audio_mb": 24.69,
+ "wall_seconds": 187.8,
+ "parquet_deleted": true
+}

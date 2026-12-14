@@ -1,0 +1,4 @@
+model,vocab_entries,vocab_rf_symbols,breathy_vocab_mode,vocab_breathy_symbols,emitted_rf_tokens,emitted_rf_distinct,languages_with_rf,emitted_br_tokens,emitted_br_distinct,languages_with_br,voiced_obstruent_plus_h,retroflex_status,breathy_status
+zipa_large,123,8,compositional,0,2075,13,16,2,2,2,19,available,available
+allosaurus,229,10,direct_token,4,2146,5,14,547,3,11,17,available,available
+wav2vec2_espeak,388,12,direct_token,6,677,7,23,0,0,0,102,available,unavailable_not_emitted

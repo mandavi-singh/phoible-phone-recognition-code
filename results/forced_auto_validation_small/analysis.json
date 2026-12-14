@@ -1,0 +1,171 @@
+{
+  "run": "results\\forced_auto_validation_small",
+  "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+  "preregistration": {
+    "loop_flags.json": {
+      "sha256": "93e5085c3cae31ce7767b5160d0802aa2bfc9f851dac013fbdbdd431b8f98088",
+      "created_utc": "2026-12-05T07:37:01Z"
+    },
+    "validation_ci.json": {
+      "sha256": "cec5468625c6267c42e675b859d48f7df58e0ec5333a3a6c720d7cc19c3894b3",
+      "created_utc": "2026-12-05T08:10:00Z"
+    }
+  },
+  "posthoc_definitions": {
+    "cap_hit_and_mass_ge_0.13": "post-hoc only: cap-hit AND periodic mass >= 0.13 (roughly period <= ~60 chars)",
+    "latin_share": "fraction of alphabetic characters that are ASCII/Latin"
+  },
+  "languages": {
+    "kannada": {
+      "forced": {
+        "clips": 20,
+        "sentences": 20,
+        "wrong_clips": 0,
+        "wrong_sentences": 0,
+        "wrong_sentence_share": 0.0,
+        "wrong_cluster_ci": [
+          0.0,
+          0.0
+        ],
+        "cap_hit": 20,
+        "cap_hit_sentences": 20,
+        "periodic_loop": 20,
+        "periodic_loop_sentences": 20,
+        "posthoc_cap_and_mass_ge_0.13": 20,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 20,
+        "latin_share_mean": 0.0,
+        "clips_with_latin": 0,
+        "clips_mostly_latin": 0
+      },
+      "auto": {
+        "clips": 20,
+        "sentences": 20,
+        "wrong_clips": 0,
+        "wrong_sentences": 0,
+        "wrong_sentence_share": 0.0,
+        "wrong_cluster_ci": [
+          0.0,
+          0.0
+        ],
+        "cap_hit": 20,
+        "cap_hit_sentences": 20,
+        "periodic_loop": 20,
+        "periodic_loop_sentences": 20,
+        "posthoc_cap_and_mass_ge_0.13": 20,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 20,
+        "latin_share_mean": 0.0,
+        "clips_with_latin": 0,
+        "clips_mostly_latin": 0
+      },
+      "forced_vs_auto": {
+        "paired_clips": 20,
+        "exact_text_equal": 20,
+        "forced_correct_auto_wrong": 0,
+        "forced_wrong_auto_correct": 0,
+        "auto_detected_language": {
+          "kn": 20
+        }
+      },
+      "ambiguous_examples": []
+    },
+    "tamil": {
+      "forced": {
+        "clips": 20,
+        "sentences": 19,
+        "wrong_clips": 0,
+        "wrong_sentences": 0,
+        "wrong_sentence_share": 0.0,
+        "wrong_cluster_ci": [
+          0.0,
+          0.0
+        ],
+        "cap_hit": 0,
+        "cap_hit_sentences": 0,
+        "periodic_loop": 0,
+        "periodic_loop_sentences": 0,
+        "posthoc_cap_and_mass_ge_0.13": 0,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 0,
+        "latin_share_mean": 0.0,
+        "clips_with_latin": 0,
+        "clips_mostly_latin": 0
+      },
+      "auto": {
+        "clips": 20,
+        "sentences": 19,
+        "wrong_clips": 2,
+        "wrong_sentences": 2,
+        "wrong_sentence_share": 0.1053,
+        "wrong_cluster_ci": [
+          0.0,
+          0.25
+        ],
+        "cap_hit": 1,
+        "cap_hit_sentences": 1,
+        "periodic_loop": 1,
+        "periodic_loop_sentences": 1,
+        "posthoc_cap_and_mass_ge_0.13": 1,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 1,
+        "latin_share_mean": 0.05,
+        "clips_with_latin": 1,
+        "clips_mostly_latin": 1
+      },
+      "forced_vs_auto": {
+        "paired_clips": 20,
+        "exact_text_equal": 18,
+        "forced_correct_auto_wrong": 2,
+        "forced_wrong_auto_correct": 0,
+        "auto_detected_language": {
+          "ta": 18,
+          "ml": 2
+        },
+        "sign_test_p_rough_clustered": 0.5
+      },
+      "ambiguous_examples": [
+        {
+          "condition": "forced",
+          "clip_id": "c009f97ba2ae5f0f",
+          "sentence_id": 1577,
+          "periodic_mass": 0.163,
+          "period_chars_est": 49,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 43,
+          "text_head": " அது எனக்குப் புரியவில்லை, அது நியாயமானதாக இல்லை."
+        },
+        {
+          "condition": "auto",
+          "clip_id": "c009f97ba2ae5f0f",
+          "sentence_id": 1577,
+          "periodic_mass": 0.163,
+          "period_chars_est": 49,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 43,
+          "text_head": " அது எனக்குப் புரியவில்லை, அது நியாயமானதாக இல்லை."
+        },
+        {
+          "condition": "forced",
+          "clip_id": "9c78dbb536f2dbf1",
+          "sentence_id": 1548,
+          "periodic_mass": 0.147,
+          "period_chars_est": 54,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 97,
+          "text_head": " வாயிரக்கணக்கான மையில்கள் தலைவில் ஒருவரை நீங்கள் அழைக்கும்போது நீங்கள் ஒரு சேர்க்கைக் கோலை உபயோகிக்கிறீர்கள்."
+        },
+        {
+          "condition": "auto",
+          "clip_id": "9c78dbb536f2dbf1",
+          "sentence_id": 1548,
+          "periodic_mass": 0.147,
+          "period_chars_est": 54,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 97,
+          "text_head": " வாயிரக்கணக்கான மையில்கள் தலைவில் ஒருவரை நீங்கள் அழைக்கும்போது நீங்கள் ஒரு சேர்க்கைக் கோலை உபயோகிக்கிறீர்கள்."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+ "model": "wav2vec2_espeak",
+ "clips": 1230,
+ "empty_hypotheses": 0,
+ "total_tokens": 134277,
+ "classes": {
+  "C": 76005,
+  "V": 57595,
+  "RF": 677
+ },
+ "class_share": {
+  "C": 0.5660314126767801,
+  "V": 0.4289267707798059,
+  "RF": 0.005041816543413988
+ },
+ "aspirated_voiced_obstruent_tokens": 0,
+ "aspirated_voiced_outside_br": 0,
+ "top_other": [
+  {
+   "token": "t",
+   "count": 8878
+  },
+  {
+   "token": "n",
+   "count": 8684
+  },
+  {
+   "token": "k",
+   "count": 6314
+  },
+  {
+   "token": "s",
+   "count": 5584
+  },
+  {
+   "token": "r",
+   "count": 5391
+  },
+  {
+   "token": "l",
+   "count": 5094
+  },
+  {
+   "token": "m",
+   "count": 5054
+  },
+  {
+   "token": "d",
+   "count": 4756
+  },
+  {
+   "token": "p",
+   "count": 2902
+  },
+  {
+   "token": "b",
+   "count": 2432
+  },
+  {
+   "token": "v",
+   "count": 2273
+  },
+  {
+   "token": "h",
+   "count": 1995
+  },
+  {
+   "token": "\u0283",
+   "count": 1903
+  },
+  {
+   "token": "\u0261",
+   "count": 1867
+  },
+  {
+   "token": "5",
+   "count": 1816
+  },
+  {
+   "token": "j",
+   "count": 1430
+  },
+  {
+   "token": "\u027e",
+   "count": 1235
+  },
+  {
+   "token": "\u0292",
+   "count": 1099
+  },
+  {
+   "token": "\u014b",
+   "count": 1062
+  },
+  {
+   "token": "f",
+   "count": 963
+  },
+  {
+   "token": "z",
+   "count": 731
+  },
+  {
+   "token": "\u0289",
+   "count": 676
+  },
+  {
+   "token": "x",
+   "count": 623
+  },
+  {
+   "token": "\u0279",
+   "count": 449
+  },
+  {
+   "token": "w",
+   "count": 296
+  },
+  {
+   "token": "\u0255",
+   "count": 286
+  },
+  {
+   "token": "q",
+   "count": 160
+  },
+  {
+   "token": "\u0272",
+   "count": 159
+  },
+  {
+   "token": "r\u02b2",
+   "count": 146
+  },
+  {
+   "token": "\u0294",
+   "count": 144
+  },
+  {
+   "token": "\u03b2",
+   "count": 139
+  },
+  {
+   "token": "\u00f0",
+   "count": 132
+  },
+  {
+   "token": "t\u02b2",
+   "count": 112
+  },
+  {
+   "token": "\u0281",
+   "count": 109
+  },
+  {
+   "token": "\u025f",
+   "count": 100
+  },
+  {
+   "token": "[",
+   "count": 98
+  },
+  {
+   "token": "n\u02b2",
+   "count": 98
+  },
+  {
+   "token": "\u0127",
+   "count": 61
+  },
+  {
+   "token": "m\u02b2",
+   "count": 59
+  },
+  {
+   "token": "v\u02b2",
+   "count": 55
+  },
+  {
+   "token": "\u0263",
+   "count": 53
+  },
+  {
+   "token": "d\u02b2",
+   "count": 53
+  },
+  {
+   "token": "s\u02b2",
+   "count": 52
+  },
+  {
+   "token": "\u028e",
+   "count": 43
+  },
+  {
+   "token": "\u0295",
+   "count": 38
+  },
+  {
+   "token": "1",
+   "count": 38
+  },
+  {
+   "token": "\u0283\u02b2",
+   "count": 36
+  },
+  {
+   "token": "t\u02d0",
+   "count": 35
+  },
+  {
+   "token": "k\u02b2",
+   "count": 32
+  },
+  {
+   "token": "\u03b8",
+   "count": 30
+  }
+ ]
+}

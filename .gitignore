@@ -1,23 +1,26 @@
+# Build caches and local-only assets
 .venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/phoible/
-data/atr/audio/
-data/atr/manifest.csv
+
+# Local configuration and machine-specific assets
+configs/local.yaml
+work/phone_audio/
+work/hf-cache/
+work/tex_install/
+dist/phone_stage/audio_*.zip
+dist/phone_stage/phone_stage_core.zip
+dist/phone_stage/phone_stage_results.zip
+
+# Gated/third-party audio whose redistribution terms were not rechecked
 data/hf_audit/
 data/hf_stratified_8lang/
-work/*
-!work/*.py
-!work/*.ps1
-!work/*.md
-results/*
-!results/.gitkeep
-!results/phone_stage/
-*.zip
-paper/latex/*.aux
-paper/latex/*.log
-paper/latex/*.out
-paper/latex/*.bbl
-paper/latex/*.blg
-paper/latex/page*.png
+data/atr/audio/
+data/atr/manifest.csv
+
+# Paper drafts and LaTeX build products
+paper/latex/
+paper/*.pdf
+paper/*.aux
+paper/*.log

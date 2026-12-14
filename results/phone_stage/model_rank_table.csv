@@ -1,0 +1,4 @@
+model,role,scope,n_languages,class_per_pooled,rf_recall_pooled,br_recall_pooled,per_rank,rf_rank,rank_gap_per_minus_rf
+zipa_large,primary,indic_core_12_languages,12,0.1659,0.5689,0.0012,1,1,0
+allosaurus,primary,indic_core_12_languages,12,0.2382,0.1545,0.0671,3,2,1
+wav2vec2_espeak,extension_posthoc,indic_core_12_languages,12,0.1956,0.1021,0.0,2,3,-1

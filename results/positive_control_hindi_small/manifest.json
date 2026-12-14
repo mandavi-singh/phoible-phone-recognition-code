@@ -1,0 +1,61 @@
+{
+  "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+  "transformers_version": "5.15.0",
+  "torch_version": "2.10.0+cpu",
+  "seed": 42,
+  "clips_requested_per_language": 5,
+  "equality_audit_clips_per_language": 1,
+  "max_seconds": 30.0,
+  "clip_key": "sha256(raw audio bytes); FLEURS sentence ids repeat across speakers",
+  "forced_decoder_ids": "[[1, None], [2, 50359]]",
+  "max_length_default": 448,
+  "max_new_tokens": "not overridden; generation stops at max_length=448 total sequence",
+  "decoding": {
+    "do_sample": false,
+    "num_beams": 1,
+    "return_timestamps": false
+  },
+  "selection": "unique clips <=max_seconds, smallest sha256(seed:language:clip_sha256), first N",
+  "resume": "row-level JSONL append keyed by (clip_id, condition)",
+  "languages": {
+    "hindi": {
+      "validation_records": 239,
+      "validation_unique_clips": 239,
+      "duplicate_records_by_audio": 0,
+      "validation_unique_clips_over_max_seconds": 0,
+      "validation_eligible": 239,
+      "clips_selected": 5,
+      "exclusion_rate": 0.0,
+      "selection_rule": "unique clips <= 30s, smallest sha256(seed:language:clip_sha256), first 5",
+      "equality_audit_clips": 1,
+      "scope_note": "results apply to utterances <= 30s only"
+    }
+  },
+  "forced_vs_auto": {
+    "hindi": {
+      "forced_correct_auto_correctscript": 5,
+      "forced_wrong": 0,
+      "forced_n": 5,
+      "forced_wilson": [
+        -0.0,
+        0.4345
+      ],
+      "auto_wrong": 0,
+      "auto_n": 5,
+      "auto_wilson": [
+        -0.0,
+        0.4345
+      ],
+      "auto_detected_language": {
+        "hi": 5
+      }
+    }
+  },
+  "direct_vs_pipeline_text_equality": {
+    "hindi": {
+      "n_audited": 1,
+      "raw_equal": 1,
+      "trimmed_equal": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "config": "th_th",
+ "manifest": "manifests\\phone\\th_th.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 12996,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 41.8,
+ "wall_seconds": 262.1,
+ "parquet_deleted": true
+}

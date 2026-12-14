@@ -1,0 +1,25 @@
+{
+  "legacy104_top10_vowels": [
+    "a",
+    "aː",
+    "e",
+    "i",
+    "iː",
+    "o",
+    "u",
+    "uː",
+    "ɔ",
+    "ə"
+  ],
+  "inventory_choice": "Largest distinct-phone inventory per Glottocode",
+  "coverage_meaning": "Structural upper bounds. Not predicted/audio accuracy.",
+  "coverage_zero_denominator": "Missing/NA, not zero",
+  "unmapped_or_ambiguous_languages": {
+    "nepali": [],
+    "turkish": [],
+    "finnish": [],
+    "spanish": [],
+    "english": []
+  },
+  "n_mapped_languages": 10
+}

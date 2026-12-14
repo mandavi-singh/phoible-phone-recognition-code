@@ -1,0 +1,12 @@
+{
+ "config": "as_in",
+ "manifest": "manifests\\phone\\as_in.csv",
+ "n_clips": 53,
+ "n_unique_sentences": 53,
+ "n_tokens_total": 5241,
+ "n_retroflex_total": 204,
+ "n_breathy_total": 90,
+ "audio_mb": 38.95,
+ "wall_seconds": 448.1,
+ "parquet_deleted": true
+}

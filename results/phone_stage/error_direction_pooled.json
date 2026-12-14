@@ -1,0 +1,204 @@
+{
+ "zipa_large": {
+  "RF": {
+   "n": 2556,
+   "sub_V": 161,
+   "sub_C": 722,
+   "correct": 1454,
+   "deleted": 219,
+   "shares": {
+    "sub_V": 0.063,
+    "sub_C": 0.2825,
+    "correct": 0.5689,
+    "deleted": 0.0857
+   },
+   "sub_C_by_place": {
+    "velar": {
+     "count": 43,
+     "share": 0.0168
+    },
+    "dental": {
+     "count": 69,
+     "share": 0.027
+    },
+    "alveolar": {
+     "count": 491,
+     "share": 0.1921
+    },
+    "other": {
+     "count": 11,
+     "share": 0.0043
+    },
+    "labial": {
+     "count": 34,
+     "share": 0.0133
+    },
+    "palatal": {
+     "count": 74,
+     "share": 0.029
+    }
+   }
+  },
+  "BR": {
+   "n": 835,
+   "sub_C": 603,
+   "sub_V": 61,
+   "deleted": 157,
+   "sub_RF": 13,
+   "correct": 1,
+   "shares": {
+    "sub_C": 0.7222,
+    "sub_V": 0.0731,
+    "deleted": 0.188,
+    "sub_RF": 0.0156,
+    "correct": 0.0012
+   },
+   "sub_C_by_kind": {
+    "plain_voiced_stop": {
+     "count": 451,
+     "share": 0.5401
+    },
+    "other_consonant": {
+     "count": 148,
+     "share": 0.1772
+    },
+    "voiceless_aspirated": {
+     "count": 4,
+     "share": 0.0048
+    }
+   }
+  }
+ },
+ "allosaurus": {
+  "RF": {
+   "n": 2556,
+   "deleted": 869,
+   "sub_C": 1081,
+   "sub_V": 185,
+   "sub_BR": 26,
+   "correct": 395,
+   "shares": {
+    "deleted": 0.34,
+    "sub_C": 0.4229,
+    "sub_V": 0.0724,
+    "sub_BR": 0.0102,
+    "correct": 0.1545
+   },
+   "sub_C_by_place": {
+    "alveolar": {
+     "count": 637,
+     "share": 0.2492
+    },
+    "velar": {
+     "count": 78,
+     "share": 0.0305
+    },
+    "labial": {
+     "count": 133,
+     "share": 0.052
+    },
+    "dental": {
+     "count": 163,
+     "share": 0.0638
+    },
+    "palatal": {
+     "count": 38,
+     "share": 0.0149
+    },
+    "other": {
+     "count": 32,
+     "share": 0.0125
+    }
+   }
+  },
+  "BR": {
+   "n": 835,
+   "deleted": 301,
+   "sub_C": 372,
+   "sub_V": 76,
+   "correct": 56,
+   "sub_RF": 30,
+   "shares": {
+    "deleted": 0.3605,
+    "sub_C": 0.4455,
+    "sub_V": 0.091,
+    "correct": 0.0671,
+    "sub_RF": 0.0359
+   },
+   "sub_C_by_kind": {
+    "other_consonant": {
+     "count": 218,
+     "share": 0.2611
+    },
+    "voiceless_aspirated": {
+     "count": 28,
+     "share": 0.0335
+    },
+    "plain_voiced_stop": {
+     "count": 126,
+     "share": 0.1509
+    }
+   }
+  }
+ },
+ "wav2vec2_espeak": {
+  "RF": {
+   "n": 2556,
+   "sub_C": 1572,
+   "sub_V": 161,
+   "deleted": 562,
+   "correct": 261,
+   "shares": {
+    "sub_C": 0.615,
+    "sub_V": 0.063,
+    "deleted": 0.2199,
+    "correct": 0.1021
+   },
+   "sub_C_by_place": {
+    "alveolar": {
+     "count": 1208,
+     "share": 0.4726
+    },
+    "palatal": {
+     "count": 147,
+     "share": 0.0575
+    },
+    "velar": {
+     "count": 64,
+     "share": 0.025
+    },
+    "labial": {
+     "count": 91,
+     "share": 0.0356
+    },
+    "other": {
+     "count": 62,
+     "share": 0.0243
+    }
+   }
+  },
+  "BR": {
+   "n": 835,
+   "sub_C": 554,
+   "deleted": 222,
+   "sub_V": 57,
+   "sub_RF": 2,
+   "shares": {
+    "sub_C": 0.6635,
+    "deleted": 0.2659,
+    "sub_V": 0.0683,
+    "sub_RF": 0.0024
+   },
+   "sub_C_by_kind": {
+    "other_consonant": {
+     "count": 251,
+     "share": 0.3006
+    },
+    "plain_voiced_stop": {
+     "count": 303,
+     "share": 0.3629
+    }
+   }
+  }
+ }
+}

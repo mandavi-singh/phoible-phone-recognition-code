@@ -1,0 +1,17 @@
+language_key,model,target,n_reference_tokens,n_error_direction,error_direction_rate,n_clips_with_direction,n_clips
+assamese,zipa_large,BR,2,0,0.0,0,4
+assamese,zipa_large,RF,4,1,0.25,1,4
+gujarati,zipa_large,BR,1,0,0.0,0,2
+gujarati,zipa_large,RF,14,0,0.0,0,2
+kannada,zipa_large,BR,1,0,0.0,0,3
+kannada,zipa_large,RF,15,0,0.0,0,3
+malayalam,zipa_large,BR,2,0,0.0,0,3
+malayalam,zipa_large,RF,7,0,0.0,0,3
+marathi,zipa_large,BR,2,0,0.0,0,4
+marathi,zipa_large,RF,5,0,0.0,0,4
+odia,zipa_large,BR,2,0,0.0,0,4
+odia,zipa_large,RF,12,4,0.3333333333333333,1,4
+tamil,zipa_large,BR,0,0,,0,2
+tamil,zipa_large,RF,9,0,0.0,0,2
+telugu,zipa_large,BR,1,0,0.0,0,3
+telugu,zipa_large,RF,21,0,0.0,0,3

@@ -1,0 +1,12 @@
+{
+ "config": "nb_no",
+ "manifest": "manifests\\phone\\nb_no.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5431,
+ "n_retroflex_total": 5,
+ "n_breathy_total": 0,
+ "audio_mb": 38.61,
+ "wall_seconds": 60.3,
+ "parquet_deleted": true
+}

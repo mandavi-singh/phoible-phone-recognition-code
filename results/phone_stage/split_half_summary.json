@@ -1,0 +1,44 @@
+{
+ "zipa_large:per": {
+  "rho_half": 0.9566544566544567,
+  "p_half": 6.639363612696557e-15,
+  "n": 27,
+  "spearman_brown_full": 0.9778471138845554,
+  "mean_abs_rank_shift": 1.4814814814814814
+ },
+ "zipa_large:rf_recall": {
+  "rho_half": 0.7678571428571428,
+  "p_half": 0.0008293296291369941,
+  "n": 15,
+  "spearman_brown_full": 0.8686868686868686,
+  "mean_abs_rank_shift": 1.8666666666666667
+ },
+ "zipa_large:br_recall": {
+  "rho_half": NaN,
+  "p_half": NaN,
+  "n": 12,
+  "spearman_brown_full": null,
+  "mean_abs_rank_shift": 0.9166666666666666
+ },
+ "allosaurus:per": {
+  "rho_half": 0.9529914529914528,
+  "p_half": 1.7942858783710016e-14,
+  "n": 27,
+  "spearman_brown_full": 0.9759299781181618,
+  "mean_abs_rank_shift": 1.6296296296296295
+ },
+ "allosaurus:rf_recall": {
+  "rho_half": 0.7924865831842576,
+  "p_half": 0.00042659888846471693,
+  "n": 15,
+  "spearman_brown_full": 0.8842315369261476,
+  "mean_abs_rank_shift": 2.0
+ },
+ "allosaurus:br_recall": {
+  "rho_half": 0.38989423748196805,
+  "p_half": 0.21023780047945823,
+  "n": 12,
+  "spearman_brown_full": 0.561041591464295,
+  "mean_abs_rank_shift": 3.1666666666666665
+ }
+}

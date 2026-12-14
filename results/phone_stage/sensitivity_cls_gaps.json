@@ -1,0 +1,12 @@
+{
+ "zipa_large": {
+  "languages_with_flap_tokens": 4,
+  "max_abs_rf_delta": 0.02943396226415093,
+  "max_abs_per_delta": 0.0011751953402471954
+ },
+ "allosaurus": {
+  "languages_with_flap_tokens": 4,
+  "max_abs_rf_delta": 0.021622222222222237,
+  "max_abs_per_delta": 0.0034231831206043006
+ }
+}

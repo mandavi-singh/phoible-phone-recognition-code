@@ -1,0 +1,12 @@
+model,role,fleurs_config,group,q_positions,aligned_to_vowel,aligned_to_vowel_share,with_nasal_mark,deleted
+allosaurus,primary,as_in,indic_core,24,3,0.125,0,9
+allosaurus,primary,bn_in,indic_core,48,3,0.0625,0,17
+allosaurus,primary,gu_in,indic_core,174,14,0.08045977011494253,0,61
+allosaurus,primary,hi_in,indic_core,248,22,0.08870967741935484,0,93
+allosaurus,primary,kn_in,indic_core,76,1,0.013157894736842105,0,10
+allosaurus,primary,ml_in,indic_core,76,4,0.05263157894736842,0,9
+allosaurus,primary,mr_in,indic_core,74,4,0.05405405405405406,0,32
+allosaurus,primary,ne_np,indic_core,15,1,0.06666666666666667,0,6
+allosaurus,primary,or_in,indic_core,29,2,0.06896551724137931,0,5
+allosaurus,primary,pa_in,indic_core,226,9,0.03982300884955752,0,129
+allosaurus,primary,te_in,indic_core,198,7,0.03535353535353535,0,43

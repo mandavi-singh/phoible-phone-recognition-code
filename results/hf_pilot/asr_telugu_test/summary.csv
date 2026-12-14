@@ -1,0 +1,2 @@
+language_key,n_clips,asr_model,human_audio_cer,tts_model,tts_roundtrip_cer
+telugu,2,openai/whisper-tiny,1.09009009009009,,

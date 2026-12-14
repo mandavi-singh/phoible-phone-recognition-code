@@ -1,0 +1,243 @@
+{
+ "model": "wav2vec2_espeak",
+ "rows": 1230,
+ "languages": 27,
+ "clip_sha256_ok_all": true,
+ "scoring_sha256": [
+  "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42"
+ ],
+ "config_sha256_by_language": {
+  "ar_eg": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "as_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "bn_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "da_dk": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "fi_fi": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "gu_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "he_il": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "hi_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "hu_hu": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "hy_am": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "id_id": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "kn_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "ml_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "mr_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "nb_no": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "ne_np": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "or_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "pa_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "ru_ru": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "sd_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "sv_se": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "ta_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "te_in": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "th_th": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "tr_tr": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "ur_pk": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ],
+  "vi_vn": [
+   "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768"
+  ]
+ },
+ "code_commits": [
+  "68febc1718858abcc26617d86a0ac2acd695e56b"
+ ],
+ "package_versions": [
+  "{\"numpy\": \"2.4.2\", \"soundfile\": \"0.14.0\", \"torch\": \"2.10.0+cpu\", \"transformers\": \"5.15.0\"}"
+ ],
+ "bootstrap": {
+  "unit": "sentence_cluster",
+  "replicates": 2000,
+  "seed": 42
+ },
+ "inputs": [
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ar_eg.jsonl",
+   "sha256": "8fb8a133610762191910b6fef354a9c34278df320260e23cdbb3aff79f54d221",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\as_in.jsonl",
+   "sha256": "c81a9aead4bc982cbfee704126e1fec408f3d5c5519827ef29c277788f94b5c6",
+   "rows": 53
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\bn_in.jsonl",
+   "sha256": "4218b298040bb6c6cd59fde85733a87ec7dc5c546ac5dd30ead39115c3e39a61",
+   "rows": 42
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\da_dk.jsonl",
+   "sha256": "65a044ec36372f9468fb7e020bbb13ba63c05062141f284fb2fe1a979a89936c",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\fi_fi.jsonl",
+   "sha256": "0612e47b66140f390976f918dc7ea719b7509d76dca45e2932add67d757e5101",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\gu_in.jsonl",
+   "sha256": "f5da4509c12905c5a4f5686fa4bd5f67410b0cba6b407cb55c788e4ac3ec692e",
+   "rows": 48
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\he_il.jsonl",
+   "sha256": "43ac8cb2b4d115c08901c7dddd454ee29511fcce93f32ddd285b1c0bdd12e801",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\hi_in.jsonl",
+   "sha256": "0fd7ccfdc939bb1a17508b3d8c11975dea30cbebc5e6807ca9f19fdfe6037e1c",
+   "rows": 67
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\hu_hu.jsonl",
+   "sha256": "926a5d222a499db3158ec18113cb9ef4ff3c3271171f7150c174555d426b99fb",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\hy_am.jsonl",
+   "sha256": "db4faaae53d68fe590ba9cefdfab0fe17dbd953f239261b73589b71330ce38e4",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\id_id.jsonl",
+   "sha256": "3fb7b2f2a0067a930014992c72b8f05b936ea29bdef70facfa8290d09dd4df67",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\kn_in.jsonl",
+   "sha256": "7304277797b4e8e6a9b37428d41474ce2a30fa074034a6c4a2f8cc3175cb1424",
+   "rows": 27
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ml_in.jsonl",
+   "sha256": "4f49c48af4217bf6ba0fc9472a564cf6aa81aa650e20e1663440a6161c19a1fe",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\mr_in.jsonl",
+   "sha256": "83156cc9a4b6698fb8d08ed92a8cc34a8765d0bfb7fa173b0e3bf117deb3c328",
+   "rows": 32
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\nb_no.jsonl",
+   "sha256": "104963f4c30cdd39f4fb890e6d9b9c5f80b8369b56d8b021ba0bd88b80107273",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ne_np.jsonl",
+   "sha256": "82d903ae17b690f3ec60d33dce8b67435731242bbcae30905b025bbe05a0b392",
+   "rows": 44
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\or_in.jsonl",
+   "sha256": "8c365b74ce3602d5bab5005d0a872000bcd5e3473c1148bab5538db2e0144f65",
+   "rows": 33
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\pa_in.jsonl",
+   "sha256": "7bc67a921b847ed16ec7d03f336712b255312cab565ef55ce62c3eb13e0c1d04",
+   "rows": 64
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ru_ru.jsonl",
+   "sha256": "0f916fe59de6ed06eff2462c84f8fe26891b2290d1115784e7ee69ce584fd8fd",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\sd_in.jsonl",
+   "sha256": "a304146fa28ed17385635d31606a3b4bb239ae957fda0a09d4b1412eaecf6ed4",
+   "rows": 46
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\sv_se.jsonl",
+   "sha256": "4b099f4a6470ce57db7638fb76f953ee1ee58fce2cb74fe48ee7c0d2ed8be33e",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ta_in.jsonl",
+   "sha256": "2330ad548e385314dab88d85bf4cbc83c27a963be6791b48d2c223540a5bc39e",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\te_in.jsonl",
+   "sha256": "013f3367a9d27a65946b30629bb5cbc25244c31c28ca63f28df13edc291ccd5d",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\th_th.jsonl",
+   "sha256": "03fe09c7e693fe4b33579006234b9936058b83fa8e0a89df106ab6b3d45c22c7",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\tr_tr.jsonl",
+   "sha256": "3447f143ba7f5755c29a9678712d96f646368db12bf992e32d84bf5b5b89f56b",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\ur_pk.jsonl",
+   "sha256": "67ee552c42f909832f58b99b3274508d82d0830dd31067b673b8009c7d2abf1c",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\wav2vec2_espeak\\vi_vn.jsonl",
+   "sha256": "ed84b984a0941a8e1bca6daab082f18f8ede2ec2f00ec50f0791743d88b824d5",
+   "rows": 50
+  }
+ ],
+ "warnings": [],
+ "n_warnings": 0,
+ "note": "Rows are validated against the shipped manifest. No row is dropped or edited."
+}

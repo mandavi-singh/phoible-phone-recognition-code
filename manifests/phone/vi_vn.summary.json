@@ -1,0 +1,12 @@
+{
+ "config": "vi_vn",
+ "manifest": "manifests\\phone\\vi_vn.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 6217,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 37.0,
+ "wall_seconds": 483.9,
+ "parquet_deleted": true
+}

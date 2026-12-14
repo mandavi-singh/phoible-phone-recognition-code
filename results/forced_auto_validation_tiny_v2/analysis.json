@@ -1,0 +1,367 @@
+{
+  "run": "results\\forced_auto_validation_tiny_v2",
+  "model_id": "openai/whisper-tiny",
+  "preregistration": {
+    "loop_flags.json": {
+      "sha256": "93e5085c3cae31ce7767b5160d0802aa2bfc9f851dac013fbdbdd431b8f98088",
+      "created_utc": "2026-12-05T07:37:01Z"
+    },
+    "validation_ci.json": {
+      "sha256": "cec5468625c6267c42e675b859d48f7df58e0ec5333a3a6c720d7cc19c3894b3",
+      "created_utc": "2026-12-05T08:10:00Z"
+    }
+  },
+  "posthoc_definitions": {
+    "cap_hit_and_mass_ge_0.13": "post-hoc only: cap-hit AND periodic mass >= 0.13 (roughly period <= ~60 chars)",
+    "latin_share": "fraction of alphabetic characters that are ASCII/Latin"
+  },
+  "languages": {
+    "kannada": {
+      "forced": {
+        "clips": 20,
+        "sentences": 20,
+        "wrong_clips": 20,
+        "wrong_sentences": 20,
+        "wrong_sentence_share": 1.0,
+        "wrong_cluster_ci": [
+          1.0,
+          1.0
+        ],
+        "cap_hit": 0,
+        "cap_hit_sentences": 0,
+        "periodic_loop": 0,
+        "periodic_loop_sentences": 0,
+        "posthoc_cap_and_mass_ge_0.13": 0,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 0,
+        "latin_share_mean": 0.996,
+        "clips_with_latin": 20,
+        "clips_mostly_latin": 20
+      },
+      "auto": {
+        "clips": 20,
+        "sentences": 20,
+        "wrong_clips": 20,
+        "wrong_sentences": 20,
+        "wrong_sentence_share": 1.0,
+        "wrong_cluster_ci": [
+          1.0,
+          1.0
+        ],
+        "cap_hit": 0,
+        "cap_hit_sentences": 0,
+        "periodic_loop": 0,
+        "periodic_loop_sentences": 0,
+        "posthoc_cap_and_mass_ge_0.13": 0,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 0,
+        "latin_share_mean": 0.995,
+        "clips_with_latin": 20,
+        "clips_mostly_latin": 20
+      },
+      "forced_vs_auto": {
+        "paired_clips": 20,
+        "exact_text_equal": 11,
+        "forced_correct_auto_wrong": 0,
+        "forced_wrong_auto_correct": 0,
+        "auto_detected_language": {
+          "kn": 11,
+          "ml": 4,
+          "es": 1,
+          "si": 3,
+          "hi": 1
+        }
+      },
+      "ambiguous_examples": [
+        {
+          "condition": "forced",
+          "clip_id": "da48a43c7603a341",
+          "sentence_id": 1549,
+          "periodic_mass": 0.246,
+          "period_chars_est": 32,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 19,
+          "text_head": " today we will learn how to make a round dough with a round dough"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "da48a43c7603a341",
+          "sentence_id": 1549,
+          "periodic_mass": 0.246,
+          "period_chars_est": 32,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 19,
+          "text_head": " today we will learn how to make a round dough with a round dough"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "93d6543f6b1bd3e2",
+          "sentence_id": 1588,
+          "periodic_mass": 0.216,
+          "period_chars_est": 37,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 16,
+          "text_head": " Poliser heluvante photografer begin."
+        },
+        {
+          "condition": "forced",
+          "clip_id": "d73ad9cdb21dd5d6",
+          "sentence_id": 1647,
+          "periodic_mass": 0.198,
+          "period_chars_est": 40,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 74,
+          "text_head": " Pekta parisida bhi prayalu, ytta nade gya dora yuva visrita bhi prayadamun de bhahupalu, mell notada samanya mattu, ati"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "d73ad9cdb21dd5d6",
+          "sentence_id": 1647,
+          "periodic_mass": 0.198,
+          "period_chars_est": 40,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 74,
+          "text_head": " Pekta parisida bhi prayalu, ytta nade gya dora yuva visrita bhi prayadamun de bhahupalu, mell notada samanya mattu, ati"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "c4c85da6530421e5",
+          "sentence_id": 1555,
+          "periodic_mass": 0.193,
+          "period_chars_est": 42,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 38,
+          "text_head": " Turchyarindali, Gurigala milli, Parivala millaqar shakavaa da marbal shilpa kalivi"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "d9fa2ec1d433355e",
+          "sentence_id": 1533,
+          "periodic_mass": 0.178,
+          "period_chars_est": 45,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 40,
+          "text_head": " Aneka Swamanya Swarupagalu APS Sarinya Swarupagalu Iakara Anupata ki Samana Atava Andhaju"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "d9fa2ec1d433355e",
+          "sentence_id": 1533,
+          "periodic_mass": 0.172,
+          "period_chars_est": 46,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 49,
+          "text_head": " Anayka Swamanya Swarupa-Galu APS-Sarini Swarupa-Galu Iakara Anupata-Ki Samana-Atava-Andha-Ju"
+        }
+      ]
+    },
+    "tamil": {
+      "forced": {
+        "clips": 20,
+        "sentences": 19,
+        "wrong_clips": 0,
+        "wrong_sentences": 0,
+        "wrong_sentence_share": 0.0,
+        "wrong_cluster_ci": [
+          0.0,
+          0.0
+        ],
+        "cap_hit": 5,
+        "cap_hit_sentences": 5,
+        "periodic_loop": 2,
+        "periodic_loop_sentences": 2,
+        "posthoc_cap_and_mass_ge_0.13": 5,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 5,
+        "latin_share_mean": 0.0,
+        "clips_with_latin": 0,
+        "clips_mostly_latin": 0
+      },
+      "auto": {
+        "clips": 20,
+        "sentences": 19,
+        "wrong_clips": 11,
+        "wrong_sentences": 11,
+        "wrong_sentence_share": 0.5789,
+        "wrong_cluster_ci": [
+          0.3333,
+          0.7895
+        ],
+        "cap_hit": 4,
+        "cap_hit_sentences": 4,
+        "periodic_loop": 3,
+        "periodic_loop_sentences": 3,
+        "posthoc_cap_and_mass_ge_0.13": 4,
+        "posthoc_cap_and_mass_ge_0.13_sentences": 4,
+        "latin_share_mean": 0.546,
+        "clips_with_latin": 11,
+        "clips_mostly_latin": 11
+      },
+      "forced_vs_auto": {
+        "paired_clips": 20,
+        "exact_text_equal": 9,
+        "forced_correct_auto_wrong": 11,
+        "forced_wrong_auto_correct": 0,
+        "auto_detected_language": {
+          "tr": 1,
+          "ml": 6,
+          "ta": 9,
+          "si": 2,
+          "kn": 1,
+          "mn": 1
+        },
+        "sign_test_p_rough_clustered": 0.00098
+      },
+      "ambiguous_examples": [
+        {
+          "condition": "forced",
+          "clip_id": "fabd20112cf4ce60",
+          "sentence_id": 1616,
+          "periodic_mass": 0.483,
+          "period_chars_est": 17,
+          "cap_hit": true,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 448,
+          "text_head": " இன்னும் முன்பும் காரம்பு பொற்றாரம் கடந்து 20-20 நடுவில்லாம் நீத்து பெரி மனத்துயாதி. அதுரித்தான் தெரியான் நல்லை விள்ளுக்"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "69881a46d5e450c8",
+          "sentence_id": 1602,
+          "periodic_mass": 0.369,
+          "period_chars_est": 22,
+          "cap_hit": true,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 448,
+          "text_head": " மைத்துக் காண் சாபேர்களை மத்தியை தரிக்கிற்று உள்ளத்து போலைத்துக்குக் காய்கிறீர்கள் மற்றும் இருக்கிறீர்கள் புரிப்பாக வண்ட"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "69881a46d5e450c8",
+          "sentence_id": 1602,
+          "periodic_mass": 0.369,
+          "period_chars_est": 22,
+          "cap_hit": true,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 448,
+          "text_head": " மைத்துக் காண் சாபேர்களை மத்தியை தரிக்கிற்று உள்ளத்து போலைத்துக்குக் காய்கிறீர்கள் மற்றும் இருக்கிறீர்கள் புரிப்பாக வண்ட"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "7b729742750d139f",
+          "sentence_id": 1582,
+          "periodic_mass": 0.327,
+          "period_chars_est": 24,
+          "cap_hit": true,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 448,
+          "text_head": " இப்போது கொடும்பத்தின் பேரம் பார்த்தின் வாழ்க்கிறார்கள் இருந்தே வலிரும் இங்கே இருந்தே வலிரும் இங்கே இருந்தே வலிரும் இங்க"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "7b729742750d139f",
+          "sentence_id": 1582,
+          "periodic_mass": 0.25,
+          "period_chars_est": 32,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 33,
+          "text_head": " Hibro, kurumbatin, erumbatadi malke, grande malke, nihae, nabu."
+        },
+        {
+          "condition": "auto",
+          "clip_id": "44a110415f0208f1",
+          "sentence_id": 1552,
+          "periodic_mass": 0.203,
+          "period_chars_est": 40,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 42,
+          "text_head": " baraivu pakopai min modi vu, oto, oto, oto podo maletanad dittku mali idapatum"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "c27c18fff3a7d1fa",
+          "sentence_id": 1607,
+          "periodic_mass": 0.19,
+          "period_chars_est": 42,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 40,
+          "text_head": " புதிரானாக நக்கும் தேப்படியாக இருக்கிறாயா?"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "ae3ed38429ca8197",
+          "sentence_id": 1600,
+          "periodic_mass": 0.179,
+          "period_chars_est": 45,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 201,
+          "text_head": " பிரட்டியாடுதல் மீன் பிடித்தல் புகாய் படம் படித்தல் பரவைக் கலை பார்த்தல் மாட்டும் பும்மாக் கலை பரவையிடுதல் மாட்டும் சுத்"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "9c78dbb536f2dbf1",
+          "sentence_id": 1548,
+          "periodic_mass": 0.178,
+          "period_chars_est": 45,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 16,
+          "text_head": " Today we will be able to see the next video."
+        },
+        {
+          "condition": "forced",
+          "clip_id": "c009f97ba2ae5f0f",
+          "sentence_id": 1577,
+          "periodic_mass": 0.17,
+          "period_chars_est": 47,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 43,
+          "text_head": " அதை எனக்கு புரியவில்லை, அது நியாயமானதாக இல்லை."
+        },
+        {
+          "condition": "auto",
+          "clip_id": "c009f97ba2ae5f0f",
+          "sentence_id": 1577,
+          "periodic_mass": 0.17,
+          "period_chars_est": 47,
+          "cap_hit": false,
+          "latin_share": 1.0,
+          "n_sequence_tokens": 25,
+          "text_head": " ADIya naqku puriya villay ADIya maanadaa illay"
+        },
+        {
+          "condition": "forced",
+          "clip_id": "c3202eda541fb1ad",
+          "sentence_id": 1546,
+          "periodic_mass": 0.145,
+          "period_chars_est": 55,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 241,
+          "text_head": " இது வலை அமைப்பு அவைப்பார்பத்து படவில்லை மாறாவே, பிப்பத்தை கட்டுப்பத்து வதருக்கும் அல்லது காட்சிக்கு எனக்குகிறேன் இருக்க"
+        },
+        {
+          "condition": "auto",
+          "clip_id": "c3202eda541fb1ad",
+          "sentence_id": 1546,
+          "periodic_mass": 0.145,
+          "period_chars_est": 55,
+          "cap_hit": false,
+          "latin_share": 0.0,
+          "n_sequence_tokens": 241,
+          "text_head": " இது வலை அமைப்பு அவைப்பார்பத்து படவில்லை மாறாவே, பிப்பத்தை கட்டுப்பத்து வதருக்கும் அல்லது காட்சிக்கு எனக்குகிறேன் இருக்க"
+        }
+      ]
+    }
+  }
+}

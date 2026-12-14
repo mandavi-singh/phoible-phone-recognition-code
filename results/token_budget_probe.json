@@ -1,0 +1,135 @@
+{
+  "model_id": "openai/whisper-tiny",
+  "transformers": "5.15.0",
+  "raw_transcription": "When you call someone who is thousands of miles away, you are using a satellite.",
+  "cases": [
+    {
+      "case": "natural",
+      "path": "direct",
+      "effective_max_new_tokens": 80,
+      "n_prefix": 4,
+      "n_total": 22,
+      "n_new": 18,
+      "eos_positions": [
+        21
+      ],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is thousands of miles away, you're using a satellite.<|endoftext|>"
+      ]
+    },
+    {
+      "case": "short_cap",
+      "path": "direct",
+      "effective_max_new_tokens": 5,
+      "n_prefix": 4,
+      "n_total": 9,
+      "n_new": 5,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who"
+      ]
+    },
+    {
+      "case": "near_short_clip",
+      "path": "direct",
+      "effective_max_new_tokens": 6,
+      "n_prefix": 4,
+      "n_total": 10,
+      "n_new": 6,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": [
+        "<|startoftranscript|><|en|><|transcribe|><|notimestamps|> When you call someone who is"
+      ]
+    },
+    {
+      "case": "natural",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "80",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 17,
+      "n_new": 17,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": " When you call someone who is thousands of miles away, you're using a satellite."
+    },
+    {
+      "case": "short_cap",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "5",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 5,
+      "n_new": 5,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": " When you call someone who"
+    },
+    {
+      "case": "near_short_clip",
+      "path": "pipeline",
+      "language": "en",
+      "task": "transcribe",
+      "max_new_tokens": "6",
+      "generation_config": {
+        "forced_decoder_ids": "[[1, None], [2, 50359]]",
+        "eos_token_id": "50257"
+      },
+      "n_prefix": 0,
+      "n_total": 6,
+      "n_new": 6,
+      "eos_positions": [],
+      "prompt_ids": [
+        50258,
+        50259,
+        50359,
+        50363
+      ],
+      "eos_id": 50257,
+      "text": " When you call someone who is"
+    }
+  ]
+}

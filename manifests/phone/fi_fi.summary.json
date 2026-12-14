@@ -1,0 +1,12 @@
+{
+ "config": "fi_fi",
+ "manifest": "manifests\\phone\\fi_fi.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5893,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 40.33,
+ "wall_seconds": 204.8,
+ "parquet_deleted": true
+}

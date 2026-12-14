@@ -1,0 +1,3474 @@
+{
+  "language": "tamil",
+  "n": 377,
+  "sampling_rates": {
+    "16000": 377
+  },
+  "channels": {
+    "1": 377
+  },
+  "histogram": {
+    "10-20s": 201,
+    "<=10s": 149,
+    "20-30s": 24,
+    "30-40s": 2,
+    ">40s": 1
+  },
+  "n_over_30s": 3,
+  "over_30s_share": 0.008,
+  "max_duration_s": 41.16,
+  "median_duration_s": 10.92,
+  "long_examples": [
+    {
+      "id": 1630,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 658560,
+      "duration_s": 41.16,
+      "raw_chars": 189,
+      "raw_words": 20
+    },
+    {
+      "id": 1637,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 580800,
+      "duration_s": 36.3,
+      "raw_chars": 284,
+      "raw_words": 37
+    },
+    {
+      "id": 1580,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 506880,
+      "duration_s": 31.68,
+      "raw_chars": 178,
+      "raw_words": 22
+    }
+  ],
+  "short_examples": [
+    {
+      "id": 1566,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 24960,
+      "duration_s": 1.56,
+      "raw_chars": 139,
+      "raw_words": 15
+    },
+    {
+      "id": 1607,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 63360,
+      "duration_s": 3.96,
+      "raw_chars": 65,
+      "raw_words": 8
+    },
+    {
+      "id": 1607,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 68160,
+      "duration_s": 4.26,
+      "raw_chars": 65,
+      "raw_words": 8
+    }
+  ],
+  "all_records": [
+    {
+      "id": 1623,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 225600,
+      "duration_s": 14.1,
+      "raw_chars": 211,
+      "raw_words": 23
+    },
+    {
+      "id": 1644,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 177600,
+      "duration_s": 11.1,
+      "raw_chars": 165,
+      "raw_words": 19
+    },
+    {
+      "id": 1544,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 188160,
+      "duration_s": 11.76,
+      "raw_chars": 158,
+      "raw_words": 17
+    },
+    {
+      "id": 1635,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 170880,
+      "duration_s": 10.68,
+      "raw_chars": 189,
+      "raw_words": 17
+    },
+    {
+      "id": 1561,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 128640,
+      "duration_s": 8.04,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1531,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 98880,
+      "duration_s": 6.18,
+      "raw_chars": 94,
+      "raw_words": 9
+    },
+    {
+      "id": 1631,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 141120,
+      "duration_s": 8.82,
+      "raw_chars": 157,
+      "raw_words": 17
+    },
+    {
+      "id": 1621,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 259200,
+      "duration_s": 16.2,
+      "raw_chars": 84,
+      "raw_words": 8
+    },
+    {
+      "id": 1599,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 130560,
+      "duration_s": 8.16,
+      "raw_chars": 114,
+      "raw_words": 12
+    },
+    {
+      "id": 1533,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 120,
+      "raw_words": 14
+    },
+    {
+      "id": 1636,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 165120,
+      "duration_s": 10.32,
+      "raw_chars": 86,
+      "raw_words": 9
+    },
+    {
+      "id": 1598,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 116160,
+      "duration_s": 7.26,
+      "raw_chars": 89,
+      "raw_words": 11
+    },
+    {
+      "id": 1566,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 241920,
+      "duration_s": 15.12,
+      "raw_chars": 139,
+      "raw_words": 15
+    },
+    {
+      "id": 1646,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 159360,
+      "duration_s": 9.96,
+      "raw_chars": 123,
+      "raw_words": 14
+    },
+    {
+      "id": 1616,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 225280,
+      "duration_s": 14.08,
+      "raw_chars": 205,
+      "raw_words": 22
+    },
+    {
+      "id": 1578,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 72000,
+      "duration_s": 4.5,
+      "raw_chars": 59,
+      "raw_words": 7
+    },
+    {
+      "id": 1607,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 63360,
+      "duration_s": 3.96,
+      "raw_chars": 65,
+      "raw_words": 8
+    },
+    {
+      "id": 1655,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 190080,
+      "duration_s": 11.88,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1560,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 144960,
+      "duration_s": 9.06,
+      "raw_chars": 105,
+      "raw_words": 10
+    },
+    {
+      "id": 1571,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 123200,
+      "duration_s": 7.7,
+      "raw_chars": 99,
+      "raw_words": 11
+    },
+    {
+      "id": 1555,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 136320,
+      "duration_s": 8.52,
+      "raw_chars": 88,
+      "raw_words": 9
+    },
+    {
+      "id": 1553,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 186240,
+      "duration_s": 11.64,
+      "raw_chars": 114,
+      "raw_words": 12
+    },
+    {
+      "id": 1596,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 147840,
+      "duration_s": 9.24,
+      "raw_chars": 127,
+      "raw_words": 12
+    },
+    {
+      "id": 1581,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 67,
+      "raw_words": 11
+    },
+    {
+      "id": 1540,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 153600,
+      "duration_s": 9.6,
+      "raw_chars": 131,
+      "raw_words": 15
+    },
+    {
+      "id": 1651,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 193920,
+      "duration_s": 12.12,
+      "raw_chars": 127,
+      "raw_words": 12
+    },
+    {
+      "id": 1655,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 118080,
+      "duration_s": 7.38,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1635,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 261120,
+      "duration_s": 16.32,
+      "raw_chars": 189,
+      "raw_words": 17
+    },
+    {
+      "id": 1655,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 178560,
+      "duration_s": 11.16,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1640,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 170880,
+      "duration_s": 10.68,
+      "raw_chars": 140,
+      "raw_words": 18
+    },
+    {
+      "id": 1587,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 87360,
+      "duration_s": 5.46,
+      "raw_chars": 75,
+      "raw_words": 10
+    },
+    {
+      "id": 1541,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 226560,
+      "duration_s": 14.16,
+      "raw_chars": 180,
+      "raw_words": 20
+    },
+    {
+      "id": 1515,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 136320,
+      "duration_s": 8.52,
+      "raw_chars": 52,
+      "raw_words": 6
+    },
+    {
+      "id": 1517,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 112960,
+      "duration_s": 7.06,
+      "raw_chars": 95,
+      "raw_words": 11
+    },
+    {
+      "id": 1639,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 138240,
+      "duration_s": 8.64,
+      "raw_chars": 151,
+      "raw_words": 16
+    },
+    {
+      "id": 1561,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 101760,
+      "duration_s": 6.36,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1570,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1586,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 232320,
+      "duration_s": 14.52,
+      "raw_chars": 164,
+      "raw_words": 19
+    },
+    {
+      "id": 1563,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 207360,
+      "duration_s": 12.96,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1559,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 171840,
+      "duration_s": 10.74,
+      "raw_chars": 147,
+      "raw_words": 13
+    },
+    {
+      "id": 1545,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 142080,
+      "duration_s": 8.88,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1633,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 261120,
+      "duration_s": 16.32,
+      "raw_chars": 164,
+      "raw_words": 16
+    },
+    {
+      "id": 1633,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 147840,
+      "duration_s": 9.24,
+      "raw_chars": 164,
+      "raw_words": 16
+    },
+    {
+      "id": 1597,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 114240,
+      "duration_s": 7.14,
+      "raw_chars": 112,
+      "raw_words": 13
+    },
+    {
+      "id": 1574,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 279360,
+      "duration_s": 17.46,
+      "raw_chars": 211,
+      "raw_words": 26
+    },
+    {
+      "id": 1589,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 196800,
+      "duration_s": 12.3,
+      "raw_chars": 149,
+      "raw_words": 17
+    },
+    {
+      "id": 1526,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 209280,
+      "duration_s": 13.08,
+      "raw_chars": 174,
+      "raw_words": 19
+    },
+    {
+      "id": 1651,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 154560,
+      "duration_s": 9.66,
+      "raw_chars": 127,
+      "raw_words": 12
+    },
+    {
+      "id": 1563,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 385920,
+      "duration_s": 24.12,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1622,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 106560,
+      "duration_s": 6.66,
+      "raw_chars": 69,
+      "raw_words": 8
+    },
+    {
+      "id": 1546,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 467520,
+      "duration_s": 29.22,
+      "raw_chars": 272,
+      "raw_words": 27
+    },
+    {
+      "id": 1534,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 235200,
+      "duration_s": 14.7,
+      "raw_chars": 128,
+      "raw_words": 12
+    },
+    {
+      "id": 1569,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 274560,
+      "duration_s": 17.16,
+      "raw_chars": 134,
+      "raw_words": 13
+    },
+    {
+      "id": 1626,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 327360,
+      "duration_s": 20.46,
+      "raw_chars": 207,
+      "raw_words": 21
+    },
+    {
+      "id": 1516,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 403200,
+      "duration_s": 25.2,
+      "raw_chars": 159,
+      "raw_words": 16
+    },
+    {
+      "id": 1645,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 101760,
+      "duration_s": 6.36,
+      "raw_chars": 92,
+      "raw_words": 9
+    },
+    {
+      "id": 1584,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 182400,
+      "duration_s": 11.4,
+      "raw_chars": 126,
+      "raw_words": 13
+    },
+    {
+      "id": 1625,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 115200,
+      "duration_s": 7.2,
+      "raw_chars": 106,
+      "raw_words": 12
+    },
+    {
+      "id": 1528,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 170880,
+      "duration_s": 10.68,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1555,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 133440,
+      "duration_s": 8.34,
+      "raw_chars": 88,
+      "raw_words": 9
+    },
+    {
+      "id": 1608,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 395520,
+      "duration_s": 24.72,
+      "raw_chars": 224,
+      "raw_words": 28
+    },
+    {
+      "id": 1590,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 222720,
+      "duration_s": 13.92,
+      "raw_chars": 162,
+      "raw_words": 20
+    },
+    {
+      "id": 1526,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 200640,
+      "duration_s": 12.54,
+      "raw_chars": 174,
+      "raw_words": 19
+    },
+    {
+      "id": 1551,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 142080,
+      "duration_s": 8.88,
+      "raw_chars": 129,
+      "raw_words": 14
+    },
+    {
+      "id": 1599,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 177600,
+      "duration_s": 11.1,
+      "raw_chars": 114,
+      "raw_words": 12
+    },
+    {
+      "id": 1657,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 122880,
+      "duration_s": 7.68,
+      "raw_chars": 111,
+      "raw_words": 13
+    },
+    {
+      "id": 1635,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 178560,
+      "duration_s": 11.16,
+      "raw_chars": 189,
+      "raw_words": 17
+    },
+    {
+      "id": 1588,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 119040,
+      "duration_s": 7.44,
+      "raw_chars": 122,
+      "raw_words": 11
+    },
+    {
+      "id": 1591,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 180480,
+      "duration_s": 11.28,
+      "raw_chars": 180,
+      "raw_words": 21
+    },
+    {
+      "id": 1584,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 153600,
+      "duration_s": 9.6,
+      "raw_chars": 126,
+      "raw_words": 13
+    },
+    {
+      "id": 1605,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 153600,
+      "duration_s": 9.6,
+      "raw_chars": 135,
+      "raw_words": 14
+    },
+    {
+      "id": 1567,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 150720,
+      "duration_s": 9.42,
+      "raw_chars": 102,
+      "raw_words": 12
+    },
+    {
+      "id": 1639,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 161280,
+      "duration_s": 10.08,
+      "raw_chars": 151,
+      "raw_words": 16
+    },
+    {
+      "id": 1515,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 96000,
+      "duration_s": 6.0,
+      "raw_chars": 52,
+      "raw_words": 6
+    },
+    {
+      "id": 1598,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 103680,
+      "duration_s": 6.48,
+      "raw_chars": 89,
+      "raw_words": 11
+    },
+    {
+      "id": 1541,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 203520,
+      "duration_s": 12.72,
+      "raw_chars": 180,
+      "raw_words": 20
+    },
+    {
+      "id": 1638,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 149120,
+      "duration_s": 9.32,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1530,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 148800,
+      "duration_s": 9.3,
+      "raw_chars": 103,
+      "raw_words": 11
+    },
+    {
+      "id": 1555,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 98880,
+      "duration_s": 6.18,
+      "raw_chars": 88,
+      "raw_words": 9
+    },
+    {
+      "id": 1648,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 126720,
+      "duration_s": 7.92,
+      "raw_chars": 83,
+      "raw_words": 10
+    },
+    {
+      "id": 1544,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 206400,
+      "duration_s": 12.9,
+      "raw_chars": 158,
+      "raw_words": 17
+    },
+    {
+      "id": 1518,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168000,
+      "duration_s": 10.5,
+      "raw_chars": 183,
+      "raw_words": 18
+    },
+    {
+      "id": 1590,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 299520,
+      "duration_s": 18.72,
+      "raw_chars": 162,
+      "raw_words": 20
+    },
+    {
+      "id": 1578,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 96000,
+      "duration_s": 6.0,
+      "raw_chars": 59,
+      "raw_words": 7
+    },
+    {
+      "id": 1588,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 272640,
+      "duration_s": 17.04,
+      "raw_chars": 122,
+      "raw_words": 11
+    },
+    {
+      "id": 1575,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 270720,
+      "duration_s": 16.92,
+      "raw_chars": 168,
+      "raw_words": 19
+    },
+    {
+      "id": 1577,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 80640,
+      "duration_s": 5.04,
+      "raw_chars": 48,
+      "raw_words": 6
+    },
+    {
+      "id": 1531,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 134400,
+      "duration_s": 8.4,
+      "raw_chars": 94,
+      "raw_words": 9
+    },
+    {
+      "id": 1598,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 99840,
+      "duration_s": 6.24,
+      "raw_chars": 89,
+      "raw_words": 11
+    },
+    {
+      "id": 1594,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 176640,
+      "duration_s": 11.04,
+      "raw_chars": 143,
+      "raw_words": 17
+    },
+    {
+      "id": 1617,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 216000,
+      "duration_s": 13.5,
+      "raw_chars": 207,
+      "raw_words": 22
+    },
+    {
+      "id": 1567,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 159360,
+      "duration_s": 9.96,
+      "raw_chars": 102,
+      "raw_words": 12
+    },
+    {
+      "id": 1642,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 111360,
+      "duration_s": 6.96,
+      "raw_chars": 102,
+      "raw_words": 8
+    },
+    {
+      "id": 1625,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 197760,
+      "duration_s": 12.36,
+      "raw_chars": 106,
+      "raw_words": 12
+    },
+    {
+      "id": 1538,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 284160,
+      "duration_s": 17.76,
+      "raw_chars": 222,
+      "raw_words": 21
+    },
+    {
+      "id": 1585,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 202560,
+      "duration_s": 12.66,
+      "raw_chars": 160,
+      "raw_words": 16
+    },
+    {
+      "id": 1590,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 288000,
+      "duration_s": 18.0,
+      "raw_chars": 162,
+      "raw_words": 20
+    },
+    {
+      "id": 1544,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 188160,
+      "duration_s": 11.76,
+      "raw_chars": 158,
+      "raw_words": 17
+    },
+    {
+      "id": 1593,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1529,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 233280,
+      "duration_s": 14.58,
+      "raw_chars": 179,
+      "raw_words": 21
+    },
+    {
+      "id": 1578,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 93120,
+      "duration_s": 5.82,
+      "raw_chars": 59,
+      "raw_words": 7
+    },
+    {
+      "id": 1537,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 127680,
+      "duration_s": 7.98,
+      "raw_chars": 110,
+      "raw_words": 12
+    },
+    {
+      "id": 1592,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 169920,
+      "duration_s": 10.62,
+      "raw_chars": 181,
+      "raw_words": 16
+    },
+    {
+      "id": 1571,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 195840,
+      "duration_s": 12.24,
+      "raw_chars": 99,
+      "raw_words": 11
+    },
+    {
+      "id": 1559,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 172800,
+      "duration_s": 10.8,
+      "raw_chars": 147,
+      "raw_words": 13
+    },
+    {
+      "id": 1580,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 261120,
+      "duration_s": 16.32,
+      "raw_chars": 178,
+      "raw_words": 22
+    },
+    {
+      "id": 1512,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 224640,
+      "duration_s": 14.04,
+      "raw_chars": 218,
+      "raw_words": 23
+    },
+    {
+      "id": 1556,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 408000,
+      "duration_s": 25.5,
+      "raw_chars": 194,
+      "raw_words": 23
+    },
+    {
+      "id": 1632,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 204480,
+      "duration_s": 12.78,
+      "raw_chars": 174,
+      "raw_words": 19
+    },
+    {
+      "id": 1633,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 284160,
+      "duration_s": 17.76,
+      "raw_chars": 164,
+      "raw_words": 16
+    },
+    {
+      "id": 1586,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 206400,
+      "duration_s": 12.9,
+      "raw_chars": 164,
+      "raw_words": 19
+    },
+    {
+      "id": 1624,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 85440,
+      "duration_s": 5.34,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1577,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 73600,
+      "duration_s": 4.6,
+      "raw_chars": 48,
+      "raw_words": 6
+    },
+    {
+      "id": 1530,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 126720,
+      "duration_s": 7.92,
+      "raw_chars": 103,
+      "raw_words": 11
+    },
+    {
+      "id": 1531,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 105920,
+      "duration_s": 6.62,
+      "raw_chars": 94,
+      "raw_words": 9
+    },
+    {
+      "id": 1656,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 92160,
+      "duration_s": 5.76,
+      "raw_chars": 74,
+      "raw_words": 9
+    },
+    {
+      "id": 1527,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 312960,
+      "duration_s": 19.56,
+      "raw_chars": 271,
+      "raw_words": 29
+    },
+    {
+      "id": 1530,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 124800,
+      "duration_s": 7.8,
+      "raw_chars": 103,
+      "raw_words": 11
+    },
+    {
+      "id": 1515,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 92160,
+      "duration_s": 5.76,
+      "raw_chars": 52,
+      "raw_words": 6
+    },
+    {
+      "id": 1549,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 184320,
+      "duration_s": 11.52,
+      "raw_chars": 176,
+      "raw_words": 19
+    },
+    {
+      "id": 1548,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 184320,
+      "duration_s": 11.52,
+      "raw_chars": 110,
+      "raw_words": 11
+    },
+    {
+      "id": 1659,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 111360,
+      "duration_s": 6.96,
+      "raw_chars": 84,
+      "raw_words": 9
+    },
+    {
+      "id": 1623,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 160320,
+      "duration_s": 10.02,
+      "raw_chars": 211,
+      "raw_words": 23
+    },
+    {
+      "id": 1593,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 234240,
+      "duration_s": 14.64,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1651,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 142080,
+      "duration_s": 8.88,
+      "raw_chars": 127,
+      "raw_words": 12
+    },
+    {
+      "id": 1621,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 183360,
+      "duration_s": 11.46,
+      "raw_chars": 84,
+      "raw_words": 8
+    },
+    {
+      "id": 1637,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 580800,
+      "duration_s": 36.3,
+      "raw_chars": 284,
+      "raw_words": 37
+    },
+    {
+      "id": 1594,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 253440,
+      "duration_s": 15.84,
+      "raw_chars": 143,
+      "raw_words": 17
+    },
+    {
+      "id": 1542,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 227840,
+      "duration_s": 14.24,
+      "raw_chars": 180,
+      "raw_words": 22
+    },
+    {
+      "id": 1614,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 242880,
+      "duration_s": 15.18,
+      "raw_chars": 182,
+      "raw_words": 19
+    },
+    {
+      "id": 1518,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 403200,
+      "duration_s": 25.2,
+      "raw_chars": 183,
+      "raw_words": 18
+    },
+    {
+      "id": 1642,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 113280,
+      "duration_s": 7.08,
+      "raw_chars": 102,
+      "raw_words": 8
+    },
+    {
+      "id": 1545,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 93120,
+      "duration_s": 5.82,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1601,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 151360,
+      "duration_s": 9.46,
+      "raw_chars": 133,
+      "raw_words": 14
+    },
+    {
+      "id": 1603,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 143,
+      "raw_words": 15
+    },
+    {
+      "id": 1519,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 140160,
+      "duration_s": 8.76,
+      "raw_chars": 141,
+      "raw_words": 16
+    },
+    {
+      "id": 1548,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 121920,
+      "duration_s": 7.62,
+      "raw_chars": 110,
+      "raw_words": 11
+    },
+    {
+      "id": 1581,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 193920,
+      "duration_s": 12.12,
+      "raw_chars": 67,
+      "raw_words": 11
+    },
+    {
+      "id": 1510,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 268800,
+      "duration_s": 16.8,
+      "raw_chars": 136,
+      "raw_words": 17
+    },
+    {
+      "id": 1524,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 329280,
+      "duration_s": 20.58,
+      "raw_chars": 212,
+      "raw_words": 24
+    },
+    {
+      "id": 1654,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 185280,
+      "duration_s": 11.58,
+      "raw_chars": 168,
+      "raw_words": 18
+    },
+    {
+      "id": 1585,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 160,
+      "raw_words": 16
+    },
+    {
+      "id": 1602,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 247680,
+      "duration_s": 15.48,
+      "raw_chars": 193,
+      "raw_words": 20
+    },
+    {
+      "id": 1606,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 174720,
+      "duration_s": 10.92,
+      "raw_chars": 138,
+      "raw_words": 15
+    },
+    {
+      "id": 1568,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 215040,
+      "duration_s": 13.44,
+      "raw_chars": 232,
+      "raw_words": 25
+    },
+    {
+      "id": 1540,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 131,
+      "raw_words": 15
+    },
+    {
+      "id": 1574,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 359040,
+      "duration_s": 22.44,
+      "raw_chars": 211,
+      "raw_words": 26
+    },
+    {
+      "id": 1514,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 238080,
+      "duration_s": 14.88,
+      "raw_chars": 177,
+      "raw_words": 19
+    },
+    {
+      "id": 1562,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 192000,
+      "duration_s": 12.0,
+      "raw_chars": 109,
+      "raw_words": 11
+    },
+    {
+      "id": 1632,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 265920,
+      "duration_s": 16.62,
+      "raw_chars": 174,
+      "raw_words": 19
+    },
+    {
+      "id": 1641,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 165120,
+      "duration_s": 10.32,
+      "raw_chars": 167,
+      "raw_words": 22
+    },
+    {
+      "id": 1525,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 337920,
+      "duration_s": 21.12,
+      "raw_chars": 303,
+      "raw_words": 33
+    },
+    {
+      "id": 1540,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 131,
+      "raw_words": 15
+    },
+    {
+      "id": 1588,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 120000,
+      "duration_s": 7.5,
+      "raw_chars": 122,
+      "raw_words": 11
+    },
+    {
+      "id": 1536,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 163200,
+      "duration_s": 10.2,
+      "raw_chars": 185,
+      "raw_words": 15
+    },
+    {
+      "id": 1609,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 215040,
+      "duration_s": 13.44,
+      "raw_chars": 138,
+      "raw_words": 18
+    },
+    {
+      "id": 1654,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 273600,
+      "duration_s": 17.1,
+      "raw_chars": 168,
+      "raw_words": 18
+    },
+    {
+      "id": 1527,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 448320,
+      "duration_s": 28.02,
+      "raw_chars": 271,
+      "raw_words": 29
+    },
+    {
+      "id": 1521,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 147520,
+      "duration_s": 9.22,
+      "raw_chars": 135,
+      "raw_words": 14
+    },
+    {
+      "id": 1658,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 197760,
+      "duration_s": 12.36,
+      "raw_chars": 115,
+      "raw_words": 13
+    },
+    {
+      "id": 1591,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 207360,
+      "duration_s": 12.96,
+      "raw_chars": 180,
+      "raw_words": 21
+    },
+    {
+      "id": 1580,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 506880,
+      "duration_s": 31.68,
+      "raw_chars": 178,
+      "raw_words": 22
+    },
+    {
+      "id": 1541,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 203520,
+      "duration_s": 12.72,
+      "raw_chars": 180,
+      "raw_words": 20
+    },
+    {
+      "id": 1549,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 270720,
+      "duration_s": 16.92,
+      "raw_chars": 176,
+      "raw_words": 19
+    },
+    {
+      "id": 1539,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 230400,
+      "duration_s": 14.4,
+      "raw_chars": 198,
+      "raw_words": 20
+    },
+    {
+      "id": 1556,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 232320,
+      "duration_s": 14.52,
+      "raw_chars": 194,
+      "raw_words": 23
+    },
+    {
+      "id": 1646,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 255360,
+      "duration_s": 15.96,
+      "raw_chars": 123,
+      "raw_words": 14
+    },
+    {
+      "id": 1553,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 109440,
+      "duration_s": 6.84,
+      "raw_chars": 114,
+      "raw_words": 12
+    },
+    {
+      "id": 1657,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 149760,
+      "duration_s": 9.36,
+      "raw_chars": 111,
+      "raw_words": 13
+    },
+    {
+      "id": 1615,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 136320,
+      "duration_s": 8.52,
+      "raw_chars": 101,
+      "raw_words": 12
+    },
+    {
+      "id": 1543,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 119040,
+      "duration_s": 7.44,
+      "raw_chars": 73,
+      "raw_words": 9
+    },
+    {
+      "id": 1517,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 160320,
+      "duration_s": 10.02,
+      "raw_chars": 95,
+      "raw_words": 11
+    },
+    {
+      "id": 1634,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 193920,
+      "duration_s": 12.12,
+      "raw_chars": 101,
+      "raw_words": 14
+    },
+    {
+      "id": 1514,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 194880,
+      "duration_s": 12.18,
+      "raw_chars": 177,
+      "raw_words": 19
+    },
+    {
+      "id": 1601,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 185280,
+      "duration_s": 11.58,
+      "raw_chars": 133,
+      "raw_words": 14
+    },
+    {
+      "id": 1606,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 138,
+      "raw_words": 15
+    },
+    {
+      "id": 1607,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 88320,
+      "duration_s": 5.52,
+      "raw_chars": 65,
+      "raw_words": 8
+    },
+    {
+      "id": 1616,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 212160,
+      "duration_s": 13.26,
+      "raw_chars": 205,
+      "raw_words": 22
+    },
+    {
+      "id": 1611,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 307200,
+      "duration_s": 19.2,
+      "raw_chars": 174,
+      "raw_words": 16
+    },
+    {
+      "id": 1654,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 216960,
+      "duration_s": 13.56,
+      "raw_chars": 168,
+      "raw_words": 18
+    },
+    {
+      "id": 1517,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 94080,
+      "duration_s": 5.88,
+      "raw_chars": 95,
+      "raw_words": 11
+    },
+    {
+      "id": 1518,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 199360,
+      "duration_s": 12.46,
+      "raw_chars": 183,
+      "raw_words": 18
+    },
+    {
+      "id": 1626,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 336000,
+      "duration_s": 21.0,
+      "raw_chars": 207,
+      "raw_words": 21
+    },
+    {
+      "id": 1615,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 163200,
+      "duration_s": 10.2,
+      "raw_chars": 101,
+      "raw_words": 12
+    },
+    {
+      "id": 1519,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 217920,
+      "duration_s": 13.62,
+      "raw_chars": 141,
+      "raw_words": 16
+    },
+    {
+      "id": 1569,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 120960,
+      "duration_s": 7.56,
+      "raw_chars": 134,
+      "raw_words": 13
+    },
+    {
+      "id": 1537,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 106240,
+      "duration_s": 6.64,
+      "raw_chars": 110,
+      "raw_words": 12
+    },
+    {
+      "id": 1624,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 216960,
+      "duration_s": 13.56,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1576,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 159360,
+      "duration_s": 9.96,
+      "raw_chars": 122,
+      "raw_words": 12
+    },
+    {
+      "id": 1571,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 160320,
+      "duration_s": 10.02,
+      "raw_chars": 99,
+      "raw_words": 11
+    },
+    {
+      "id": 1554,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 142080,
+      "duration_s": 8.88,
+      "raw_chars": 63,
+      "raw_words": 8
+    },
+    {
+      "id": 1649,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 184320,
+      "duration_s": 11.52,
+      "raw_chars": 188,
+      "raw_words": 17
+    },
+    {
+      "id": 1619,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 144000,
+      "duration_s": 9.0,
+      "raw_chars": 152,
+      "raw_words": 14
+    },
+    {
+      "id": 1652,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 69120,
+      "duration_s": 4.32,
+      "raw_chars": 57,
+      "raw_words": 7
+    },
+    {
+      "id": 1537,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107520,
+      "duration_s": 6.72,
+      "raw_chars": 110,
+      "raw_words": 12
+    },
+    {
+      "id": 1522,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 270720,
+      "duration_s": 16.92,
+      "raw_chars": 239,
+      "raw_words": 23
+    },
+    {
+      "id": 1574,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 330240,
+      "duration_s": 20.64,
+      "raw_chars": 211,
+      "raw_words": 26
+    },
+    {
+      "id": 1551,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 197760,
+      "duration_s": 12.36,
+      "raw_chars": 129,
+      "raw_words": 14
+    },
+    {
+      "id": 1549,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 176000,
+      "duration_s": 11.0,
+      "raw_chars": 176,
+      "raw_words": 19
+    },
+    {
+      "id": 1519,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 134400,
+      "duration_s": 8.4,
+      "raw_chars": 141,
+      "raw_words": 16
+    },
+    {
+      "id": 1533,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 131520,
+      "duration_s": 8.22,
+      "raw_chars": 120,
+      "raw_words": 14
+    },
+    {
+      "id": 1545,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 111360,
+      "duration_s": 6.96,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1563,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 162240,
+      "duration_s": 10.14,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1629,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 238080,
+      "duration_s": 14.88,
+      "raw_chars": 218,
+      "raw_words": 23
+    },
+    {
+      "id": 1522,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 305280,
+      "duration_s": 19.08,
+      "raw_chars": 239,
+      "raw_words": 23
+    },
+    {
+      "id": 1613,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 181440,
+      "duration_s": 11.34,
+      "raw_chars": 201,
+      "raw_words": 24
+    },
+    {
+      "id": 1638,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 138240,
+      "duration_s": 8.64,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1568,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 233280,
+      "duration_s": 14.58,
+      "raw_chars": 232,
+      "raw_words": 25
+    },
+    {
+      "id": 1599,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 144960,
+      "duration_s": 9.06,
+      "raw_chars": 114,
+      "raw_words": 12
+    },
+    {
+      "id": 1648,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107520,
+      "duration_s": 6.72,
+      "raw_chars": 83,
+      "raw_words": 10
+    },
+    {
+      "id": 1564,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 173760,
+      "duration_s": 10.86,
+      "raw_chars": 159,
+      "raw_words": 17
+    },
+    {
+      "id": 1573,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 263040,
+      "duration_s": 16.44,
+      "raw_chars": 189,
+      "raw_words": 18
+    },
+    {
+      "id": 1579,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 322560,
+      "duration_s": 20.16,
+      "raw_chars": 216,
+      "raw_words": 24
+    },
+    {
+      "id": 1587,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 113280,
+      "duration_s": 7.08,
+      "raw_chars": 75,
+      "raw_words": 10
+    },
+    {
+      "id": 1615,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 185280,
+      "duration_s": 11.58,
+      "raw_chars": 101,
+      "raw_words": 12
+    },
+    {
+      "id": 1539,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 289920,
+      "duration_s": 18.12,
+      "raw_chars": 198,
+      "raw_words": 20
+    },
+    {
+      "id": 1532,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 220800,
+      "duration_s": 13.8,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1619,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 157440,
+      "duration_s": 9.84,
+      "raw_chars": 152,
+      "raw_words": 14
+    },
+    {
+      "id": 1604,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 458880,
+      "duration_s": 28.68,
+      "raw_chars": 313,
+      "raw_words": 35
+    },
+    {
+      "id": 1557,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 214080,
+      "duration_s": 13.38,
+      "raw_chars": 148,
+      "raw_words": 16
+    },
+    {
+      "id": 1582,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 157440,
+      "duration_s": 9.84,
+      "raw_chars": 70,
+      "raw_words": 7
+    },
+    {
+      "id": 1652,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 130560,
+      "duration_s": 8.16,
+      "raw_chars": 57,
+      "raw_words": 7
+    },
+    {
+      "id": 1569,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 153600,
+      "duration_s": 9.6,
+      "raw_chars": 134,
+      "raw_words": 13
+    },
+    {
+      "id": 1608,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 478080,
+      "duration_s": 29.88,
+      "raw_chars": 224,
+      "raw_words": 28
+    },
+    {
+      "id": 1595,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 157440,
+      "duration_s": 9.84,
+      "raw_chars": 164,
+      "raw_words": 19
+    },
+    {
+      "id": 1579,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 259520,
+      "duration_s": 16.22,
+      "raw_chars": 216,
+      "raw_words": 24
+    },
+    {
+      "id": 1643,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 244800,
+      "duration_s": 15.3,
+      "raw_chars": 138,
+      "raw_words": 17
+    },
+    {
+      "id": 1658,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 264960,
+      "duration_s": 16.56,
+      "raw_chars": 115,
+      "raw_words": 13
+    },
+    {
+      "id": 1614,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 212800,
+      "duration_s": 13.3,
+      "raw_chars": 182,
+      "raw_words": 19
+    },
+    {
+      "id": 1513,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 161280,
+      "duration_s": 10.08,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1603,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 143,
+      "raw_words": 15
+    },
+    {
+      "id": 1596,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 120960,
+      "duration_s": 7.56,
+      "raw_chars": 127,
+      "raw_words": 12
+    },
+    {
+      "id": 1602,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 203520,
+      "duration_s": 12.72,
+      "raw_chars": 193,
+      "raw_words": 20
+    },
+    {
+      "id": 1636,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 94080,
+      "duration_s": 5.88,
+      "raw_chars": 86,
+      "raw_words": 9
+    },
+    {
+      "id": 1628,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168000,
+      "duration_s": 10.5,
+      "raw_chars": 139,
+      "raw_words": 16
+    },
+    {
+      "id": 1526,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 214080,
+      "duration_s": 13.38,
+      "raw_chars": 174,
+      "raw_words": 19
+    },
+    {
+      "id": 1650,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 283200,
+      "duration_s": 17.7,
+      "raw_chars": 148,
+      "raw_words": 17
+    },
+    {
+      "id": 1581,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 81600,
+      "duration_s": 5.1,
+      "raw_chars": 67,
+      "raw_words": 11
+    },
+    {
+      "id": 1576,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 130560,
+      "duration_s": 8.16,
+      "raw_chars": 122,
+      "raw_words": 12
+    },
+    {
+      "id": 1572,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107520,
+      "duration_s": 6.72,
+      "raw_chars": 91,
+      "raw_words": 10
+    },
+    {
+      "id": 1625,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 162240,
+      "duration_s": 10.14,
+      "raw_chars": 106,
+      "raw_words": 12
+    },
+    {
+      "id": 1586,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 176640,
+      "duration_s": 11.04,
+      "raw_chars": 164,
+      "raw_words": 19
+    },
+    {
+      "id": 1631,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 238080,
+      "duration_s": 14.88,
+      "raw_chars": 157,
+      "raw_words": 17
+    },
+    {
+      "id": 1542,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 190080,
+      "duration_s": 11.88,
+      "raw_chars": 180,
+      "raw_words": 22
+    },
+    {
+      "id": 1582,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 118080,
+      "duration_s": 7.38,
+      "raw_chars": 70,
+      "raw_words": 7
+    },
+    {
+      "id": 1630,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 340800,
+      "duration_s": 21.3,
+      "raw_chars": 189,
+      "raw_words": 20
+    },
+    {
+      "id": 1532,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 277760,
+      "duration_s": 17.36,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1552,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 106880,
+      "duration_s": 6.68,
+      "raw_chars": 67,
+      "raw_words": 7
+    },
+    {
+      "id": 1557,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 141120,
+      "duration_s": 8.82,
+      "raw_chars": 148,
+      "raw_words": 16
+    },
+    {
+      "id": 1583,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 317760,
+      "duration_s": 19.86,
+      "raw_chars": 223,
+      "raw_words": 28
+    },
+    {
+      "id": 1572,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 115200,
+      "duration_s": 7.2,
+      "raw_chars": 91,
+      "raw_words": 10
+    },
+    {
+      "id": 1656,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 124800,
+      "duration_s": 7.8,
+      "raw_chars": 74,
+      "raw_words": 9
+    },
+    {
+      "id": 1630,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 330240,
+      "duration_s": 20.64,
+      "raw_chars": 189,
+      "raw_words": 20
+    },
+    {
+      "id": 1652,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 157440,
+      "duration_s": 9.84,
+      "raw_chars": 57,
+      "raw_words": 7
+    },
+    {
+      "id": 1643,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 142080,
+      "duration_s": 8.88,
+      "raw_chars": 138,
+      "raw_words": 17
+    },
+    {
+      "id": 1603,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 211200,
+      "duration_s": 13.2,
+      "raw_chars": 143,
+      "raw_words": 15
+    },
+    {
+      "id": 1525,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 359040,
+      "duration_s": 22.44,
+      "raw_chars": 303,
+      "raw_words": 33
+    },
+    {
+      "id": 1623,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 320640,
+      "duration_s": 20.04,
+      "raw_chars": 211,
+      "raw_words": 23
+    },
+    {
+      "id": 1521,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 136320,
+      "duration_s": 8.52,
+      "raw_chars": 135,
+      "raw_words": 14
+    },
+    {
+      "id": 1513,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 188160,
+      "duration_s": 11.76,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1646,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 135360,
+      "duration_s": 8.46,
+      "raw_chars": 123,
+      "raw_words": 14
+    },
+    {
+      "id": 1535,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 254,
+      "raw_words": 23
+    },
+    {
+      "id": 1570,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 120000,
+      "duration_s": 7.5,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1658,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 76800,
+      "duration_s": 4.8,
+      "raw_chars": 115,
+      "raw_words": 13
+    },
+    {
+      "id": 1612,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 76800,
+      "duration_s": 4.8,
+      "raw_chars": 71,
+      "raw_words": 11
+    },
+    {
+      "id": 1511,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 181440,
+      "duration_s": 11.34,
+      "raw_chars": 132,
+      "raw_words": 14
+    },
+    {
+      "id": 1564,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 190080,
+      "duration_s": 11.88,
+      "raw_chars": 159,
+      "raw_words": 17
+    },
+    {
+      "id": 1594,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 157440,
+      "duration_s": 9.84,
+      "raw_chars": 143,
+      "raw_words": 17
+    },
+    {
+      "id": 1600,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 257280,
+      "duration_s": 16.08,
+      "raw_chars": 212,
+      "raw_words": 18
+    },
+    {
+      "id": 1656,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107520,
+      "duration_s": 6.72,
+      "raw_chars": 74,
+      "raw_words": 9
+    },
+    {
+      "id": 1514,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 293760,
+      "duration_s": 18.36,
+      "raw_chars": 177,
+      "raw_words": 19
+    },
+    {
+      "id": 1536,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 264960,
+      "duration_s": 16.56,
+      "raw_chars": 185,
+      "raw_words": 15
+    },
+    {
+      "id": 1630,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 658560,
+      "duration_s": 41.16,
+      "raw_chars": 189,
+      "raw_words": 20
+    },
+    {
+      "id": 1610,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 293760,
+      "duration_s": 18.36,
+      "raw_chars": 131,
+      "raw_words": 13
+    },
+    {
+      "id": 1513,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 118080,
+      "duration_s": 7.38,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1575,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 273600,
+      "duration_s": 17.1,
+      "raw_chars": 168,
+      "raw_words": 19
+    },
+    {
+      "id": 1612,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 115200,
+      "duration_s": 7.2,
+      "raw_chars": 71,
+      "raw_words": 11
+    },
+    {
+      "id": 1572,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 186240,
+      "duration_s": 11.64,
+      "raw_chars": 91,
+      "raw_words": 10
+    },
+    {
+      "id": 1634,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 139200,
+      "duration_s": 8.7,
+      "raw_chars": 101,
+      "raw_words": 14
+    },
+    {
+      "id": 1611,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 174,
+      "raw_words": 16
+    },
+    {
+      "id": 1601,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 175680,
+      "duration_s": 10.98,
+      "raw_chars": 133,
+      "raw_words": 14
+    },
+    {
+      "id": 1619,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 203520,
+      "duration_s": 12.72,
+      "raw_chars": 152,
+      "raw_words": 14
+    },
+    {
+      "id": 1560,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 118080,
+      "duration_s": 7.38,
+      "raw_chars": 105,
+      "raw_words": 10
+    },
+    {
+      "id": 1527,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 297600,
+      "duration_s": 18.6,
+      "raw_chars": 271,
+      "raw_words": 29
+    },
+    {
+      "id": 1558,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 195840,
+      "duration_s": 12.24,
+      "raw_chars": 175,
+      "raw_words": 17
+    },
+    {
+      "id": 1622,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 280320,
+      "duration_s": 17.52,
+      "raw_chars": 69,
+      "raw_words": 8
+    },
+    {
+      "id": 1525,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 332160,
+      "duration_s": 20.76,
+      "raw_chars": 303,
+      "raw_words": 33
+    },
+    {
+      "id": 1622,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 161280,
+      "duration_s": 10.08,
+      "raw_chars": 69,
+      "raw_words": 8
+    },
+    {
+      "id": 1636,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 90240,
+      "duration_s": 5.64,
+      "raw_chars": 86,
+      "raw_words": 9
+    },
+    {
+      "id": 1653,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 288960,
+      "duration_s": 18.06,
+      "raw_chars": 228,
+      "raw_words": 21
+    },
+    {
+      "id": 1609,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 264000,
+      "duration_s": 16.5,
+      "raw_chars": 138,
+      "raw_words": 18
+    },
+    {
+      "id": 1547,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 132480,
+      "duration_s": 8.28,
+      "raw_chars": 112,
+      "raw_words": 14
+    },
+    {
+      "id": 1511,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 221760,
+      "duration_s": 13.86,
+      "raw_chars": 132,
+      "raw_words": 14
+    },
+    {
+      "id": 1582,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 127680,
+      "duration_s": 7.98,
+      "raw_chars": 70,
+      "raw_words": 7
+    },
+    {
+      "id": 1592,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 267840,
+      "duration_s": 16.74,
+      "raw_chars": 181,
+      "raw_words": 16
+    },
+    {
+      "id": 1647,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 190080,
+      "duration_s": 11.88,
+      "raw_chars": 160,
+      "raw_words": 16
+    },
+    {
+      "id": 1593,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 192000,
+      "duration_s": 12.0,
+      "raw_chars": 116,
+      "raw_words": 12
+    },
+    {
+      "id": 1547,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 120960,
+      "duration_s": 7.56,
+      "raw_chars": 112,
+      "raw_words": 14
+    },
+    {
+      "id": 1554,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 82560,
+      "duration_s": 5.16,
+      "raw_chars": 63,
+      "raw_words": 8
+    },
+    {
+      "id": 1552,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 103680,
+      "duration_s": 6.48,
+      "raw_chars": 67,
+      "raw_words": 7
+    },
+    {
+      "id": 1523,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 155520,
+      "duration_s": 9.72,
+      "raw_chars": 125,
+      "raw_words": 17
+    },
+    {
+      "id": 1584,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 163200,
+      "duration_s": 10.2,
+      "raw_chars": 126,
+      "raw_words": 13
+    },
+    {
+      "id": 1648,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 152640,
+      "duration_s": 9.54,
+      "raw_chars": 83,
+      "raw_words": 10
+    },
+    {
+      "id": 1520,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 175680,
+      "duration_s": 10.98,
+      "raw_chars": 150,
+      "raw_words": 18
+    },
+    {
+      "id": 1620,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 267840,
+      "duration_s": 16.74,
+      "raw_chars": 290,
+      "raw_words": 31
+    },
+    {
+      "id": 1554,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 136320,
+      "duration_s": 8.52,
+      "raw_chars": 63,
+      "raw_words": 8
+    },
+    {
+      "id": 1650,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 308160,
+      "duration_s": 19.26,
+      "raw_chars": 148,
+      "raw_words": 17
+    },
+    {
+      "id": 1597,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 111360,
+      "duration_s": 6.96,
+      "raw_chars": 112,
+      "raw_words": 13
+    },
+    {
+      "id": 1536,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 266880,
+      "duration_s": 16.68,
+      "raw_chars": 185,
+      "raw_words": 15
+    },
+    {
+      "id": 1612,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 100800,
+      "duration_s": 6.3,
+      "raw_chars": 71,
+      "raw_words": 11
+    },
+    {
+      "id": 1592,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 176640,
+      "duration_s": 11.04,
+      "raw_chars": 181,
+      "raw_words": 16
+    },
+    {
+      "id": 1558,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 140160,
+      "duration_s": 8.76,
+      "raw_chars": 175,
+      "raw_words": 17
+    },
+    {
+      "id": 1552,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107520,
+      "duration_s": 6.72,
+      "raw_chars": 67,
+      "raw_words": 7
+    },
+    {
+      "id": 1583,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 273600,
+      "duration_s": 17.1,
+      "raw_chars": 223,
+      "raw_words": 28
+    },
+    {
+      "id": 1561,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 119040,
+      "duration_s": 7.44,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1597,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 149760,
+      "duration_s": 9.36,
+      "raw_chars": 112,
+      "raw_words": 13
+    },
+    {
+      "id": 1653,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 405120,
+      "duration_s": 25.32,
+      "raw_chars": 228,
+      "raw_words": 21
+    },
+    {
+      "id": 1546,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 186240,
+      "duration_s": 11.64,
+      "raw_chars": 272,
+      "raw_words": 27
+    },
+    {
+      "id": 1550,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 182,
+      "raw_words": 19
+    },
+    {
+      "id": 1640,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 147840,
+      "duration_s": 9.24,
+      "raw_chars": 140,
+      "raw_words": 18
+    },
+    {
+      "id": 1629,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 258240,
+      "duration_s": 16.14,
+      "raw_chars": 218,
+      "raw_words": 23
+    },
+    {
+      "id": 1607,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 68160,
+      "duration_s": 4.26,
+      "raw_chars": 65,
+      "raw_words": 8
+    },
+    {
+      "id": 1564,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 281280,
+      "duration_s": 17.58,
+      "raw_chars": 159,
+      "raw_words": 17
+    },
+    {
+      "id": 1521,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 111360,
+      "duration_s": 6.96,
+      "raw_chars": 135,
+      "raw_words": 14
+    },
+    {
+      "id": 1634,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 178560,
+      "duration_s": 11.16,
+      "raw_chars": 101,
+      "raw_words": 14
+    },
+    {
+      "id": 1550,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 179520,
+      "duration_s": 11.22,
+      "raw_chars": 182,
+      "raw_words": 19
+    },
+    {
+      "id": 1624,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 143040,
+      "duration_s": 8.94,
+      "raw_chars": 85,
+      "raw_words": 9
+    },
+    {
+      "id": 1510,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 136,
+      "raw_words": 17
+    },
+    {
+      "id": 1644,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 159360,
+      "duration_s": 9.96,
+      "raw_chars": 165,
+      "raw_words": 19
+    },
+    {
+      "id": 1606,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 199680,
+      "duration_s": 12.48,
+      "raw_chars": 138,
+      "raw_words": 15
+    },
+    {
+      "id": 1645,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 107840,
+      "duration_s": 6.74,
+      "raw_chars": 92,
+      "raw_words": 9
+    },
+    {
+      "id": 1611,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 304320,
+      "duration_s": 19.02,
+      "raw_chars": 174,
+      "raw_words": 16
+    },
+    {
+      "id": 1645,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 115200,
+      "duration_s": 7.2,
+      "raw_chars": 92,
+      "raw_words": 9
+    },
+    {
+      "id": 1649,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 241920,
+      "duration_s": 15.12,
+      "raw_chars": 188,
+      "raw_words": 17
+    },
+    {
+      "id": 1548,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 171840,
+      "duration_s": 10.74,
+      "raw_chars": 110,
+      "raw_words": 11
+    },
+    {
+      "id": 1528,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168960,
+      "duration_s": 10.56,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1522,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 261120,
+      "duration_s": 16.32,
+      "raw_chars": 239,
+      "raw_words": 23
+    },
+    {
+      "id": 1562,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 115200,
+      "duration_s": 7.2,
+      "raw_chars": 109,
+      "raw_words": 11
+    },
+    {
+      "id": 1618,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 407040,
+      "duration_s": 25.44,
+      "raw_chars": 125,
+      "raw_words": 15
+    },
+    {
+      "id": 1532,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 179520,
+      "duration_s": 11.22,
+      "raw_chars": 186,
+      "raw_words": 20
+    },
+    {
+      "id": 1595,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 195200,
+      "duration_s": 12.2,
+      "raw_chars": 164,
+      "raw_words": 19
+    },
+    {
+      "id": 1534,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 137280,
+      "duration_s": 8.58,
+      "raw_chars": 128,
+      "raw_words": 12
+    },
+    {
+      "id": 1649,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 245760,
+      "duration_s": 15.36,
+      "raw_chars": 188,
+      "raw_words": 17
+    },
+    {
+      "id": 1627,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 191680,
+      "duration_s": 11.98,
+      "raw_chars": 148,
+      "raw_words": 15
+    },
+    {
+      "id": 1641,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 184320,
+      "duration_s": 11.52,
+      "raw_chars": 167,
+      "raw_words": 22
+    },
+    {
+      "id": 1570,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 108480,
+      "duration_s": 6.78,
+      "raw_chars": 98,
+      "raw_words": 12
+    },
+    {
+      "id": 1610,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 147840,
+      "duration_s": 9.24,
+      "raw_chars": 131,
+      "raw_words": 13
+    },
+    {
+      "id": 1528,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 75840,
+      "duration_s": 4.74,
+      "raw_chars": 92,
+      "raw_words": 10
+    },
+    {
+      "id": 1510,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 168320,
+      "duration_s": 10.52,
+      "raw_chars": 136,
+      "raw_words": 17
+    },
+    {
+      "id": 1558,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 219840,
+      "duration_s": 13.74,
+      "raw_chars": 175,
+      "raw_words": 17
+    },
+    {
+      "id": 1550,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 288000,
+      "duration_s": 18.0,
+      "raw_chars": 182,
+      "raw_words": 19
+    },
+    {
+      "id": 1600,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 237120,
+      "duration_s": 14.82,
+      "raw_chars": 212,
+      "raw_words": 18
+    },
+    {
+      "id": 1644,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 156480,
+      "duration_s": 9.78,
+      "raw_chars": 165,
+      "raw_words": 19
+    },
+    {
+      "id": 1631,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 174720,
+      "duration_s": 10.92,
+      "raw_chars": 157,
+      "raw_words": 17
+    },
+    {
+      "id": 1512,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 201600,
+      "duration_s": 12.6,
+      "raw_chars": 218,
+      "raw_words": 23
+    },
+    {
+      "id": 1608,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 230400,
+      "duration_s": 14.4,
+      "raw_chars": 224,
+      "raw_words": 28
+    },
+    {
+      "id": 1565,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 186240,
+      "duration_s": 11.64,
+      "raw_chars": 181,
+      "raw_words": 19
+    },
+    {
+      "id": 1659,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 174720,
+      "duration_s": 10.92,
+      "raw_chars": 84,
+      "raw_words": 9
+    },
+    {
+      "id": 1547,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 158400,
+      "duration_s": 9.9,
+      "raw_chars": 112,
+      "raw_words": 14
+    },
+    {
+      "id": 1523,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 155520,
+      "duration_s": 9.72,
+      "raw_chars": 125,
+      "raw_words": 17
+    },
+    {
+      "id": 1566,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 159360,
+      "duration_s": 9.96,
+      "raw_chars": 139,
+      "raw_words": 15
+    },
+    {
+      "id": 1543,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 153600,
+      "duration_s": 9.6,
+      "raw_chars": 73,
+      "raw_words": 9
+    },
+    {
+      "id": 1605,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 135,
+      "raw_words": 14
+    },
+    {
+      "id": 1585,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 205440,
+      "duration_s": 12.84,
+      "raw_chars": 160,
+      "raw_words": 16
+    },
+    {
+      "id": 1543,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 94080,
+      "duration_s": 5.88,
+      "raw_chars": 73,
+      "raw_words": 9
+    },
+    {
+      "id": 1610,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 228480,
+      "duration_s": 14.28,
+      "raw_chars": 131,
+      "raw_words": 13
+    },
+    {
+      "id": 1576,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 151680,
+      "duration_s": 9.48,
+      "raw_chars": 122,
+      "raw_words": 12
+    },
+    {
+      "id": 1534,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 180480,
+      "duration_s": 11.28,
+      "raw_chars": 128,
+      "raw_words": 12
+    },
+    {
+      "id": 1639,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 140160,
+      "duration_s": 8.76,
+      "raw_chars": 151,
+      "raw_words": 16
+    },
+    {
+      "id": 1621,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 156480,
+      "duration_s": 9.78,
+      "raw_chars": 84,
+      "raw_words": 8
+    },
+    {
+      "id": 1512,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 240000,
+      "duration_s": 15.0,
+      "raw_chars": 218,
+      "raw_words": 23
+    },
+    {
+      "id": 1587,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 150720,
+      "duration_s": 9.42,
+      "raw_chars": 75,
+      "raw_words": 10
+    },
+    {
+      "id": 1589,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 172800,
+      "duration_s": 10.8,
+      "raw_chars": 149,
+      "raw_words": 17
+    },
+    {
+      "id": 1566,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 24960,
+      "duration_s": 1.56,
+      "raw_chars": 139,
+      "raw_words": 15
+    },
+    {
+      "id": 1626,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 253440,
+      "duration_s": 15.84,
+      "raw_chars": 207,
+      "raw_words": 21
+    },
+    {
+      "id": 1546,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 346560,
+      "duration_s": 21.66,
+      "raw_chars": 272,
+      "raw_words": 27
+    },
+    {
+      "id": 1642,
+      "sampling_rate": 16000,
+      "channels": 1,
+      "frames": 164160,
+      "duration_s": 10.26,
+      "raw_chars": 102,
+      "raw_words": 8
+    }
+  ]
+}

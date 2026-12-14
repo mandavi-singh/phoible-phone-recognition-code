@@ -1,0 +1,12 @@
+{
+ "config": "kn_in",
+ "manifest": "manifests\\phone\\kn_in.csv",
+ "n_clips": 27,
+ "n_unique_sentences": 27,
+ "n_tokens_total": 3540,
+ "n_retroflex_total": 202,
+ "n_breathy_total": 40,
+ "audio_mb": 22.79,
+ "wall_seconds": 195.4,
+ "parquet_deleted": true
+}

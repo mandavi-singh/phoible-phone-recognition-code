@@ -1,0 +1,243 @@
+{
+ "model": "zipa_large",
+ "rows": 1230,
+ "languages": 27,
+ "clip_sha256_ok_all": true,
+ "scoring_sha256": [
+  "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42"
+ ],
+ "config_sha256_by_language": {
+  "ar_eg": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "as_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "bn_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "da_dk": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "fi_fi": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "gu_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "he_il": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "hi_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "hu_hu": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "hy_am": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "id_id": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "kn_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "ml_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "mr_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "nb_no": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "ne_np": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "or_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "pa_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "ru_ru": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "sd_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "sv_se": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "ta_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "te_in": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "th_th": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "tr_tr": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "ur_pk": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ],
+  "vi_vn": [
+   "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+  ]
+ },
+ "code_commits": [
+  "e55d607ad5b97ef232cc3a3a173d383d96c66231"
+ ],
+ "package_versions": [
+  "{\"lhotse\": \"1.33.0\", \"numpy\": \"2.4.2\", \"onnxruntime\": \"1.30.0\", \"soundfile\": \"0.14.0\", \"torch\": \"2.10.0+cpu\"}"
+ ],
+ "bootstrap": {
+  "unit": "sentence_cluster",
+  "replicates": 2000,
+  "seed": 42
+ },
+ "inputs": [
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ar_eg.jsonl",
+   "sha256": "32fd8e5ee3506cc512aaeb9c93cf2e22bd895a5f2733832cbb28f905461ed29b",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\as_in.jsonl",
+   "sha256": "b523466f437de9bc83cf259d16f6fd4ef6fa29ccb785ba87db3b6f74b20419bb",
+   "rows": 53
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\bn_in.jsonl",
+   "sha256": "f869964c8940c52da876417d5bab72ead516102e97e4c75757cd783366562c1e",
+   "rows": 42
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\da_dk.jsonl",
+   "sha256": "34443451033d3c2d6b2e83a9a8be3b1a9a1cd26bfdafff0c095865583464883c",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\fi_fi.jsonl",
+   "sha256": "e6c1b3df104080a850b0e3b405ff2db74767377cf98bf5a68bb5606401448a97",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\gu_in.jsonl",
+   "sha256": "14831c80995ccce07b6ba637e29e56ec0d7ea3d9bb34bcdf3dadbe5174964b4b",
+   "rows": 48
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\he_il.jsonl",
+   "sha256": "d8ba56320a7bb7d956d4a39d43e8e63cb245c7f753339584569790be5f473d7a",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\hi_in.jsonl",
+   "sha256": "0e4d227f6d342ff55c93b9ff16ce9ed972d08e0743b2f87b721729de1b98cf40",
+   "rows": 67
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\hu_hu.jsonl",
+   "sha256": "443a9a999acd1108dbb9ccf05e6a3a41475271e7a78c336ca15b51166be101a8",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\hy_am.jsonl",
+   "sha256": "4e4f14a3bf4649eed9f05ce8171399401b57153508eadc0f3b5b8d2ba5b3f836",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\id_id.jsonl",
+   "sha256": "ac08d92cc91248860f67ffd53849c03df3cbdaf6cdb282f5cb8391825464312c",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\kn_in.jsonl",
+   "sha256": "52f06b879df95339c63c40fa16bb40110809575c33910a8b2942fe25a87566d2",
+   "rows": 27
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ml_in.jsonl",
+   "sha256": "727eec9e5abdfc3ca9646e0f24aa4344985db32c13f92b01311b14557081aa2c",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\mr_in.jsonl",
+   "sha256": "a49cd549c79192e0be25b4e7522054ee96631b39ef1906186cc09eceff2ebd6a",
+   "rows": 32
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\nb_no.jsonl",
+   "sha256": "a05bd452c2bb38274f2bceb43c07777fc806c3c6b6b7d4b495be5f8aa6c1ea3b",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ne_np.jsonl",
+   "sha256": "fa776ea133b4e1b4b13d40dc55a0c70cc6f942059f623e39372b56158153845c",
+   "rows": 44
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\or_in.jsonl",
+   "sha256": "133a45d12cdda211324d11026efbec8ec89d6c4f100884dc98cf24594ddcb3ec",
+   "rows": 33
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\pa_in.jsonl",
+   "sha256": "9e6e29d831659a22123f2041835e245df6e3597df371d88f9ba9ff0c0bfc2ac2",
+   "rows": 64
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ru_ru.jsonl",
+   "sha256": "02a253687c0db0786eaac3d18970c1b9f092f7bb98760ed285f61dab40fc3c75",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\sd_in.jsonl",
+   "sha256": "30232b439bae104dac5ff57e61a88eca947c6ac3c855f0de391425c6e970d3ef",
+   "rows": 46
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\sv_se.jsonl",
+   "sha256": "7d02ea525ecbc1e4943a9e4cdda007f4f97921e514dc7dbfbdbfca2a66020f69",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ta_in.jsonl",
+   "sha256": "020e674c0625dd9b8e8a1ef8adfb8ea5a511fce180925c0f342ee53a3992e381",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\te_in.jsonl",
+   "sha256": "ec3e3709252d2667b719c2e45e18c485be7a65b8c4ff85e78c1b1cc6b7f938c4",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\th_th.jsonl",
+   "sha256": "422879bbe523ea9df782b6f58981d5419700d5864f440ef1dc51a2fcd6193d5e",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\tr_tr.jsonl",
+   "sha256": "970adaf7a35ac899d0137b7a5cf25a3f82e8a126773d579a8195a59b00cbbf50",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\ur_pk.jsonl",
+   "sha256": "cc86afb112f56cb54649d861ef20b7ca8def87b9f05620bff49c946e8b6db95c",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\zipa_large\\vi_vn.jsonl",
+   "sha256": "ae12e18231d7acdabb6796efa5d19a35129696654427c81bc0716f7f4014696a",
+   "rows": 50
+  }
+ ],
+ "warnings": [],
+ "n_warnings": 0,
+ "note": "Rows are validated against the shipped manifest. No row is dropped or edited."
+}

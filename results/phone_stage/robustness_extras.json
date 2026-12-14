@@ -1,0 +1,318 @@
+{
+ "status": "post-hoc robustness; not the frozen primary analysis",
+ "pooling": {
+  "zipa_large": {
+   "groups": {
+    "indic_core": {
+     "micro_mean_over_languages": 0.1656448621858883,
+     "macro_mean_over_languages": 0.16595317442814297,
+     "median_mean_over_languages": 0.1586237715628939
+    },
+    "overall_control": {
+     "micro_mean_over_languages": 0.2099257073236529,
+     "macro_mean_over_languages": 0.2088352627103654,
+     "median_mean_over_languages": 0.2039033231976502
+    },
+    "structural_control": {
+     "micro_mean_over_languages": 0.12494134941868455,
+     "macro_mean_over_languages": 0.12338445538403438,
+     "median_mean_over_languages": 0.12369983681992369
+    }
+   },
+   "inventory_vs_micro_per": {
+    "rho": 0.023252317602358383,
+    "p": 0.9083494621362572,
+    "n": 27
+   },
+   "inventory_vs_macro_per": {
+    "rho": 0.016521383559570432,
+    "p": 0.9348130851047859,
+    "n": 27
+   },
+   "inventory_vs_median_per": {
+    "rho": 0.0373260887827332,
+    "p": 0.8533556641819245,
+    "n": 27
+   }
+  },
+  "allosaurus": {
+   "groups": {
+    "indic_core": {
+     "micro_mean_over_languages": 0.23813839037011342,
+     "macro_mean_over_languages": 0.23872823245311284,
+     "median_mean_over_languages": 0.23577136692447906
+    },
+    "overall_control": {
+     "micro_mean_over_languages": 0.2931299162406017,
+     "macro_mean_over_languages": 0.29327110525099476,
+     "median_mean_over_languages": 0.28729559643813146
+    },
+    "structural_control": {
+     "micro_mean_over_languages": 0.2349865363312315,
+     "macro_mean_over_languages": 0.23616456764866006,
+     "median_mean_over_languages": 0.22871562651689753
+    }
+   },
+   "inventory_vs_micro_per": {
+    "rho": -0.10035210754702038,
+    "p": 0.6184621257457781,
+    "n": 27
+   },
+   "inventory_vs_macro_per": {
+    "rho": -0.10738899313720779,
+    "p": 0.5939288793512966,
+    "n": 27
+   },
+   "inventory_vs_median_per": {
+    "rho": -0.1208508612227837,
+    "p": 0.5482045414122827,
+    "n": 27
+   }
+  }
+ },
+ "duration_trim": {
+  "le_15s": {
+   "zipa_large": {
+    "clips_kept": 978,
+    "clips_total": 1230,
+    "overall_inventory_vs_per": {
+     "rho": 0.023252317602358383,
+     "p": 0.9083494621362572,
+     "n": 27
+    },
+    "retroflex_inventory_vs_rf_recall": {
+     "rho": 0.66738304763841,
+     "p": 0.006562071307165476,
+     "n": 15
+    },
+    "breathy_inventory_vs_br_recall": {
+     "rho": 0.0,
+     "p": 1.0,
+     "n": 9
+    }
+   },
+   "allosaurus": {
+    "clips_kept": 978,
+    "clips_total": 1230,
+    "overall_inventory_vs_per": {
+     "rho": -0.11381397563259629,
+     "p": 0.5719018551289856,
+     "n": 27
+    },
+    "retroflex_inventory_vs_rf_recall": {
+     "rho": 0.44410641090536895,
+     "p": 0.09723694863201515,
+     "n": 15
+    },
+    "breathy_inventory_vs_br_recall": {
+     "rho": 0.261605704275211,
+     "p": 0.4965270505901114,
+     "n": 9
+    }
+   }
+  },
+  "le_20s": {
+   "zipa_large": {
+    "clips_kept": 1169,
+    "clips_total": 1230,
+    "overall_inventory_vs_per": {
+     "rho": -0.001529757736997262,
+     "p": 0.9939579120952167,
+     "n": 27
+    },
+    "retroflex_inventory_vs_rf_recall": {
+     "rho": 0.7419408268023742,
+     "p": 0.0015410491421319259,
+     "n": 15
+    },
+    "breathy_inventory_vs_br_recall": {
+     "rho": 0.0,
+     "p": 1.0,
+     "n": 12
+    }
+   },
+   "allosaurus": {
+    "clips_kept": 1169,
+    "clips_total": 1230,
+    "overall_inventory_vs_per": {
+     "rho": -0.09821044671522422,
+     "p": 0.6260103482436362,
+     "n": 27
+    },
+    "retroflex_inventory_vs_rf_recall": {
+     "rho": 0.4422863026639536,
+     "p": 0.09877977661434093,
+     "n": 15
+    },
+    "breathy_inventory_vs_br_recall": {
+     "rho": 0.2952271113112233,
+     "p": 0.35154382007279783,
+     "n": 12
+    }
+   }
+  }
+ },
+ "dxh_priority": {
+  "zipa_large": {
+   "rf_tokens_added": 20,
+   "max_abs_delta_rf_recall": 0.013754545454545464,
+   "max_abs_delta_br_recall": 3.636363636363646e-05
+  },
+  "allosaurus": {
+   "rf_tokens_added": 20,
+   "max_abs_delta_rf_recall": 0.0070198952879581,
+   "max_abs_delta_br_recall": 0.002983116883116879
+  }
+ },
+ "permutation": {
+  "zipa_large": {
+   "overall_inventory_vs_per": {
+    "rho": 0.017441900477671905,
+    "p": 0.9311893267362659,
+    "n": 27,
+    "permutation": {
+     "observed_abs_rho": 0.017441900477671905,
+     "p_permutation": 0.9318613627727446,
+     "draws": 50000,
+     "seed": 42,
+     "n": 27
+    }
+   },
+   "retroflex_inventory_vs_rf_recall": {
+    "rho": 0.7528517213141738,
+    "p": 0.001197841262551781,
+    "n": 15,
+    "permutation": {
+     "observed_abs_rho": 0.7528517213141738,
+     "p_permutation": 0.0015599688006239876,
+     "draws": 50000,
+     "seed": 42,
+     "n": 15
+    }
+   },
+   "breathy_inventory_vs_br_recall": {
+    "rho": 0.0,
+    "p": 1.0,
+    "n": 12,
+    "permutation": {
+     "observed_abs_rho": 0.0,
+     "p_permutation": 1.0,
+     "draws": 50000,
+     "seed": 42,
+     "n": 12
+    }
+   }
+  },
+  "allosaurus": {
+   "overall_inventory_vs_per": {
+    "rho": -0.10035210754702038,
+    "p": 0.6184621257457781,
+    "n": 27,
+    "permutation": {
+     "observed_abs_rho": 0.10035210754702038,
+     "p_permutation": 0.6184676306473871,
+     "draws": 50000,
+     "seed": 42,
+     "n": 27
+    }
+   },
+   "retroflex_inventory_vs_rf_recall": {
+    "rho": 0.44410641090536895,
+    "p": 0.09723694863201515,
+    "n": 15,
+    "permutation": {
+     "observed_abs_rho": 0.44410641090536895,
+     "p_permutation": 0.0992980140397192,
+     "draws": 50000,
+     "seed": 42,
+     "n": 15
+    }
+   },
+   "breathy_inventory_vs_br_recall": {
+    "rho": 0.2952271113112233,
+    "p": 0.35154382007279783,
+    "n": 12,
+    "permutation": {
+     "observed_abs_rho": 0.2952271113112233,
+     "p_permutation": 0.34569308613827726,
+     "draws": 50000,
+     "seed": 42,
+     "n": 12
+    }
+   }
+  }
+ },
+ "partial": {
+  "zipa_large": {
+   "retroflex_inventory_vs_rf_recall_controlling_per": {
+    "rho_partial": 0.7073340116022213,
+    "p": 0.0031835853399730623,
+    "n": 15,
+    "control": "class PER"
+   },
+   "breathy_inventory_vs_br_recall_controlling_per": {
+    "rho_partial": 0.03577516963360035,
+    "p": 0.9121096101302939,
+    "n": 12,
+    "control": "class PER"
+   },
+   "retroflex_inventory_vs_class_per": {
+    "rho": -0.3818813079129867,
+    "p": 0.16013360492815712,
+    "n": 15
+   },
+   "rf_recall_vs_class_per": {
+    "rho": -0.5928571428571427,
+    "p": 0.019846421970181147,
+    "n": 15
+   }
+  },
+  "allosaurus": {
+   "retroflex_inventory_vs_rf_recall_controlling_per": {
+    "rho_partial": 0.4208685058618745,
+    "p": 0.1182394575583554,
+    "n": 15,
+    "control": "class PER"
+   },
+   "breathy_inventory_vs_br_recall_controlling_per": {
+    "rho_partial": 0.3073149739299416,
+    "p": 0.33121337904838655,
+    "n": 12,
+    "control": "class PER"
+   },
+   "retroflex_inventory_vs_class_per": {
+    "rho": 0.16184493525836102,
+    "p": 0.5644364895072917,
+    "n": 15
+   },
+   "rf_recall_vs_class_per": {
+    "rho": 0.44146577056219555,
+    "p": 0.09948088657775817,
+    "n": 15
+   }
+  }
+ },
+ "cross_model_agreement": {
+  "per_rank": {
+   "rho": 0.7736223567464703,
+   "p": 2.2184522743097425e-06,
+   "n": 27
+  },
+  "rf_recall_rank": {
+   "rho": 0.3878464462024147,
+   "p": 0.15316294231382446,
+   "n": 15
+  },
+  "br_recall_rank": {
+   "rho": 0.48122650318578786,
+   "p": 0.11321339846933906,
+   "n": 12
+  },
+  "per_level": {
+   "rho": 0.7736223567464703,
+   "p": 2.2184522743097425e-06,
+   "n": 27
+  },
+  "note": "rank agreement, descriptive; it does not test either model's accuracy"
+ }
+}

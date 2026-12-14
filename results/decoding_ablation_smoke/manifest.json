@@ -1,0 +1,34 @@
+{
+  "model_id": "C:\\Users\\singh\\AppData\\Local\\Temp\\opencode\\hf-models\\openai--whisper-small",
+  "transformers_version": "5.15.0",
+  "torch_version": "2.10.0+cpu",
+  "source_run": "results/forced_auto_validation_small",
+  "levers": [
+    "fallback",
+    "timestamps",
+    "cap_duration"
+  ],
+  "cap_table": {
+    "path": "configs/cap_table_validation.json",
+    "sha256": "c037df058b4fd79026b9aa3a89b599e9cd97d61ba2b7baaf9de734fc44771895"
+  },
+  "protocol": {
+    "path": "configs\\decoding_protocol_validation.json",
+    "sha256": "23ed779633b7de5660c37f2ddd33c6ad70e749b24cb95fad3d8414c5b0703846"
+  },
+  "fallback": {
+    "temperatures": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "compression_ratio_threshold": 1.35,
+    "logprob_threshold": null,
+    "note": "short-form still goes through generate_with_fallback in transformers 5.15; temperatures > 0 sample"
+  },
+  "clips_limit": 1,
+  "note": "one-clip smoke test only; not a result"
+}

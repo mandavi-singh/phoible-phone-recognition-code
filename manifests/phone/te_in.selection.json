@@ -1,0 +1,568 @@
+{
+ "config": "te_in",
+ "split": "test",
+ "group": "indic_core",
+ "policy_id": "phone_stage_v1",
+ "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+ "stop_reason": "category_target_met",
+ "n_sentences": 37,
+ "n_tokens_total": 4295,
+ "n_retroflex_total": 200,
+ "n_breathy_total": 32,
+ "n_recordings_over_30s": 1,
+ "n_g2p_failed": 17,
+ "g2p_failed_sentences": [
+  {
+   "sentence_id": 1675,
+   "source_file": "2464800702839720522.wav",
+   "row_index": 259,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1948,
+   "source_file": "3062518200130457471.wav",
+   "row_index": 275,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1960,
+   "source_file": "17964430555724765759.wav",
+   "row_index": 233,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1765,
+   "source_file": "4820816697937059047.wav",
+   "row_index": 337,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1937,
+   "source_file": "1155737170846284065.wav",
+   "row_index": 38,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1837,
+   "source_file": "3021184871434384877.wav",
+   "row_index": 273,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1980,
+   "source_file": "8440887448038191976.wav",
+   "row_index": 433,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1707,
+   "source_file": "12687447370749589600.wav",
+   "row_index": 73,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1838,
+   "source_file": "2782320235558085989.wav",
+   "row_index": 267,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1739,
+   "source_file": "13960821257127013763.wav",
+   "row_index": 108,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1991,
+   "source_file": "6955906662773915782.wav",
+   "row_index": 394,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1699,
+   "source_file": "2756092537124819949.wav",
+   "row_index": 265,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1671,
+   "source_file": "3905207007909365832.wav",
+   "row_index": 302,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1702,
+   "source_file": "13364127718692670507.wav",
+   "row_index": 95,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1869,
+   "source_file": "17972988491350510714.wav",
+   "row_index": 234,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1752,
+   "source_file": "5006738910208163750.wav",
+   "row_index": 344,
+   "error": "IndexError"
+  },
+  {
+   "sentence_id": 1977,
+   "source_file": "2819901188257576497.wav",
+   "row_index": 268,
+   "error": "IndexError"
+  }
+ ],
+ "n_test_rows": 472,
+ "n_unique_sentences_under_30s": 301,
+ "sentence_cap": 100,
+ "recordings": [
+  {
+   "sentence_id": 1767,
+   "source_file": "6361502901440803501.wav",
+   "row_index": 381,
+   "duration_s": 8.7,
+   "raw_transcription": "ధృవ కాంతిని చూడటానికి ఇది మంచి అవకాశాన్ని అందిస్తుంది, ఎందుకంటే ఆ సమయంలో ఆకాశం చీకటిగా ఉంటుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "dh rq w a k aa q t i n i c uu dx a tx aa n i k i i d i m a q c i a w a k aa sh aa n n i a q d i s t u q d i e q d u k a q tx ee aa s a m a y a q l oo aa k aa sh a q c ii k a tx i g aa u q tx u q d i",
+   "n_tokens": 89,
+   "n_retroflex": 5,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1911,
+   "source_file": "14278630414602056451.wav",
+   "row_index": 114,
+   "duration_s": 10.68,
+   "raw_transcription": "అదే విధంగా, షెంగెన్ వీసా ఉంటే మీరు షెంగెన్‌లో ఉండే ప్రతి దేశానికి వేరుగా వీసాను అప్లై చేయనవసరం లేదు. దీని వలన సమయం, డబ్బు మరియు కాగితాలను ఆదా చేయవచ్చు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a d ee w i dh a q g aa sx e q g e n w ii s aa u q tx ee m ii r u sx e q g e n l oo u q dx ee p r a t i d ee sh aa n i k i w ee r u g aa w ii s aa n u a p l ai c ee y a n a w a s a r a q l ee d u d ii n i w a l a n a s a m a y a q dx a b b u m a r i y u k aa g i t aa l a n u aa d aa c ee y a w a c c u",
+   "n_tokens": 136,
+   "n_retroflex": 5,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1691,
+   "source_file": "1367609604905402108.wav",
+   "row_index": 100,
+   "duration_s": 9.72,
+   "raw_transcription": "కొన్ని మార్గాల్లో, పెద్ద కంపెనీలు తమ స్వంత విమానాలను కలిగి ఉన్నాయి, కానీ ఇతర మార్గాలు  చిన్న సంస్థలకు ఒక సమస్య కలదు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "k o n n i m aa r g aa l l oo p e d d a k a q p e n ii l u t a m a s w a q t a w i m aa n aa l a n u k a l i g i u n n aa y i k aa n ii i t a r a m aa r g aa l u c i n n a s a q s th a l a k u o k a s a m a s y a k a l a d u",
+   "n_tokens": 106,
+   "n_retroflex": 0,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1826,
+   "source_file": "532458081983462055.wav",
+   "row_index": 353,
+   "duration_s": 8.4,
+   "raw_transcription": "ప్రమాదం జరిగిన తరువాత, గిబ్సన్ ఆసుపత్రికి తీసుకెళ్లబడ్డాడు కానీ కొంతసేపటికి తరువాత మరణించాడు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p r a m aa d a q j a r i g i n a t a r u w aa t a g i b s a n aa s u p a t r i k i t ii s u k e lx l a b a dx dx aa dx u k aa n ii k o q t a s ee p a tx i k i t a r u w aa t a m a r a nx i q c aa dx u",
+   "n_tokens": 92,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1910,
+   "source_file": "9369488952554756636.wav",
+   "row_index": 454,
+   "duration_s": 9.0,
+   "raw_transcription": "పారిసియన్‌లు ఉద్రేకంగా, మొరటుగా మరియు అహంకారంతో కూడుకొని ఉంటారని పేరు ఉంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p aa r i s i y a n l u u d r ee k a q g aa m o r a tx u g aa m a r i y u a h a q k aa r a q t oo k uu dx u k o n i u q tx aa r a n i p ee r u u q d i",
+   "n_tokens": 69,
+   "n_retroflex": 3,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1772,
+   "source_file": "12185150433001129739.wav",
+   "row_index": 53,
+   "duration_s": 5.4,
+   "raw_transcription": "అందువల్ల, కేవలం లేబుల్ వలే నోటేషన్ జోడించబడి ఉండవచ్చు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a q d u w a l l a k ee w a l a q l ee b u l w a l ee n oo tx ee sx a n j oo dx i q c a b a dx i u q dx a w a c c u",
+   "n_tokens": 52,
+   "n_retroflex": 5,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1856,
+   "source_file": "8713610288037699181.wav",
+   "row_index": 436,
+   "duration_s": 11.16,
+   "raw_transcription": "\"ఫిన్లాండ్ ఒక గొప్ప బోటింగ్ గమ్యం. \"\"వెయ్యి సరస్సుల భూమి\"\" లో సరస్సులతో పాటు మరియు తీరప్రాంత ద్వీపసమూహాలతో సహా వేలాది ద్వీపాలను కలిగి ఉంది.\"",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ph i n l aa q dx o k a g o p p a b oo tx i q g g a m y a q w e y y i s a r a s s u l a bh uu m i l oo s a r a s s u l a t oo p aa tx u m a r i y u t ii r a p r aa q t a d w ii p a s a m uu h aa l a t oo s a h aa w ee l aa d i d w ii p aa l a n u k a l i g i u q d i",
+   "n_tokens": 122,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1775,
+   "source_file": "9713497386384276489.wav",
+   "row_index": 462,
+   "duration_s": 12.96,
+   "raw_transcription": "వీడియో రికార్డింగ్ యొక్క ఉపయోగం సూక్ష్మ-వ్యక్తీకరణలు, ముఖ కదలికల వ్యాఖ్యానంలో ముఖ్యమైన ఆవిష్కరణలకు దారితీసింది, ఇవి కొన్ని మిల్లీ సెకన్ల పాటు ఉంటాయి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "w ii dx i y oo r i k aa r dx i q g y o k k a u p a y oo g a q s uu k sx m a bh a w y a k t ii k a r a nx a l u m u kh a k a d a l i k a l a w y aa kh y aa n a q l oo m u kh y a m ai n a aa w i sx k a r a nx a l a k u d aa r i t ii s i q d i i w i k o n n i m i l l ii s e k a n l a p aa tx u u q tx aa y i",
+   "n_tokens": 139,
+   "n_retroflex": 8,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1940,
+   "source_file": "585127260763939444.wav",
+   "row_index": 364,
+   "duration_s": 15.96,
+   "raw_transcription": "\"అన్ని విషయాలను పరిగణనలోకి తీసుకుంటే, మన పూర్వీకులు వారి \"\"ప్రోటీన్ సమస్యను\"\" ఈ రోజు పసరికగల మైదానం పై చింప్స్ చేసే విధంగానే పరిష్కరిస్తే మనం ఆశ్చర్యపోనవసరం లేదు.\"",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a n n i w i sx a y aa l a n u p a r i g a nx a n a l oo k i t ii s u k u q tx ee m a n a p uu r w ii k u l u w aa r i p r oo tx ii n s a m a s y a n u ii r oo j u p a s a r i k a g a l a m ai d aa n a q p ai c i q p s c ee s ee w i dh a q g aa n ee p a r i sx k a r i s t ee m a n a q aa sh c a r y a p oo n a w a s a r a q l ee d u",
+   "n_tokens": 152,
+   "n_retroflex": 5,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1823,
+   "source_file": "8374824616815826026.wav",
+   "row_index": 432,
+   "duration_s": 13.5,
+   "raw_transcription": "ట్రాఫిక్ ఫ్లో అనేది రెండు పాయింట్ల మధ్య వ్యక్తిగత డ్రైవర్ లు మరియు వేహికల్స్ యొక్క చలనాన్ని అధ్యయనం చేస్తుంది మరియు అవి ఒకరితో ఒకరు చేసే పరస్పర చర్యల గురించి అధ్యయనం చేస్తుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "tx r aa ph i k ph l oo a n ee d i r e q dx u p aa y i q tx l a m a dh y a w y a k t i g a t a dx r ai w a r l u m a r i y u w ee h i k a l s y o k k a c a l a n aa n n i a dh y a y a n a q c ee s t u q d i m a r i y u a w i o k a r i t oo o k a r u c ee s ee p a r a s p a r a c a r y a l a g u r i q c i a dh y a y a n a q c ee s t u q d i",
+   "n_tokens": 160,
+   "n_retroflex": 4,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1686,
+   "source_file": "17864488134762236870.wav",
+   "row_index": 232,
+   "duration_s": 13.44,
+   "raw_transcription": "ఫలితంగా, ఒక అడ్డంకిని అధిగమించడానికి కలిసి పనిచేసే సంస్థ ప్రక్రియ, వినియోగదారుని యొక్క అవసరానికి సేవలందించే కొత్త సృజనాత్మక ప్రక్రియకు దారితీస్తుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ph a l i t a q g aa o k a a dx dx a q k i n i a dh i g a m i q c a dx aa n i k i k a l i s i p a n i c ee s ee s a q s th a p r a k r i y a w i n i y oo g a d aa r u n i y o k k a a w a s a r aa n i k i s ee w a l a q d i q c ee k o t t a s rq j a n aa t m a k a p r a k r i y a k u d aa r i t ii s t u q d i",
+   "n_tokens": 145,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1740,
+   "source_file": "13681191449535524860.wav",
+   "row_index": 101,
+   "duration_s": 9.18,
+   "raw_transcription": "పిల్లల కోసం పిరమిడ్ సౌండ్ మరియు  లైట్ షో ఈ ప్రాంతంలో అత్యంత ఆసక్తికరమైన విషయాల్లో ఒకటిగా ఉంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p i l l a l a k oo s a q p i r a m i dx s ou q dx m a r i y u l ai tx sx oo ii p r aa q t a q l oo a t y a q t a aa s a k t i k a r a m ai n a w i sx a y aa l l oo o k a tx i g aa u q d i",
+   "n_tokens": 85,
+   "n_retroflex": 6,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1922,
+   "source_file": "14986941670305895682.wav",
+   "row_index": 132,
+   "duration_s": 8.7,
+   "raw_transcription": "ఈ సంప్రదాయానికి క్రైస్తవ వేదాంత వివరణలు ఉన్నాయి, కాని ఇది పూర్వ క్రైస్తవ స్ప్రింగు మరియు ప్రజనన శక్తి మతాచారం కావచ్చు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ii s a q p r a d aa y aa n i k i k r ai s t a w a w ee d aa q t a w i w a r a nx a l u u n n aa y i k aa n i i d i p uu r w a k r ai s t a w a s p a r i q g u m a r i y u p r a j a n a n a sh a k t i m a t aa c aa r a q k aa w a c c u",
+   "n_tokens": 110,
+   "n_retroflex": 1,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1678,
+   "source_file": "15833131373904173796.wav",
+   "row_index": 170,
+   "duration_s": 11.94,
+   "raw_transcription": "ఒలివర్ సాక్స్, తన పేపర్ ది ప్రెసిడెంట్ స్పీచ్ లో, మెదడు దెబ్బతినడం వల్ల స్పీచ్ అర్థం చేసుకోలేని వ్యక్తులు ఎంత నిజాయితీగా ఉన్నా కూడా, నిజాయితీని ఎలా అంచనా వేయగలుగుతున్నారో సూచించాడు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "o l i w a r s aa k s t a n a p ee p a r d i p r e s i dx e q tx s p ii c l oo m e d a dx u d e b b a t i n a dx a q w a l l a s p ii c a r th a q c ee s u k oo l ee n i w y a k t u l u e q t a n i j aa y i t ii g aa u n n aa k uu dx aa n i j aa y i t ii n i e l aa a q c a n aa w ee y a g a l u g u t u n n aa r oo s uu c i q c aa dx u",
+   "n_tokens": 153,
+   "n_retroflex": 6,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1955,
+   "source_file": "1540769994138946783.wav",
+   "row_index": 150,
+   "duration_s": 9.78,
+   "raw_transcription": "ఎమ్ఎస్ కేంద్ర నాడీ వ్యవస్థపై ప్రభావం చూపించే ఒక వ్యాధి, ఇది  మెదడు, వెన్నముక మరియు ఆప్టిక్ నరంతో  తయారవుతుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "e m e s k ee q d r a n aa dx ii w y a w a s th a p ai p r a bh aa w a q c uu p i q c ee o k a w y aa dh i i d i m e d a dx u w e n n a m u k a m a r i y u aa p tx i k n a r a q t oo t a y aa r a w u t u q d i",
+   "n_tokens": 96,
+   "n_retroflex": 3,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1822,
+   "source_file": "15295353908057347286.wav",
+   "row_index": 142,
+   "duration_s": 9.96,
+   "raw_transcription": "మొరాకో సుల్తాన్ ఈ నగరాన్ని దారు ల్-బదియాగా పునర్నిర్మించాడు అక్కడ వర్తక స్థావరాలను స్థాపించిన స్పానిష్ వర్తకులచే కాసాబ్లాంకా అనే పేరు పెట్టబడింది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m o r aa k oo s u l t aa n ii n a g a r aa n n i d aa r u l bh a b a d i y aa g aa p u n a r n i r m i q c aa dx u a k k a dx a w a r t a k a s th aa w a r aa l a n u s th aa p i q c i n a s p aa n i sx w a r t a k u l a c ee k aa s aa b l aa q k aa a n ee p ee r u p e tx tx a b a dx i q d i",
+   "n_tokens": 132,
+   "n_retroflex": 6,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1926,
+   "source_file": "16838871511448524526.wav",
+   "row_index": 195,
+   "duration_s": 8.52,
+   "raw_transcription": "సైకాలజీ సహా విజ్ఞాన శాస్త్రం యొక్క అన్ని విషయాలపై అరిస్టాటిల్ అభిప్రాయాలు అంగీకరించబడ్డాయి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s ai k aa l a j ii s a h aa w i j nj aa n a sh aa s t r a q y o k k a a n n i w i sx a y aa l a p ai a r i s tx aa tx i l a bh i p r aa y aa l u a q g ii k a r i q c a b a dx dx aa y i",
+   "n_tokens": 82,
+   "n_retroflex": 5,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1851,
+   "source_file": "7245347072305308672.wav",
+   "row_index": 403,
+   "duration_s": 8.52,
+   "raw_transcription": "రిప్ ప్రవాహాలు అనేవి బీచ్ నుండి విడిపోయే అలల నుండి వచ్చే ప్రవాహం, తరచుగా ఒక రీఫ్ లేదా సారూప్యత కలిగి ఉంటాయి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "r i p p r a w aa h aa l u a n ee w i b ii c n u q dx i w i dx i p oo y ee a l a l a n u q dx i w a c c ee p r a w aa h a q t a r a c u g aa o k a r ii ph l ee d aa s aa r uu p y a t a k a l i g i u q tx aa y i",
+   "n_tokens": 95,
+   "n_retroflex": 4,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1865,
+   "source_file": "4385304662879287232.wav",
+   "row_index": 318,
+   "duration_s": 13.62,
+   "raw_transcription": "సెయింట్ పీటర్స్ బర్గ్ క్రూజ్ లు పట్టణంలో సమయం ఉంటాయి. క్రూయిజ్ ప్రయాణీకులకు వీసా ఆవశ్యకతల నుంచి మినహాయింపు ఇవ్వబడుతుంది(నిబంధనలను చెక్ చేయండి).",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s e y i q tx p ii tx a r s b a r g k r uu j l u p a tx tx a nx a q l oo s a m a y a q u q tx aa y i k r uu y i j p r a y aa nx ii k u l a k u w ii s aa aa w a sh y a k a t a l a n u q c i m i n a h aa y i q p u i w w a b a dx u t u q d i n i b a q dh a n a l a n u c e k c ee y a q dx i",
+   "n_tokens": 132,
+   "n_retroflex": 9,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1868,
+   "source_file": "14366871298176005085.wav",
+   "row_index": 117,
+   "duration_s": 12.36,
+   "raw_transcription": "స్పెక్ట్రం యొక్క మరో చివర, ఒక వ్యక్తి గుర్తించలేని వ్యక్తిగా మారతాడు, అతడు లేదా ఆమె టీమ్ చేస్తున్న ప్రతిదానిని మార్చాలని మరియు దానిని తమ స్వంతం చేసుకోవాలని భావిస్తారు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s p e k tx r a q y o k k a m a r oo c i w a r a o k a w y a k t i g u r t i q c a l ee n i w y a k t i g aa m aa r a t aa dx u a t a dx u l ee d aa aa m e tx ii m c ee s t u n n a p r a t i d aa n i n i m aa r c aa l a n i m a r i y u d aa n i n i t a m a s w a q t a q c ee s u k oo w aa l a n i bh aa w i s t aa r u",
+   "n_tokens": 147,
+   "n_retroflex": 4,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1972,
+   "source_file": "15644939854989172096.wav",
+   "row_index": 162,
+   "duration_s": 9.6,
+   "raw_transcription": "చాలామంది ఈకలు కలిగి, ఎగరగలగటం వల్ల డైనోసార్లు గా వాటి గురించి ఆలోచించరు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c aa l aa m a q d i ii k a l u k a l i g i e g a r a g a l a g a tx a q w a l l a dx ai n oo s aa r l u g aa w aa tx i g u r i q c i aa l oo c i q c a r u",
+   "n_tokens": 71,
+   "n_retroflex": 3,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1956,
+   "source_file": "3549313472112581898.wav",
+   "row_index": 293,
+   "duration_s": 10.86,
+   "raw_transcription": "సరుకులను రవాణా చేయడానికి ఓడలను ఉపయోగించడం అనేది పెద్ద సమూహంలో  ప్రజలు మరియు సరుకులని  మహాసముద్రాల గుండా తరలించడానికి అత్యంత సమర్థవంతమైన మార్గం.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s a r u k u l a n u r a w aa nx aa c ee y a dx aa n i k i oo dx a l a n u u p a y oo g i q c a dx a q a n ee d i p e d d a s a m uu h a q l oo p r a j a l u m a r i y u s a r u k u l a n i m a h aa s a m u d r aa l a g u q dx aa t a r a l i q c a dx aa n i k i a t y a q t a s a m a r th a w a q t a m ai n a m aa r g a q",
+   "n_tokens": 150,
+   "n_retroflex": 6,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1660,
+   "source_file": "8870798912204795656.wav",
+   "row_index": 440,
+   "duration_s": 9.06,
+   "raw_transcription": "రొమాంటిక్ వాదంలో సాంస్కృతిక నిర్ణయాల్లో పెద్ద అంశం కలదు, గోతే, ఫిచ్టే, ష్లేగెల్ వంటి రచయితల నుండి తీసుకోబడింది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "r o m aa q tx i k w aa d a q l oo s aa q s k rq t i k a n i r nx a y aa l l oo p e d d a a q sh a q k a l a d u g oo t ee ph i c tx ee sx l ee g e l w a q tx i r a c a y i t a l a n u q dx i t ii s u k oo b a dx i q d i",
+   "n_tokens": 99,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1963,
+   "source_file": "16209426280289805124.wav",
+   "row_index": 181,
+   "duration_s": 15.06,
+   "raw_transcription": "తడి బట్టలు ఇస్త్రీ చేయడం వల్ల ఆరడానికి సహాపడుతుంది. చాలా హోటళ్లలో గదిలో ఒక్కటీ లేనప్పటికీ, అరువు మీద ఇస్త్రీ పెట్టె మరియు ఇస్త్రీ బోర్డు దొరుకుతాయి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "t a dx i b a tx tx a l u i s t r ii c ee y a dx a q w a l l a aa r a dx aa n i k i s a h aa p a dx u t u q d i c aa l aa h oo tx a lx l a l oo g a d i l oo o k k a tx ii l ee n a p p a tx i k ii a r u w u m ii d a i s t r ii p e tx tx e m a r i y u i s t r ii b oo r dx u d o r u k u t aa y i",
+   "n_tokens": 131,
+   "n_retroflex": 13,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1878,
+   "source_file": "18223934985184821833.wav",
+   "row_index": 239,
+   "duration_s": 12.12,
+   "raw_transcription": "చర్చి యొక్క కేంద్ర అధికారం రోమ్‌లో వెయ్యి సంవత్సరాలుగా ఉంది మరియు ఈ అధికారం,  డబ్బు ఈ సిద్ధాంతాన్ని నెరవేరుస్తుందా అని చాలా మంది ప్రశ్నించాడానికి దారితీసింది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c a r c i y o k k a k ee q d r a a dh i k aa r a q r oo m l oo w e y y i s a q w a t s a r aa l u g aa u q d i m a r i y u ii a dh i k aa r a q dx a b b u ii s i d dh aa q t aa n n i n e r a w ee r u s t u q d aa a n i c aa l aa m a q d i p r a sh n i q c aa dx aa n i k i d aa r i t ii s i q d i",
+   "n_tokens": 136,
+   "n_retroflex": 2,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1798,
+   "source_file": "7910613929952732400.wav",
+   "row_index": 417,
+   "duration_s": 9.36,
+   "raw_transcription": "పాత రోజుల్లో, షో  టాక్ రేడియోపై దృష్టి కేంద్రీకరించిన దీర్ఘకాలం నడిచే  ఇంటర్నెట్ రేడియో సైట్ టోగినెట్ రేడియోలో మాత్రమే వచ్చేది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p aa t a r oo j u l l oo sx oo tx aa k r ee dx i y oo p ai d rq sx tx i k ee q d r ii k a r i q c i n a d ii r gh a k aa l a q n a dx i c ee i q tx a r n e tx r ee dx i y oo s ai tx tx oo g i n e tx r ee dx i y oo l oo m aa t r a m ee w a c c ee d i",
+   "n_tokens": 106,
+   "n_retroflex": 13,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1971,
+   "source_file": "4524168784709627062.wav",
+   "row_index": 324,
+   "duration_s": 11.94,
+   "raw_transcription": "అధిక గాలులు, వడగళ్లు, అధిక అవపాతాలు, మరియు అడవి మంటలు అనేవి ఉరుములు, టోర్నాడ్ లు, జలప్రవాహాలు మరియు తుఫానులు వంటి తీవ్రమైన వాతావరణ ప్రభావాలు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a dh i k a g aa l u l u w a dx a g a lx l u a dh i k a a w a p aa t aa l u m a r i y u a dx a w i m a q tx a l u a n ee w i u r u m u l u tx oo r n aa dx l u j a l a p r a w aa h aa l u m a r i y u t u ph aa n u l u w a q tx i t ii w r a m ai n a w aa t aa w a r a nx a p r a bh aa w aa l u",
+   "n_tokens": 132,
+   "n_retroflex": 8,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1689,
+   "source_file": "10291149870624674262.wav",
+   "row_index": 8,
+   "duration_s": 16.32,
+   "raw_transcription": "ఐరోపా సాపేక్షంగా చిన్నదే కాని అనేక స్వతంత్ర దేశాలతో కూడిన ఖండం. సాధారణ పరిస్థితుల్లో, అనేక దేశాల్లో ప్రయాణించడం అంటే, వీసా అప్లికేషన్ లు మరియు పాస్ పోర్ట్ నియంత్రణ ద్వారా అనేకసార్లు వెళ్లాల్సి ఉంటుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ai r oo p aa s aa p ee k sx a q g aa c i n n a d ee k aa n i a n ee k a s w a t a q t r a d ee sh aa l a t oo k uu dx i n a kh a q dx a q s aa dh aa r a nx a p a r i s th i t u l l oo a n ee k a d ee sh aa l l oo p r a y aa nx i q c a dx a q a q tx ee w ii s aa a p l i k ee sx a n l u m a r i y u p aa s p oo r tx n i y a q t r a nx a d w aa r aa a n ee k a s aa r l u w e lx l aa l s i u q tx u q d i",
+   "n_tokens": 177,
+   "n_retroflex": 12,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1974,
+   "source_file": "11785526232364778972.wav",
+   "row_index": 41,
+   "duration_s": 6.66,
+   "raw_transcription": "అదే దృక్పథంతో పాటు, పురుషులు మోకాళ్ళను కప్పి ఉంచే ప్యాంటును ధరించాలి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a d ee d rq k p a th a q t oo p aa tx u p u r u sx u l u m oo k aa lx lx a n u k a p p i u q c ee p y aa q tx u n u dh a r i q c aa l i",
+   "n_tokens": 60,
+   "n_retroflex": 5,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1841,
+   "source_file": "13179158985429870175.wav",
+   "row_index": 91,
+   "duration_s": 14.64,
+   "raw_transcription": "పైన ఉన్న స్పష్టమైన, అందమైన ఆకాశం అలాగే చుట్టుపక్కల ఉన్న అనేక పర్వతాలు తప్ప మరేమీ కనిపించవు. గుహ లోపల నుండి బయటి ప్రదేశం చాలా తక్కువగా కనిపిస్తుంది, శబ్దాలు చాలా తక్కువగా వినపడతాయి.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "p ai n a u n n a s p a sx tx a m ai n a a q d a m ai n a aa k aa sh a q a l aa g ee c u tx tx u p a k k a l a u n n a a n ee k a p a r w a t aa l u t a p p a m a r ee m ii k a n i p i q c a w u g u h a l oo p a l a n u q dx i b a y a tx i p r a d ee sh a q c aa l aa t a k k u w a g aa k a n i p i s t u q d i sh a b d aa l u c aa l aa t a k k u w a g aa w i n a p a dx a t aa y i",
+   "n_tokens": 175,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1942,
+   "source_file": "8945461003856142849.wav",
+   "row_index": 441,
+   "duration_s": 11.58,
+   "raw_transcription": "మేము మా ఇళ్ళు మొక్కలతోనే నిర్మిస్తాము మరియు మొక్కల నుండే బట్టలు తయారు చేస్తాము. మేము తినే ఆహారం చాలా వరకు మొక్కలే. మొక్కలు లేకుండా జంతువులు మనుగడ సాగించలేవు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m ee m u m aa i lx lx u m o k k a l a t oo n ee n i r m i s t aa m u m a r i y u m o k k a l a n u q dx ee b a tx tx a l u t a y aa r u c ee s t aa m u m ee m u t i n ee aa h aa r a q c aa l aa w a r a k u m o k k a l ee m o k k a l u l ee k u q dx aa j a q t u w u l u m a n u g a dx a s aa g i q c a l ee w u",
+   "n_tokens": 142,
+   "n_retroflex": 7,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1677,
+   "source_file": "547679913808775392.wav",
+   "row_index": 357,
+   "duration_s": 7.62,
+   "raw_transcription": "నేడు, రెక్కలు ముడుచలేని ఒకే ఒక కీటకాలు డ్రాగన్ ఈగలు మరియు మేయీలు.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "n ee dx u r e k k a l u m u dx u c a l ee n i o k ee o k a k ii tx a k aa l u dx r aa g a n ii g a l u m a r i y u m ee y ii l u",
+   "n_tokens": 58,
+   "n_retroflex": 4,
+   "n_breathy": 0
+  },
+  {
+   "sentence_id": 1925,
+   "source_file": "17587084290265303516.wav",
+   "row_index": 215,
+   "duration_s": 9.48,
+   "raw_transcription": "చేసిన పని ఎక్కువగా సిద్ధాంతంగానే ఉంది, కాని ధనుస్సు గెలాక్సీ చేసిన పరిశీలనలను ఉన్నటుగా భావించడానికి ఈ కార్యక్రమం వ్రాయబడింది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "c ee s i n a p a n i e k k u w a g aa s i d dh aa q t a q g aa n ee u q d i k aa n i dh a n u s s u g e l aa k s ii c ee s i n a p a r i sh ii l a n a l a n u u n n a tx u g aa bh aa w i q c a dx aa n i k i ii k aa r y a k r a m a q w r aa y a b a dx i q d i",
+   "n_tokens": 118,
+   "n_retroflex": 3,
+   "n_breathy": 3
+  },
+  {
+   "sentence_id": 1934,
+   "source_file": "12996576979011201856.wav",
+   "row_index": 79,
+   "duration_s": 14.16,
+   "raw_transcription": "సాధారణంగా మీరు ఎల్లప్పుడూ పర్యాటకుల మరియు విక్రేతల శబ్దం వింటారు . ధ్వని మరియు కాంతి యొక్క కథ అనేది ఒక కథ పుస్తకం లాంటిది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "s aa dh aa r a nx a q g aa m ii r u e l l a p p u dx uu p a r y aa tx a k u l a m a r i y u w i k r ee t a l a sh a b d a q w i q tx aa r u dh w a n i m a r i y u k aa q t i y o k k a k a th a a n ee d i o k a k a th a p u s t a k a q l aa q tx i d i",
+   "n_tokens": 115,
+   "n_retroflex": 5,
+   "n_breathy": 2
+  },
+  {
+   "sentence_id": 1830,
+   "source_file": "6932484482317401893.wav",
+   "row_index": 393,
+   "duration_s": 10.74,
+   "raw_transcription": "అధికార పార్టీ, సౌత్ వెస్ట్ ఆఫ్రికా పీపుల్స్ ఆర్గనైజేషన్ (ఎస్‌డబల్యూ‌ఏ‌పి‌ఓ) కూడా పార్లమెంటు ఎన్నికలలో మెజారిటీని నిలుపుకుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "a dh i k aa r a p aa r tx ii s ou t w e s tx aa ph r i k aa p ii p u l s aa r g a n ai j ee sx a n e s dx a b a l y uu ee p i oo k uu dx aa p aa r l a m e q tx u e n n i k a l a l oo m e j aa r i tx ii n i n i l u p u k u q d i",
+   "n_tokens": 100,
+   "n_retroflex": 7,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1958,
+   "source_file": "15656332356470558037.wav",
+   "row_index": 163,
+   "duration_s": 14.22,
+   "raw_transcription": "ఈ నగరం, దేశంలోని ఇతర నగరాలకు పూర్తిగా విరుద్ధమైనది, ఎందుకంటే అది ఎక్కువగా ఆఫ్రికన్ శైలి కంటే అరబిక్ శైలి కలిగి ఉంటుంది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "ii n a g a r a q d ee sh a q l oo n i i t a r a n a g a r aa l a k u p uu r t i g aa w i r u d dh a m ai n a d i e q d u k a q tx ee a d i e k k u w a g aa aa ph r i k a n sh ai l i k a q tx ee a r a b i k sh ai l i k a l i g i u q tx u q d i",
+   "n_tokens": 111,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  },
+  {
+   "sentence_id": 1666,
+   "source_file": "225249299859956464.wav",
+   "row_index": 253,
+   "duration_s": 9.6,
+   "raw_transcription": "మీరు మీ స్వంతం ఆలోచనలతో కాకుండా ప్రభుత్వాల సలహా కూడా తీసుకోవాలని అనుకోవచ్చు, అయితే వారి సలహా వారి పౌరుల కోసం రూపొందించబడింది.",
+   "reference_alphabet": "cls",
+   "reference_tokens": "m ii r u m ii s w a q t a q aa l oo c a n a l a t oo k aa k u q dx aa p r a bh u t w aa l a s a l a h aa k uu dx aa t ii s u k oo w aa l a n i a n u k oo w a c c u a y i t ee w aa r i s a l a h aa w aa r i p ou r u l a k oo s a q r uu p o q d i q c a b a dx i q d i",
+   "n_tokens": 120,
+   "n_retroflex": 3,
+   "n_breathy": 1
+  }
+ ],
+ "note": "Selection uses reference text only. No recognizer output exists at this stage. Category counts are reference tokens in the study alphabet (CLS for Indic, espeak-ng IPA for controls), not PHOIBLE inventory counts."
+}

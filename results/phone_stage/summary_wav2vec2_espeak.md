@@ -1,0 +1,29 @@
+| language | group | n_sentences | per | rf_accuracy | br_accuracy |
+|---|---|---|---|---|---|
+| Arabic | overall_control | 50 | 0.2250 | - | - |
+| Assamese | indic_core | 53 | 0.1883 | 0.0343 | 0.0000 |
+| Bengali | indic_core | 42 | 0.1890 | 0.0488 | 0.0000 |
+| Danish | overall_control | 50 | 0.2651 | - | - |
+| Finnish | overall_control | 50 | 0.0974 | - | - |
+| Gujarati | indic_core | 48 | 0.1665 | 0.0099 | 0.0000 |
+| Modern Hebrew | overall_control | 50 | 0.3382 | - | - |
+| Hindi-Urdu | indic_core | 67 | 0.1595 | 0.0519 | 0.0000 |
+| Hungarian | overall_control | 50 | 0.0819 | - | - |
+| Armenian | structural_control | 50 | 0.1004 | - | - |
+| Indonesian | overall_control | 50 | 0.1109 | - | - |
+| Kannada | indic_core | 27 | 0.1562 | 0.1188 | 0.0000 |
+| Malayalam | indic_core | 25 | 0.2296 | 0.1713 | 0.0000 |
+| Marathi | indic_core | 32 | 0.1990 | 0.0796 | 0.0000 |
+| Norwegian | structural_control | 50 | 0.1447 | - | - |
+| Nepali | indic_core | 44 | 0.1830 | 0.0159 | 0.0000 |
+| Oriya | indic_core | 33 | 0.2290 | 0.0150 | 0.0000 |
+| Punjabi | indic_core | 64 | 0.2455 | 0.1344 | 0.0000 |
+| Russian | structural_control | 37 | 0.1238 | 0.8700 | - |
+| Sindhi | structural_control | 46 | 0.1891 | 0.0941 | 0.0000 |
+| Swedish | overall_control | 50 | 0.1310 | - | - |
+| Tamil | indic_core | 25 | 0.2684 | 0.1831 | - |
+| Telugu | indic_core | 37 | 0.1553 | 0.2200 | 0.0000 |
+| Thai | overall_control | 50 | 0.4408 | - | - |
+| Turkish | overall_control | 50 | 0.1101 | - | - |
+| Urdu | structural_control | 50 | 0.1403 | 0.0505 | - |
+| Vietnamese | overall_control | 50 | 0.2849 | - | - |

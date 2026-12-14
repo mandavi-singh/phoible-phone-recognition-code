@@ -1,0 +1,12 @@
+{
+ "config": "sd_in",
+ "manifest": "manifests\\phone\\sd_in.csv",
+ "n_clips": 46,
+ "n_unique_sentences": 46,
+ "n_tokens_total": 5546,
+ "n_retroflex_total": 202,
+ "n_breathy_total": 27,
+ "audio_mb": 36.09,
+ "wall_seconds": 302.2,
+ "parquet_deleted": true
+}

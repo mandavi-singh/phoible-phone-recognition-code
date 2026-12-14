@@ -1,0 +1,52 @@
+{
+ "model": "zipa_large",
+ "clips_per_language": 12,
+ "languages": {
+  "ta_in": {
+   "clips": 12,
+   "shipped_rows_matched": 12,
+   "a_vs_b_mismatches": 0,
+   "a_vs_shipped_mismatches": 0,
+   "missing_in_b": [],
+   "missing_in_shipped": [],
+   "run_ids": [
+    "79fe3981780a604b"
+   ],
+   "config_sha256": [
+    "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+   ],
+   "examples": []
+  },
+  "ru_ru": {
+   "clips": 12,
+   "shipped_rows_matched": 12,
+   "a_vs_b_mismatches": 0,
+   "a_vs_shipped_mismatches": 0,
+   "missing_in_b": [],
+   "missing_in_shipped": [],
+   "run_ids": [
+    "680c7ecac4861e73"
+   ],
+   "config_sha256": [
+    "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+   ],
+   "examples": []
+  },
+  "vi_vn": {
+   "clips": 12,
+   "shipped_rows_matched": 12,
+   "a_vs_b_mismatches": 0,
+   "a_vs_shipped_mismatches": 0,
+   "missing_in_b": [],
+   "missing_in_shipped": [],
+   "run_ids": [
+    "68926b00bbe74e58"
+   ],
+   "config_sha256": [
+    "a6370e0a1aab2a1513201ed86203088c27331bf91c46918462713014eadb251b"
+   ],
+   "examples": []
+  }
+ },
+ "all_reproducible": true
+}

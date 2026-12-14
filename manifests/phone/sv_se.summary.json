@@ -1,0 +1,12 @@
+{
+ "config": "sv_se",
+ "manifest": "manifests\\phone\\sv_se.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 4946,
+ "n_retroflex_total": 18,
+ "n_breathy_total": 0,
+ "audio_mb": 32.08,
+ "wall_seconds": 310.6,
+ "parquet_deleted": true
+}

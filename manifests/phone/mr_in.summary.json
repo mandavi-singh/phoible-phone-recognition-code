@@ -1,0 +1,12 @@
+{
+ "config": "mr_in",
+ "manifest": "manifests\\phone\\mr_in.csv",
+ "n_clips": 32,
+ "n_unique_sentences": 32,
+ "n_tokens_total": 3643,
+ "n_retroflex_total": 201,
+ "n_breathy_total": 70,
+ "audio_mb": 26.09,
+ "wall_seconds": 306.4,
+ "parquet_deleted": true
+}

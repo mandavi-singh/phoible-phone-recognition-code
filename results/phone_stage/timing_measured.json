@@ -1,0 +1,51 @@
+{
+ "zipa_large": {
+  "clips": 1230,
+  "median_s": 2.01,
+  "p95_s": 3.79,
+  "max_s": 8.49,
+  "sum_min": 43.9,
+  "median_under_60s": 2.01,
+  "p95_under_60s": 3.79,
+  "n_stall_clips": 0,
+  "stall_clips": [],
+  "wall_minutes": 34.6
+ },
+ "allosaurus": {
+  "clips": 1230,
+  "median_s": 1.78,
+  "p95_s": 4.09,
+  "max_s": 2631.56,
+  "sum_min": 102.2,
+  "median_under_60s": 1.78,
+  "p95_under_60s": 4.07,
+  "n_stall_clips": 4,
+  "stall_clips": [
+   {
+    "fleurs_config": "fi_fi",
+    "clip_id": "3aeb9db5c2616824",
+    "decode_seconds": 2631.556,
+    "duration_s": 13.8
+   },
+   {
+    "fleurs_config": "hi_in",
+    "clip_id": "eb99c9a22caa7e97",
+    "decode_seconds": 810.473,
+    "duration_s": 8.04
+   },
+   {
+    "fleurs_config": "he_il",
+    "clip_id": "5be1f5cc1dc8b6f9",
+    "decode_seconds": 78.229,
+    "duration_s": 14.64
+   },
+   {
+    "fleurs_config": "he_il",
+    "clip_id": "7b4ac8b0dcd15a67",
+    "decode_seconds": 62.697,
+    "duration_s": 9.84
+   }
+  ],
+  "wall_minutes": 105.4
+ }
+}

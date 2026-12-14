@@ -1,0 +1,12 @@
+{
+ "config": "he_il",
+ "manifest": "manifests\\phone\\he_il.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 4145,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 27.75,
+ "wall_seconds": 235.1,
+ "parquet_deleted": true
+}

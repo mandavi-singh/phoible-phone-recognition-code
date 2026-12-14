@@ -1,0 +1,4 @@
+group,n_languages,per_pooled,per_median,rf_n_languages_scored,rf_pooled,rf_median,br_n_languages_scored,br_pooled,br_median
+indic_core,12,0.2382,0.233,12,0.1545,0.1542,11,0.0671,0.0412
+overall_control,10,0.3229,0.2895,0,,,0,,
+structural_control,5,0.2351,0.2331,3,0.1078,0.0707,1,0.1481,0.1481

@@ -1,0 +1,12 @@
+{
+ "config": "hu_hu",
+ "manifest": "manifests\\phone\\hu_hu.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5409,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 35.7,
+ "wall_seconds": 175.6,
+ "parquet_deleted": true
+}

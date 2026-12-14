@@ -1,0 +1,118 @@
+{
+ "model": "wav2vec2_espeak",
+ "model_id": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+ "status": "post-hoc third recognizer extension; not part of the frozen two-model primary result",
+ "language_mode": "agnostic (no language id is an input)",
+ "languages": 27,
+ "clips": 1230,
+ "reference_tokens": 147498,
+ "groups": {
+  "indic_core": {
+   "languages": 12,
+   "clips": 497,
+   "class_per_pooled": 0.19557116549075645,
+   "class_per_mean_over_languages": 0.1974416666666667,
+   "rf": {
+    "correct": 261,
+    "total": 2556,
+    "recall": 0.10211267605633803
+   },
+   "br": {
+    "correct": 0,
+    "total": 835,
+    "recall": 0.0
+   }
+  },
+  "structural_control": {
+   "languages": 5,
+   "clips": 233,
+   "class_per_pooled": 0.13850771202734458,
+   "class_per_mean_over_languages": 0.13966,
+   "rf": {
+    "correct": 198,
+    "total": 501,
+    "recall": 0.39520958083832336
+   },
+   "br": {
+    "correct": 0,
+    "total": 27,
+    "recall": 0.0
+   }
+  },
+  "overall_control": {
+   "languages": 10,
+   "clips": 500,
+   "class_per_pooled": 0.23327269301716932,
+   "class_per_mean_over_languages": 0.20853000000000002,
+   "rf": {
+    "correct": 0,
+    "total": 0,
+    "recall": null
+   },
+   "br": {
+    "correct": 0,
+    "total": 0,
+    "recall": null
+   }
+  }
+ },
+ "correlations": {
+  "note": "three correlations; report all three and do not select the significant one",
+  "overall_inventory": {
+   "x": "phoible_inventory_size",
+   "y": "per",
+   "rho": 0.0538,
+   "p": 0.789659,
+   "n_languages": 27,
+   "confirmatory": true
+  },
+  "retroflex": {
+   "x": "phoible_retroflex_phones",
+   "y": "rf_accuracy",
+   "rho": 0.1618,
+   "p": 0.564436,
+   "n_languages": 15,
+   "confirmatory": false
+  },
+  "breathy": {
+   "x": "phoible_breathy_phones",
+   "y": "br_accuracy",
+   "rho": null,
+   "p": null,
+   "n_languages": 12,
+   "confirmatory": false
+  }
+ },
+ "comparison": {
+  "zipa_large:indic_core": {
+   "class_per_pooled": 0.16590631776368667,
+   "rf_recall": 0.5688575899843505,
+   "br_recall": 0.0011976047904191617
+  },
+  "zipa_large:structural_control": {
+   "class_per_pooled": 0.1233328882717368,
+   "rf_recall": 0.3852295409181637,
+   "br_recall": 0.0
+  },
+  "zipa_large:overall_control": {
+   "class_per_pooled": 0.24305145915777193,
+   "rf_recall": null,
+   "br_recall": null
+  },
+  "allosaurus:indic_core": {
+   "class_per_pooled": 0.23824635884611947,
+   "rf_recall": 0.15453834115805948,
+   "br_recall": 0.06706586826347305
+  },
+  "allosaurus:structural_control": {
+   "class_per_pooled": 0.2350949476607562,
+   "rf_recall": 0.10778443113772455,
+   "br_recall": 0.14814814814814814
+  },
+  "allosaurus:overall_control": {
+   "class_per_pooled": 0.32289904772415534,
+   "rf_recall": null,
+   "br_recall": null
+  }
+ }
+}

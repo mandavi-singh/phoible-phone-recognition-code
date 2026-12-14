@@ -1,0 +1,12 @@
+model,role,fleurs_config,group,q_positions,aligned_to_vowel,aligned_to_vowel_share,with_nasal_mark,deleted
+zipa_large,primary,as_in,indic_core,24,2,0.08333333333333333,0,2
+zipa_large,primary,bn_in,indic_core,48,1,0.020833333333333332,0,1
+zipa_large,primary,gu_in,indic_core,174,4,0.022988505747126436,1,66
+zipa_large,primary,hi_in,indic_core,248,8,0.03225806451612903,4,123
+zipa_large,primary,kn_in,indic_core,76,0,0.0,0,0
+zipa_large,primary,ml_in,indic_core,76,0,0.0,0,1
+zipa_large,primary,mr_in,indic_core,74,0,0.0,0,19
+zipa_large,primary,ne_np,indic_core,15,0,0.0,0,7
+zipa_large,primary,or_in,indic_core,29,0,0.0,0,0
+zipa_large,primary,pa_in,indic_core,226,19,0.084070796460177,2,111
+zipa_large,primary,te_in,indic_core,198,1,0.005050505050505051,0,9

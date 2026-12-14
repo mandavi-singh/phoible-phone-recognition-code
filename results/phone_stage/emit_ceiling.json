@@ -1,0 +1,613 @@
+{
+ "note": "Read-only emit ceiling. 'unavailable' is not zero recall: the symbol cannot be written (vocabulary) or was never written in this sample. Post-hoc aspiration (voiced obstruent + mark or following h) is notation, not a corrected primary score.",
+ "models": {
+  "zipa_large": {
+   "vocab_file": "tokens.txt",
+   "vocab_sha256": "f8e042a0c9130532b22d03ec7cae2f75a23fbec70c450c31a8efb51787b2b8fe",
+   "vocab_entries": 123,
+   "vocab_retroflex": [
+    "\u0256",
+    "\u026d",
+    "\u0273",
+    "\u027b",
+    "\u027d",
+    "\u0282",
+    "\u0288",
+    "\u0290"
+   ],
+   "vocab_breathy_direct": [],
+   "vocab_breathy_standalone_marks": [
+    "\u02b0"
+   ],
+   "vocab_voiced_obstruent_bases": [
+    "b",
+    "d",
+    "g",
+    "v",
+    "z",
+    "\u0256",
+    "\u025f",
+    "\u0263",
+    "\u0281",
+    "\u0292",
+    "\u029d"
+   ],
+   "breathy_vocab_mode": "compositional",
+   "vocab_bare_h": [
+    "h",
+    "\u0266"
+   ],
+   "hypothesis_tokens": 135291,
+   "class_counts": {
+    "V": 57918,
+    "C": 75296,
+    "RF": 2075,
+    "BR": 2
+   },
+   "emitted_retroflex_symbols": {
+    "\u0288": 759,
+    "\u0256": 342,
+    "\u0273": 330,
+    "\u0282": 226,
+    "\u026d": 213,
+    "\u027d": 59,
+    "\u0288\u02d0": 33,
+    "\u0288\u02b0": 30,
+    "\u0290": 29,
+    "\u027b": 28,
+    "\u026d\u02d0": 20,
+    "\u0282\u02b0": 3,
+    "\u0256\u02d0": 3
+   },
+   "emitted_retroflex_any_base_total": 2075,
+   "emitted_retroflex_class_total": 2075,
+   "languages_with_any_retroflex_class": 16,
+   "emitted_breathy_symbols": {
+    "b\u02b0": 1,
+    "g\u02b0": 1
+   },
+   "emitted_breathy_any_mark_total": 2,
+   "emitted_breathy_class_total": 2,
+   "languages_with_any_breathy_class": 2,
+   "voiced_obstruent_followed_by_h": 19,
+   "per_language": {
+    "ar_eg": {
+     "rf": 0,
+     "br": 0
+    },
+    "as_in": {
+     "rf": 36,
+     "br": 0
+    },
+    "bn_in": {
+     "rf": 70,
+     "br": 0
+    },
+    "da_dk": {
+     "rf": 0,
+     "br": 0
+    },
+    "fi_fi": {
+     "rf": 0,
+     "br": 0
+    },
+    "gu_in": {
+     "rf": 155,
+     "br": 0
+    },
+    "he_il": {
+     "rf": 0,
+     "br": 0
+    },
+    "hi_in": {
+     "rf": 140,
+     "br": 0
+    },
+    "hu_hu": {
+     "rf": 0,
+     "br": 0
+    },
+    "hy_am": {
+     "rf": 0,
+     "br": 0
+    },
+    "id_id": {
+     "rf": 1,
+     "br": 0
+    },
+    "kn_in": {
+     "rf": 188,
+     "br": 0
+    },
+    "ml_in": {
+     "rf": 285,
+     "br": 0
+    },
+    "mr_in": {
+     "rf": 108,
+     "br": 0
+    },
+    "nb_no": {
+     "rf": 0,
+     "br": 0
+    },
+    "ne_np": {
+     "rf": 77,
+     "br": 1
+    },
+    "or_in": {
+     "rf": 60,
+     "br": 1
+    },
+    "pa_in": {
+     "rf": 180,
+     "br": 0
+    },
+    "ru_ru": {
+     "rf": 64,
+     "br": 0
+    },
+    "sd_in": {
+     "rf": 167,
+     "br": 0
+    },
+    "sv_se": {
+     "rf": 0,
+     "br": 0
+    },
+    "ta_in": {
+     "rf": 248,
+     "br": 0
+    },
+    "te_in": {
+     "rf": 207,
+     "br": 0
+    },
+    "th_th": {
+     "rf": 0,
+     "br": 0
+    },
+    "tr_tr": {
+     "rf": 0,
+     "br": 0
+    },
+    "ur_pk": {
+     "rf": 89,
+     "br": 0
+    },
+    "vi_vn": {
+     "rf": 0,
+     "br": 0
+    }
+   },
+   "retroflex_status": "available",
+   "breathy_status": "available"
+  },
+  "allosaurus": {
+   "vocab_file": "phone.txt",
+   "vocab_sha256": "bfe6cd8566c2c3a158da6134ba0d067d179123f6adfcac8ea9c7e44671423848",
+   "vocab_entries": 229,
+   "vocab_retroflex": [
+    "t\u0282",
+    "t\u0282\u02b0",
+    "\u0256\u0324",
+    "\u0273",
+    "\u027b",
+    "\u027b\u0329",
+    "\u027d",
+    "\u0282",
+    "\u0288",
+    "\u0290"
+   ],
+   "vocab_breathy_direct": [
+    "b\u0324",
+    "d\u0361\u0292\u0324",
+    "\u0256\u0324",
+    "\u0261\u0324"
+   ],
+   "vocab_breathy_standalone_marks": [],
+   "vocab_voiced_obstruent_bases": [
+    "b",
+    "b\u02b2",
+    "b\u02b2j",
+    "b\u02b7",
+    "b\u02bc",
+    "b\u02d0",
+    "b\u031e",
+    "b\u0324",
+    "b\u0325",
+    "d",
+    "d\u0292",
+    "d\u02b2",
+    "d\u02d0",
+    "d\u031a",
+    "d\u0325",
+    "d\u032a",
+    "d\u032f",
+    "d\u0361z",
+    "d\u0361\u0291",
+    "d\u0361\u0292",
+    "d\u0361\u0292\u02d0",
+    "d\u0361\u0292\u0324",
+    "g",
+    "g\u02b2",
+    "g\u02b2j",
+    "g\u02b7",
+    "g\u02d0",
+    "v",
+    "v\u02b2",
+    "v\u02b7",
+    "v\u02d0",
+    "v\u031e",
+    "v\u031e\u02b2",
+    "z",
+    "zj",
+    "z\u02b2",
+    "z\u032a",
+    "\u0256\u0324",
+    "\u025f",
+    "\u0261",
+    "\u0261\u02b2",
+    "\u0261\u0324",
+    "\u0261\u0325",
+    "\u0263",
+    "\u0263j",
+    "\u0281",
+    "\u0281\u031d",
+    "\u0292",
+    "\u0292\u0361\u0263",
+    "\u029d"
+   ],
+   "breathy_vocab_mode": "direct_token",
+   "vocab_bare_h": [
+    "h",
+    "\u0266"
+   ],
+   "hypothesis_tokens": 120884,
+   "class_counts": {
+    "C": 62478,
+    "V": 55713,
+    "BR": 547,
+    "RF": 2146
+   },
+   "emitted_retroflex_symbols": {
+    "\u0273": 1415,
+    "\u0282": 700,
+    "\u0256\u0324": 250,
+    "\u0290": 27,
+    "\u027b": 4
+   },
+   "emitted_retroflex_any_base_total": 2396,
+   "emitted_retroflex_class_total": 2146,
+   "languages_with_any_retroflex_class": 14,
+   "emitted_breathy_symbols": {
+    "\u0256\u0324": 250,
+    "b\u0324": 226,
+    "\u0261\u0324": 71
+   },
+   "emitted_breathy_any_mark_total": 547,
+   "emitted_breathy_class_total": 547,
+   "languages_with_any_breathy_class": 11,
+   "voiced_obstruent_followed_by_h": 17,
+   "per_language": {
+    "ar_eg": {
+     "rf": 0,
+     "br": 0
+    },
+    "as_in": {
+     "rf": 0,
+     "br": 29
+    },
+    "bn_in": {
+     "rf": 0,
+     "br": 43
+    },
+    "da_dk": {
+     "rf": 0,
+     "br": 0
+    },
+    "fi_fi": {
+     "rf": 0,
+     "br": 0
+    },
+    "gu_in": {
+     "rf": 203,
+     "br": 55
+    },
+    "he_il": {
+     "rf": 0,
+     "br": 0
+    },
+    "hi_in": {
+     "rf": 179,
+     "br": 95
+    },
+    "hu_hu": {
+     "rf": 0,
+     "br": 0
+    },
+    "hy_am": {
+     "rf": 0,
+     "br": 0
+    },
+    "id_id": {
+     "rf": 0,
+     "br": 0
+    },
+    "kn_in": {
+     "rf": 119,
+     "br": 30
+    },
+    "ml_in": {
+     "rf": 113,
+     "br": 0
+    },
+    "mr_in": {
+     "rf": 226,
+     "br": 49
+    },
+    "nb_no": {
+     "rf": 227,
+     "br": 0
+    },
+    "ne_np": {
+     "rf": 53,
+     "br": 32
+    },
+    "or_in": {
+     "rf": 140,
+     "br": 64
+    },
+    "pa_in": {
+     "rf": 328,
+     "br": 0
+    },
+    "ru_ru": {
+     "rf": 77,
+     "br": 0
+    },
+    "sd_in": {
+     "rf": 198,
+     "br": 53
+    },
+    "sv_se": {
+     "rf": 0,
+     "br": 0
+    },
+    "ta_in": {
+     "rf": 83,
+     "br": 0
+    },
+    "te_in": {
+     "rf": 129,
+     "br": 34
+    },
+    "th_th": {
+     "rf": 0,
+     "br": 0
+    },
+    "tr_tr": {
+     "rf": 0,
+     "br": 0
+    },
+    "ur_pk": {
+     "rf": 71,
+     "br": 63
+    },
+    "vi_vn": {
+     "rf": 0,
+     "br": 0
+    }
+   },
+   "retroflex_status": "available",
+   "breathy_status": "available"
+  },
+  "wav2vec2_espeak": {
+   "vocab_file": "vocab.json",
+   "vocab_sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0",
+   "vocab_entries": 388,
+   "vocab_retroflex": [
+    "\u0256",
+    "\u0256\u02b0",
+    "\u026d",
+    "\u026d\u02b2",
+    "\u0273",
+    "\u027b",
+    "\u027d",
+    "\u0282",
+    "\u0282\u02b2",
+    "\u0288",
+    "\u0288\u02b0",
+    "\u0290"
+   ],
+   "vocab_breathy_direct": [
+    "b\u02b0",
+    "d\u02b0",
+    "d\u02b0\u02d0",
+    "\u0256\u02b0",
+    "\u025f\u02b0",
+    "\u0261\u02b0"
+   ],
+   "vocab_breathy_standalone_marks": [],
+   "vocab_voiced_obstruent_bases": [
+    "b",
+    "b\u02b0",
+    "b\u02b2",
+    "b\u02d0",
+    "d",
+    "dZ",
+    "d[",
+    "d^",
+    "dz\u02d0",
+    "d\u0291",
+    "d\u0291\u02b2",
+    "d\u0292",
+    "d\u0292\u02b2",
+    "d\u0292\u02d0",
+    "d\u02b0",
+    "d\u02b0\u02d0",
+    "d\u02b2",
+    "d\u02b2\u02b2",
+    "d\u02d0",
+    "d\u02e4",
+    "d\u02e4d\u02e4",
+    "v",
+    "v\u02b2",
+    "z",
+    "\u0256",
+    "\u0256\u02b0",
+    "\u025f",
+    "\u025f\u02b0",
+    "\u025f\u02d0",
+    "\u0261",
+    "\u0261\u02b0",
+    "\u0261\u02b2",
+    "\u0261\u02d0",
+    "\u0263",
+    "\u0281",
+    "\u0292",
+    "\u0292\u02b2",
+    "\u029d"
+   ],
+   "breathy_vocab_mode": "direct_token",
+   "vocab_bare_h": [
+    "h"
+   ],
+   "hypothesis_tokens": 134277,
+   "class_counts": {
+    "C": 76005,
+    "V": 57595,
+    "RF": 677
+   },
+   "emitted_retroflex_symbols": {
+    "\u0256": 261,
+    "\u026d": 160,
+    "\u026d\u02b2": 139,
+    "\u0288": 90,
+    "\u0290": 19,
+    "\u027b": 6,
+    "\u0273": 2
+   },
+   "emitted_retroflex_any_base_total": 677,
+   "emitted_retroflex_class_total": 677,
+   "languages_with_any_retroflex_class": 23,
+   "emitted_breathy_symbols": {},
+   "emitted_breathy_any_mark_total": 0,
+   "emitted_breathy_class_total": 0,
+   "languages_with_any_breathy_class": 0,
+   "voiced_obstruent_followed_by_h": 102,
+   "per_language": {
+    "ar_eg": {
+     "rf": 0,
+     "br": 0
+    },
+    "as_in": {
+     "rf": 30,
+     "br": 0
+    },
+    "bn_in": {
+     "rf": 21,
+     "br": 0
+    },
+    "da_dk": {
+     "rf": 0,
+     "br": 0
+    },
+    "fi_fi": {
+     "rf": 0,
+     "br": 0
+    },
+    "gu_in": {
+     "rf": 2,
+     "br": 0
+    },
+    "he_il": {
+     "rf": 3,
+     "br": 0
+    },
+    "hi_in": {
+     "rf": 19,
+     "br": 0
+    },
+    "hu_hu": {
+     "rf": 1,
+     "br": 0
+    },
+    "hy_am": {
+     "rf": 1,
+     "br": 0
+    },
+    "id_id": {
+     "rf": 2,
+     "br": 0
+    },
+    "kn_in": {
+     "rf": 29,
+     "br": 0
+    },
+    "ml_in": {
+     "rf": 86,
+     "br": 0
+    },
+    "mr_in": {
+     "rf": 18,
+     "br": 0
+    },
+    "nb_no": {
+     "rf": 0,
+     "br": 0
+    },
+    "ne_np": {
+     "rf": 3,
+     "br": 0
+    },
+    "or_in": {
+     "rf": 6,
+     "br": 0
+    },
+    "pa_in": {
+     "rf": 37,
+     "br": 0
+    },
+    "ru_ru": {
+     "rf": 180,
+     "br": 0
+    },
+    "sd_in": {
+     "rf": 28,
+     "br": 0
+    },
+    "sv_se": {
+     "rf": 2,
+     "br": 0
+    },
+    "ta_in": {
+     "rf": 87,
+     "br": 0
+    },
+    "te_in": {
+     "rf": 71,
+     "br": 0
+    },
+    "th_th": {
+     "rf": 11,
+     "br": 0
+    },
+    "tr_tr": {
+     "rf": 18,
+     "br": 0
+    },
+    "ur_pk": {
+     "rf": 11,
+     "br": 0
+    },
+    "vi_vn": {
+     "rf": 11,
+     "br": 0
+    }
+   },
+   "retroflex_status": "available",
+   "breathy_status": "unavailable_not_emitted"
+  }
+ }
+}

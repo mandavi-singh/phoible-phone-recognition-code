@@ -1,0 +1,46 @@
+{
+  "source": "C:\\Users\\singh\\Documents\\Phoible\\reproduction-run\\coverage-study\\results\\alignment_scores.json",
+  "checks": [
+    {
+      "language": "hin",
+      "model": "ZIPA-large",
+      "category": "RF",
+      "n_reference_tokens": 36,
+      "pct_correct": 91.7,
+      "expected_tokens": 36,
+      "expected_pct": 91.7,
+      "matches": true
+    },
+    {
+      "language": "ben",
+      "model": "ZIPA-large",
+      "category": "RF",
+      "n_reference_tokens": 105,
+      "pct_correct": 18.1,
+      "expected_tokens": 105,
+      "expected_pct": 18.1,
+      "matches": true
+    },
+    {
+      "language": "hin",
+      "model": "ZIPA-large",
+      "category": "BR",
+      "n_reference_tokens": 78,
+      "pct_correct": 0.0,
+      "expected_tokens": 78,
+      "expected_pct": 0.0,
+      "matches": true
+    },
+    {
+      "language": "ben",
+      "model": "ZIPA-large",
+      "category": "BR",
+      "n_reference_tokens": 84,
+      "pct_correct": 0.0,
+      "expected_tokens": 84,
+      "expected_pct": 0.0,
+      "matches": true
+    }
+  ],
+  "all_passed": true
+}

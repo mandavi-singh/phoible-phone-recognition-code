@@ -1,0 +1,15 @@
+{
+ "generated": "2026-12-05",
+ "purpose": "phone-stage structural language table; no ASR/TTS criterion used",
+ "n_languages": 27,
+ "groups": {
+  "indic_core": 12,
+  "structural_control": 5,
+  "overall_control": 10
+ },
+ "notes": {
+  "retroflex": "PHOIBLE phone base in \u0288\u0256\u0273\u0282\u0290\u026d\u027b\u027d or U+0322; count is distinct phones",
+  "breathy": "voiced obstruent base with \u02b0/\u02b1/U+0324, excluding devoiced U+0325/U+030A",
+  "coverage": "phoible inventory = largest inventory for the ISO6393 code, as in the coverage study"
+ }
+}

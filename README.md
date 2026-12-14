@@ -1,14 +1,14 @@
 # Integrated PHOIBLE → multilingual ASR/TTS research pipeline
 
-> **Public code and notebook scope.** This repository contains the research
-> implementation, configuration files, tests and the annotated research notebook.
-> It deliberately does **not** ship FLEURS/IndicTTS audio, model checkpoints,
-> generated result tables, unpublished paper source, or the supervisor progress
-> report. Data and results remain in the private working project because of size,
-> upstream licensing and pre-submission review. Paths in `configs/local.example.yaml`
-> are placeholders; copy that file to `configs/local.yaml` and point it to your own
-> local data and model assets. Commands that require data will not run in a fresh
-> clone until those assets are supplied.
+> **Public research repository.** This repository contains the research
+> implementation, configuration files, tests, annotated notebook, generated
+> result tables, frozen manifests, the PHOIBLE source table and the supervisor
+> experiment report. Large FLEURS audio and ZIPA model checkpoints are published
+> as assets on the repository's **Releases** page; see
+> `DATA_AND_RELEASE_ASSETS.md` and `SHA256SUMS.txt`. The unpublished paper
+> source, LaTeX drafts and gated IndicTTS pilot audio are not redistributed.
+> Paths in `configs/local.example.yaml` are placeholders; copy that file to
+> `configs/local.yaml` and point it to your own local data and model assets.
 
 This project extends the original local PHOIBLE studies, especially:
 

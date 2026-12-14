@@ -1,0 +1,1979 @@
+{
+ "note": "read-only audit; any change to the scorer is a separate, disclosed frozen-definition fix",
+ "models": {
+  "zipa_large": {
+   "tokens_scored": 135291,
+   "category_counts": {
+    "vowel": 57918,
+    "other": 75296,
+    "retroflex": 2075,
+    "breathy": 2
+   },
+   "distinct_other_tokens": 95,
+   "top_other_50": [
+    {
+     "phone": "n",
+     "count": 7285,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "k",
+     "count": 6520,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    },
+    {
+     "phone": "t",
+     "count": 6048,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "r",
+     "count": 5306,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R"
+    },
+    {
+     "phone": "m",
+     "count": 5018,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER M"
+    },
+    {
+     "phone": "s",
+     "count": 4962,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER S"
+    },
+    {
+     "phone": "l",
+     "count": 4340,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "j",
+     "count": 3354,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER J"
+    },
+    {
+     "phone": "d",
+     "count": 3233,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER D"
+    },
+    {
+     "phone": "p",
+     "count": 2966,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER P"
+    },
+    {
+     "phone": "t̪",
+     "count": 2814,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "b",
+     "count": 2675,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER B"
+    },
+    {
+     "phone": "ɾ",
+     "count": 2269,
+     "codepoints": "U+027E",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "phone": "ʃ",
+     "count": 1823,
+     "codepoints": "U+0283",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ESH"
+    },
+    {
+     "phone": "h",
+     "count": 1709,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER H"
+    },
+    {
+     "phone": "g",
+     "count": 1661,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER G"
+    },
+    {
+     "phone": "d̪",
+     "count": 1497,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER D"
+    },
+    {
+     "phone": "v",
+     "count": 1163,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER V"
+    },
+    {
+     "phone": "ŋ",
+     "count": 1147,
+     "codepoints": "U+014B",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ENG"
+    },
+    {
+     "phone": "ʋ",
+     "count": 1087,
+     "codepoints": "U+028B",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER V WITH HOOK"
+    },
+    {
+     "phone": "n̪",
+     "count": 980,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "ʒ",
+     "count": 940,
+     "codepoints": "U+0292",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER EZH"
+    },
+    {
+     "phone": "z",
+     "count": 848,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER Z"
+    },
+    {
+     "phone": "f",
+     "count": 786,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER F"
+    },
+    {
+     "phone": "w",
+     "count": 546,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER W"
+    },
+    {
+     "phone": "kʰ",
+     "count": 517,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    },
+    {
+     "phone": "l̪",
+     "count": 476,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "ɕ",
+     "count": 405,
+     "codepoints": "U+0255",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER C WITH CURL"
+    },
+    {
+     "phone": "s̪",
+     "count": 350,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER S"
+    },
+    {
+     "phone": "x",
+     "count": 334,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER X"
+    },
+    {
+     "phone": "tʰ",
+     "count": 327,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "pʰ",
+     "count": 216,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER P"
+    },
+    {
+     "phone": "ɲ",
+     "count": 162,
+     "codepoints": "U+0272",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N WITH LEFT HOOK"
+    },
+    {
+     "phone": "ɕʰ",
+     "count": 156,
+     "codepoints": "U+0255+U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER C WITH CURL"
+    },
+    {
+     "phone": "ʑ",
+     "count": 122,
+     "codepoints": "U+0291",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER Z WITH CURL"
+    },
+    {
+     "phone": "ʃʰ",
+     "count": 115,
+     "codepoints": "U+0283+U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ESH"
+    },
+    {
+     "phone": "œ",
+     "count": 89,
+     "codepoints": "U+0153",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LIGATURE OE"
+    },
+    {
+     "phone": "ʔ",
+     "count": 86,
+     "codepoints": "U+0294",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN LETTER GLOTTAL STOP"
+    },
+    {
+     "phone": "l̴",
+     "count": 85,
+     "codepoints": "U+0334",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "lʲ",
+     "count": 79,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "kː",
+     "count": 74,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    },
+    {
+     "phone": "tː",
+     "count": 66,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "nʲ",
+     "count": 57,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "q",
+     "count": 46,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER Q"
+    },
+    {
+     "phone": "tʲ",
+     "count": 45,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "ɟ",
+     "count": 44,
+     "codepoints": "U+025F",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE"
+    },
+    {
+     "phone": "nː",
+     "count": 34,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "ɾ̪",
+     "count": 26,
+     "codepoints": "U+027E+U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "phone": "dʲ",
+     "count": 26,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER D"
+    },
+    {
+     "phone": "ð",
+     "count": 25,
+     "codepoints": "U+00F0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ETH"
+    }
+   ],
+   "mark_inventory": [
+    {
+     "codepoint": "U+02D0",
+     "char": "ː",
+     "count": 9795,
+     "name": "MODIFIER LETTER TRIANGULAR COLON"
+    },
+    {
+     "codepoint": "U+032A",
+     "char": "̪",
+     "count": 6160,
+     "name": "COMBINING BRIDGE BELOW"
+    },
+    {
+     "codepoint": "U+0254",
+     "char": "ɔ",
+     "count": 4566,
+     "name": "LATIN SMALL LETTER OPEN O"
+    },
+    {
+     "codepoint": "U+0259",
+     "char": "ə",
+     "count": 4196,
+     "name": "LATIN SMALL LETTER SCHWA"
+    },
+    {
+     "codepoint": "U+025B",
+     "char": "ɛ",
+     "count": 3765,
+     "name": "LATIN SMALL LETTER OPEN E"
+    },
+    {
+     "codepoint": "U+026A",
+     "char": "ɪ",
+     "count": 2612,
+     "name": "LATIN LETTER SMALL CAPITAL I"
+    },
+    {
+     "codepoint": "U+027E",
+     "char": "ɾ",
+     "count": 2297,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "codepoint": "U+0283",
+     "char": "ʃ",
+     "count": 1959,
+     "name": "LATIN SMALL LETTER ESH"
+    },
+    {
+     "codepoint": "U+02B0",
+     "char": "ʰ",
+     "count": 1407,
+     "name": "MODIFIER LETTER SMALL H"
+    },
+    {
+     "codepoint": "U+014B",
+     "char": "ŋ",
+     "count": 1147,
+     "name": "LATIN SMALL LETTER ENG"
+    },
+    {
+     "codepoint": "U+028B",
+     "char": "ʋ",
+     "count": 1088,
+     "name": "LATIN SMALL LETTER V WITH HOOK"
+    },
+    {
+     "codepoint": "U+0251",
+     "char": "ɑ",
+     "count": 952,
+     "name": "LATIN SMALL LETTER ALPHA"
+    },
+    {
+     "codepoint": "U+0292",
+     "char": "ʒ",
+     "count": 940,
+     "name": "LATIN SMALL LETTER EZH"
+    },
+    {
+     "codepoint": "U+0288",
+     "char": "ʈ",
+     "count": 822,
+     "name": "LATIN SMALL LETTER T WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+028A",
+     "char": "ʊ",
+     "count": 650,
+     "name": "LATIN SMALL LETTER UPSILON"
+    },
+    {
+     "codepoint": "U+0255",
+     "char": "ɕ",
+     "count": 569,
+     "name": "LATIN SMALL LETTER C WITH CURL"
+    },
+    {
+     "codepoint": "U+026F",
+     "char": "ɯ",
+     "count": 547,
+     "name": "LATIN SMALL LETTER TURNED M"
+    },
+    {
+     "codepoint": "U+0303",
+     "char": "̃",
+     "count": 354,
+     "name": "COMBINING TILDE"
+    },
+    {
+     "codepoint": "U+0256",
+     "char": "ɖ",
+     "count": 345,
+     "name": "LATIN SMALL LETTER D WITH TAIL"
+    },
+    {
+     "codepoint": "U+02B2",
+     "char": "ʲ",
+     "count": 337,
+     "name": "MODIFIER LETTER SMALL J"
+    },
+    {
+     "codepoint": "U+0273",
+     "char": "ɳ",
+     "count": 330,
+     "name": "LATIN SMALL LETTER N WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+0268",
+     "char": "ɨ",
+     "count": 318,
+     "name": "LATIN SMALL LETTER I WITH STROKE"
+    },
+    {
+     "codepoint": "U+0250",
+     "char": "ɐ",
+     "count": 297,
+     "name": "LATIN SMALL LETTER TURNED A"
+    },
+    {
+     "codepoint": "U+026D",
+     "char": "ɭ",
+     "count": 233,
+     "name": "LATIN SMALL LETTER L WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+0282",
+     "char": "ʂ",
+     "count": 229,
+     "name": "LATIN SMALL LETTER S WITH HOOK"
+    },
+    {
+     "codepoint": "U+028C",
+     "char": "ʌ",
+     "count": 225,
+     "name": "LATIN SMALL LETTER TURNED V"
+    },
+    {
+     "codepoint": "U+00F8",
+     "char": "ø",
+     "count": 201,
+     "name": "LATIN SMALL LETTER O WITH STROKE"
+    },
+    {
+     "codepoint": "U+0272",
+     "char": "ɲ",
+     "count": 162,
+     "name": "LATIN SMALL LETTER N WITH LEFT HOOK"
+    },
+    {
+     "codepoint": "U+00E6",
+     "char": "æ",
+     "count": 147,
+     "name": "LATIN SMALL LETTER AE"
+    },
+    {
+     "codepoint": "U+0291",
+     "char": "ʑ",
+     "count": 122,
+     "name": "LATIN SMALL LETTER Z WITH CURL"
+    },
+    {
+     "codepoint": "U+0153",
+     "char": "œ",
+     "count": 89,
+     "name": "LATIN SMALL LIGATURE OE"
+    },
+    {
+     "codepoint": "U+0294",
+     "char": "ʔ",
+     "count": 86,
+     "name": "LATIN LETTER GLOTTAL STOP"
+    },
+    {
+     "codepoint": "U+0334",
+     "char": "̴",
+     "count": 85,
+     "name": "COMBINING TILDE OVERLAY"
+    },
+    {
+     "codepoint": "U+0264",
+     "char": "ɤ",
+     "count": 60,
+     "name": "LATIN SMALL LETTER RAMS HORN"
+    },
+    {
+     "codepoint": "U+027D",
+     "char": "ɽ",
+     "count": 59,
+     "name": "LATIN SMALL LETTER R WITH TAIL"
+    },
+    {
+     "codepoint": "U+025F",
+     "char": "ɟ",
+     "count": 47,
+     "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE"
+    },
+    {
+     "codepoint": "U+0290",
+     "char": "ʐ",
+     "count": 29,
+     "name": "LATIN SMALL LETTER Z WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+027B",
+     "char": "ɻ",
+     "count": 28,
+     "name": "LATIN SMALL LETTER TURNED R WITH HOOK"
+    },
+    {
+     "codepoint": "U+00F0",
+     "char": "ð",
+     "count": 25,
+     "name": "LATIN SMALL LETTER ETH"
+    },
+    {
+     "codepoint": "U+0263",
+     "char": "ɣ",
+     "count": 22,
+     "name": "LATIN SMALL LETTER GAMMA"
+    },
+    {
+     "codepoint": "U+028F",
+     "char": "ʏ",
+     "count": 21,
+     "name": "LATIN LETTER SMALL CAPITAL Y"
+    },
+    {
+     "codepoint": "U+0281",
+     "char": "ʁ",
+     "count": 13,
+     "name": "LATIN LETTER SMALL CAPITAL INVERTED R"
+    },
+    {
+     "codepoint": "U+03B8",
+     "char": "θ",
+     "count": 7,
+     "name": "GREEK SMALL LETTER THETA"
+    },
+    {
+     "codepoint": "U+0280",
+     "char": "ʀ",
+     "count": 5,
+     "name": "LATIN LETTER SMALL CAPITAL R"
+    }
+   ],
+   "aspiration_mark_but_not_breathy": {
+    "voiced_obstruent": [],
+    "retroflex_base_other": [
+     {
+      "phone": "ʈʰ",
+      "count": 30
+     },
+     {
+      "phone": "ʂʰ",
+      "count": 3
+     }
+    ],
+    "sonorant_or_voiceless": [
+     {
+      "phone": "kʰ",
+      "count": 517
+     },
+     {
+      "phone": "tʰ",
+      "count": 327
+     },
+     {
+      "phone": "pʰ",
+      "count": 216
+     },
+     {
+      "phone": "ɕʰ",
+      "count": 156
+     },
+     {
+      "phone": "ʃʰ",
+      "count": 115
+     },
+     {
+      "phone": "sʰ",
+      "count": 18
+     },
+     {
+      "phone": "fʰ",
+      "count": 14
+     },
+     {
+      "phone": "xʰ",
+      "count": 4
+     },
+     {
+      "phone": "hʰ",
+      "count": 3
+     },
+     {
+      "phone": "kʰː",
+      "count": 1
+     },
+     {
+      "phone": "t̪ʰ",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "allosaurus": {
+   "tokens_scored": 120884,
+   "category_counts": {
+    "other": 62478,
+    "vowel": 55713,
+    "breathy": 547,
+    "retroflex": 2146
+   },
+   "distinct_other_tokens": 61,
+   "top_other_50": [
+    {
+     "phone": "n",
+     "count": 6088,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "k",
+     "count": 5089,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    },
+    {
+     "phone": "l",
+     "count": 5040,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "s",
+     "count": 4962,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER S"
+    },
+    {
+     "phone": "m",
+     "count": 4878,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER M"
+    },
+    {
+     "phone": "t̪",
+     "count": 3783,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "ɾ",
+     "count": 3709,
+     "codepoints": "U+027E",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "phone": "t",
+     "count": 3053,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "p",
+     "count": 2796,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER P"
+    },
+    {
+     "phone": "b",
+     "count": 2685,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER B"
+    },
+    {
+     "phone": "j",
+     "count": 2360,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER J"
+    },
+    {
+     "phone": "d",
+     "count": 1623,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER D"
+    },
+    {
+     "phone": "r",
+     "count": 1502,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R"
+    },
+    {
+     "phone": "ŋ",
+     "count": 1219,
+     "codepoints": "U+014B",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ENG"
+    },
+    {
+     "phone": "f",
+     "count": 1173,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER F"
+    },
+    {
+     "phone": "t̪ʰ",
+     "count": 1130,
+     "codepoints": "U+032A+U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "ɡ",
+     "count": 1060,
+     "codepoints": "U+0261",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER SCRIPT G"
+    },
+    {
+     "phone": "l̪",
+     "count": 954,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "v",
+     "count": 945,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER V"
+    },
+    {
+     "phone": "w",
+     "count": 895,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER W"
+    },
+    {
+     "phone": "h",
+     "count": 731,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER H"
+    },
+    {
+     "phone": "s̪",
+     "count": 702,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER S"
+    },
+    {
+     "phone": "d̪",
+     "count": 605,
+     "codepoints": "U+032A",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER D"
+    },
+    {
+     "phone": "x",
+     "count": 586,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER X"
+    },
+    {
+     "phone": "kʰ",
+     "count": 533,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    },
+    {
+     "phone": "tʰ",
+     "count": 531,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "ʃ",
+     "count": 514,
+     "codepoints": "U+0283",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ESH"
+    },
+    {
+     "phone": "z",
+     "count": 502,
+     "codepoints": "ASCII",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER Z"
+    },
+    {
+     "phone": "ɕ",
+     "count": 432,
+     "codepoints": "U+0255",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER C WITH CURL"
+    },
+    {
+     "phone": "lʲ",
+     "count": 248,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "ɟ",
+     "count": 235,
+     "codepoints": "U+025F",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE"
+    },
+    {
+     "phone": "ʁ",
+     "count": 217,
+     "codepoints": "U+0281",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN LETTER SMALL CAPITAL INVERTED R"
+    },
+    {
+     "phone": "ʔ",
+     "count": 203,
+     "codepoints": "U+0294",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN LETTER GLOTTAL STOP"
+    },
+    {
+     "phone": "pʰ",
+     "count": 156,
+     "codepoints": "U+02B0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": true,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER P"
+    },
+    {
+     "phone": "ɹ",
+     "count": 130,
+     "codepoints": "U+0279",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER TURNED R"
+    },
+    {
+     "phone": "ʝ",
+     "count": 126,
+     "codepoints": "U+029D",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER J WITH CROSSED-TAIL"
+    },
+    {
+     "phone": "ɲ",
+     "count": 111,
+     "codepoints": "U+0272",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N WITH LEFT HOOK"
+    },
+    {
+     "phone": "ɹ̩",
+     "count": 105,
+     "codepoints": "U+0279+U+0329",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER TURNED R"
+    },
+    {
+     "phone": "ʏ",
+     "count": 98,
+     "codepoints": "U+028F",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN LETTER SMALL CAPITAL Y"
+    },
+    {
+     "phone": "lː",
+     "count": 96,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER L"
+    },
+    {
+     "phone": "ʒ",
+     "count": 92,
+     "codepoints": "U+0292",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER EZH"
+    },
+    {
+     "phone": "ð",
+     "count": 90,
+     "codepoints": "U+00F0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER ETH"
+    },
+    {
+     "phone": "œ",
+     "count": 81,
+     "codepoints": "U+0153",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LIGATURE OE"
+    },
+    {
+     "phone": "tː",
+     "count": 66,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER T"
+    },
+    {
+     "phone": "ɾʲ",
+     "count": 66,
+     "codepoints": "U+027E+U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "phone": "ʋ",
+     "count": 53,
+     "codepoints": "U+028B",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER V WITH HOOK"
+    },
+    {
+     "phone": "zʲ",
+     "count": 34,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": true,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER Z"
+    },
+    {
+     "phone": "mʲ",
+     "count": 29,
+     "codepoints": "U+02B2",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER M"
+    },
+    {
+     "phone": "nː",
+     "count": 23,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER N"
+    },
+    {
+     "phone": "kː",
+     "count": 22,
+     "codepoints": "U+02D0",
+     "base_retroflex": false,
+     "base_voiced_obstruent": false,
+     "has_aspiration_mark": false,
+     "has_retroflex_hook": false,
+     "name": "LATIN SMALL LETTER K"
+    }
+   ],
+   "mark_inventory": [
+    {
+     "codepoint": "U+032A",
+     "char": "̪",
+     "count": 7174,
+     "name": "COMBINING BRIDGE BELOW"
+    },
+    {
+     "codepoint": "U+027E",
+     "char": "ɾ",
+     "count": 3775,
+     "name": "LATIN SMALL LETTER R WITH FISHHOOK"
+    },
+    {
+     "codepoint": "U+02D0",
+     "char": "ː",
+     "count": 3763,
+     "name": "MODIFIER LETTER TRIANGULAR COLON"
+    },
+    {
+     "codepoint": "U+026A",
+     "char": "ɪ",
+     "count": 3559,
+     "name": "LATIN LETTER SMALL CAPITAL I"
+    },
+    {
+     "codepoint": "U+0259",
+     "char": "ə",
+     "count": 2810,
+     "name": "LATIN SMALL LETTER SCHWA"
+    },
+    {
+     "codepoint": "U+02B0",
+     "char": "ʰ",
+     "count": 2350,
+     "name": "MODIFIER LETTER SMALL H"
+    },
+    {
+     "codepoint": "U+00E6",
+     "char": "æ",
+     "count": 1998,
+     "name": "LATIN SMALL LETTER AE"
+    },
+    {
+     "codepoint": "U+025B",
+     "char": "ɛ",
+     "count": 1847,
+     "name": "LATIN SMALL LETTER OPEN E"
+    },
+    {
+     "codepoint": "U+0254",
+     "char": "ɔ",
+     "count": 1448,
+     "name": "LATIN SMALL LETTER OPEN O"
+    },
+    {
+     "codepoint": "U+0273",
+     "char": "ɳ",
+     "count": 1415,
+     "name": "LATIN SMALL LETTER N WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+014B",
+     "char": "ŋ",
+     "count": 1219,
+     "name": "LATIN SMALL LETTER ENG"
+    },
+    {
+     "codepoint": "U+0261",
+     "char": "ɡ",
+     "count": 1131,
+     "name": "LATIN SMALL LETTER SCRIPT G"
+    },
+    {
+     "codepoint": "U+0252",
+     "char": "ɒ",
+     "count": 1025,
+     "name": "LATIN SMALL LETTER TURNED ALPHA"
+    },
+    {
+     "codepoint": "U+0282",
+     "char": "ʂ",
+     "count": 700,
+     "name": "LATIN SMALL LETTER S WITH HOOK"
+    },
+    {
+     "codepoint": "U+028C",
+     "char": "ʌ",
+     "count": 603,
+     "name": "LATIN SMALL LETTER TURNED V"
+    },
+    {
+     "codepoint": "U+0324",
+     "char": "̤",
+     "count": 547,
+     "name": "COMBINING DIAERESIS BELOW"
+    },
+    {
+     "codepoint": "U+0283",
+     "char": "ʃ",
+     "count": 514,
+     "name": "LATIN SMALL LETTER ESH"
+    },
+    {
+     "codepoint": "U+0255",
+     "char": "ɕ",
+     "count": 451,
+     "name": "LATIN SMALL LETTER C WITH CURL"
+    },
+    {
+     "codepoint": "U+02B2",
+     "char": "ʲ",
+     "count": 405,
+     "name": "MODIFIER LETTER SMALL J"
+    },
+    {
+     "codepoint": "U+0268",
+     "char": "ɨ",
+     "count": 326,
+     "name": "LATIN SMALL LETTER I WITH STROKE"
+    },
+    {
+     "codepoint": "U+028A",
+     "char": "ʊ",
+     "count": 278,
+     "name": "LATIN SMALL LETTER UPSILON"
+    },
+    {
+     "codepoint": "U+0256",
+     "char": "ɖ",
+     "count": 250,
+     "name": "LATIN SMALL LETTER D WITH TAIL"
+    },
+    {
+     "codepoint": "U+0279",
+     "char": "ɹ",
+     "count": 235,
+     "name": "LATIN SMALL LETTER TURNED R"
+    },
+    {
+     "codepoint": "U+025F",
+     "char": "ɟ",
+     "count": 235,
+     "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE"
+    },
+    {
+     "codepoint": "U+0281",
+     "char": "ʁ",
+     "count": 217,
+     "name": "LATIN LETTER SMALL CAPITAL INVERTED R"
+    },
+    {
+     "codepoint": "U+0294",
+     "char": "ʔ",
+     "count": 203,
+     "name": "LATIN LETTER GLOTTAL STOP"
+    },
+    {
+     "codepoint": "U+0251",
+     "char": "ɑ",
+     "count": 199,
+     "name": "LATIN SMALL LETTER ALPHA"
+    },
+    {
+     "codepoint": "U+029D",
+     "char": "ʝ",
+     "count": 126,
+     "name": "LATIN SMALL LETTER J WITH CROSSED-TAIL"
+    },
+    {
+     "codepoint": "U+0272",
+     "char": "ɲ",
+     "count": 111,
+     "name": "LATIN SMALL LETTER N WITH LEFT HOOK"
+    },
+    {
+     "codepoint": "U+0329",
+     "char": "̩",
+     "count": 105,
+     "name": "COMBINING VERTICAL LINE BELOW"
+    },
+    {
+     "codepoint": "U+028F",
+     "char": "ʏ",
+     "count": 98,
+     "name": "LATIN LETTER SMALL CAPITAL Y"
+    },
+    {
+     "codepoint": "U+026F",
+     "char": "ɯ",
+     "count": 96,
+     "name": "LATIN SMALL LETTER TURNED M"
+    },
+    {
+     "codepoint": "U+0292",
+     "char": "ʒ",
+     "count": 92,
+     "name": "LATIN SMALL LETTER EZH"
+    },
+    {
+     "codepoint": "U+00F0",
+     "char": "ð",
+     "count": 90,
+     "name": "LATIN SMALL LETTER ETH"
+    },
+    {
+     "codepoint": "U+0153",
+     "char": "œ",
+     "count": 81,
+     "name": "LATIN SMALL LIGATURE OE"
+    },
+    {
+     "codepoint": "U+028B",
+     "char": "ʋ",
+     "count": 53,
+     "name": "LATIN SMALL LETTER V WITH HOOK"
+    },
+    {
+     "codepoint": "U+0303",
+     "char": "̃",
+     "count": 45,
+     "name": "COMBINING TILDE"
+    },
+    {
+     "codepoint": "U+0264",
+     "char": "ɤ",
+     "count": 39,
+     "name": "LATIN SMALL LETTER RAMS HORN"
+    },
+    {
+     "codepoint": "U+0290",
+     "char": "ʐ",
+     "count": 27,
+     "name": "LATIN SMALL LETTER Z WITH RETROFLEX HOOK"
+    },
+    {
+     "codepoint": "U+0263",
+     "char": "ɣ",
+     "count": 17,
+     "name": "LATIN SMALL LETTER GAMMA"
+    },
+    {
+     "codepoint": "U+028E",
+     "char": "ʎ",
+     "count": 10,
+     "name": "LATIN SMALL LETTER TURNED Y"
+    },
+    {
+     "codepoint": "U+00F8",
+     "char": "ø",
+     "count": 9,
+     "name": "LATIN SMALL LETTER O WITH STROKE"
+    },
+    {
+     "codepoint": "U+027B",
+     "char": "ɻ",
+     "count": 4,
+     "name": "LATIN SMALL LETTER TURNED R WITH HOOK"
+    }
+   ],
+   "aspiration_mark_but_not_breathy": {
+    "voiced_obstruent": [],
+    "retroflex_base_other": [],
+    "sonorant_or_voiceless": [
+     {
+      "phone": "t̪ʰ",
+      "count": 1130
+     },
+     {
+      "phone": "kʰ",
+      "count": 533
+     },
+     {
+      "phone": "tʰ",
+      "count": 531
+     },
+     {
+      "phone": "pʰ",
+      "count": 156
+     }
+    ]
+   }
+  }
+ },
+ "cls_reference_unknown_tokens": {
+  "as_in": {
+   "r": 471,
+   "k": 260,
+   "t": 234,
+   "n": 218,
+   "y": 176,
+   "l": 165,
+   "p": 164,
+   "b": 148,
+   "s": 130,
+   "m": 128,
+   "h": 99,
+   "d": 84,
+   "ch": 76,
+   "w": 62,
+   "j": 59,
+   "g": 57,
+   "c": 54,
+   "sh": 44,
+   "th": 32,
+   "kh": 30,
+   "q": 24,
+   "ph": 11,
+   "nj": 10,
+   "nk": 8,
+   "ng": 5,
+   "hq": 1,
+   "dxhq": 1
+  },
+  "bn_in": {
+   "r": 409,
+   "n": 229,
+   "y": 218,
+   "k": 212,
+   "b": 192,
+   "t": 185,
+   "s": 151,
+   "p": 140,
+   "l": 130,
+   "m": 128,
+   "d": 81,
+   "j": 74,
+   "h": 73,
+   "sh": 65,
+   "ch": 56,
+   "nk": 56,
+   "g": 51,
+   "q": 48,
+   "c": 44,
+   "th": 37,
+   "kh": 24,
+   "ph": 19,
+   "dxq": 12,
+   "ng": 4,
+   "nj": 4,
+   "hq": 1
+  },
+  "gu_in": {
+   "r": 297,
+   "n": 288,
+   "k": 204,
+   "t": 188,
+   "m": 186,
+   "w": 185,
+   "q": 174,
+   "s": 135,
+   "p": 129,
+   "y": 127,
+   "l": 94,
+   "j": 84,
+   "h": 78,
+   "d": 64,
+   "th": 61,
+   "ch": 59,
+   "g": 57,
+   "b": 56,
+   "sh": 45,
+   "c": 30,
+   "ph": 30,
+   "kh": 25,
+   "nj": 4,
+   "ae": 4,
+   "hq": 1
+  },
+  "hi_in": {
+   "k": 467,
+   "r": 420,
+   "n": 289,
+   "s": 286,
+   "h": 263,
+   "q": 248,
+   "t": 231,
+   "p": 190,
+   "m": 186,
+   "l": 178,
+   "y": 172,
+   "w": 128,
+   "j": 112,
+   "g": 110,
+   "d": 104,
+   "b": 91,
+   "c": 69,
+   "sh": 65,
+   "th": 40,
+   "kh": 33,
+   "ch": 27,
+   "z": 26,
+   "dxq": 26,
+   "f": 15,
+   "ph": 13,
+   "nj": 10,
+   "khq": 4,
+   "dxhq": 1,
+   "kq": 1
+  },
+  "kn_in": {
+   "r": 188,
+   "t": 163,
+   "d": 157,
+   "g": 144,
+   "n": 141,
+   "w": 124,
+   "l": 112,
+   "s": 101,
+   "k": 85,
+   "m": 85,
+   "y": 85,
+   "q": 76,
+   "p": 52,
+   "b": 41,
+   "h": 37,
+   "sh": 20,
+   "j": 17,
+   "c": 16,
+   "th": 12,
+   "kh": 6,
+   "ph": 5,
+   "nj": 1
+  },
+  "ml_in": {
+   "k": 225,
+   "n": 174,
+   "t": 158,
+   "y": 111,
+   "r": 107,
+   "p": 104,
+   "ng": 78,
+   "q": 76,
+   "w": 75,
+   "l": 75,
+   "m": 69,
+   "c": 57,
+   "s": 54,
+   "rw": 28,
+   "ln": 26,
+   "lw": 25,
+   "d": 25,
+   "nn": 23,
+   "g": 19,
+   "sh": 19,
+   "nj": 18,
+   "j": 15,
+   "zh": 14,
+   "h": 10,
+   "b": 7,
+   "th": 4,
+   "kh": 3,
+   "ph": 2
+  },
+  "mr_in": {
+   "r": 218,
+   "t": 203,
+   "y": 176,
+   "k": 144,
+   "s": 130,
+   "l": 114,
+   "h": 100,
+   "w": 99,
+   "n": 97,
+   "c": 83,
+   "m": 82,
+   "q": 74,
+   "p": 70,
+   "j": 53,
+   "d": 48,
+   "g": 46,
+   "sh": 27,
+   "b": 25,
+   "th": 17,
+   "kh": 14,
+   "ae": 10,
+   "ph": 9,
+   "ch": 2,
+   "nj": 1
+  },
+  "ne_np": {
+   "r": 364,
+   "n": 295,
+   "k": 248,
+   "s": 144,
+   "m": 142,
+   "h": 139,
+   "l": 131,
+   "p": 124,
+   "t": 118,
+   "y": 110,
+   "w": 87,
+   "g": 83,
+   "b": 65,
+   "j": 57,
+   "ch": 56,
+   "d": 51,
+   "sh": 32,
+   "ph": 31,
+   "c": 30,
+   "th": 24,
+   "kh": 17,
+   "q": 15,
+   "ng": 13,
+   "nj": 6,
+   "hq": 3
+  },
+  "or_in": {
+   "r": 328,
+   "k": 217,
+   "b": 167,
+   "n": 133,
+   "t": 131,
+   "p": 120,
+   "y": 110,
+   "s": 103,
+   "m": 98,
+   "h": 80,
+   "d": 58,
+   "th": 57,
+   "l": 53,
+   "g": 40,
+   "sh": 33,
+   "q": 29,
+   "ng": 25,
+   "ch": 21,
+   "j": 21,
+   "c": 19,
+   "w": 15,
+   "dxq": 12,
+   "kh": 11,
+   "ph": 7,
+   "nj": 3,
+   "nk": 3,
+   "hq": 3,
+   "dxhq": 1
+  },
+  "pa_in": {
+   "r": 531,
+   "w": 354,
+   "h": 279,
+   "d": 278,
+   "k": 275,
+   "t": 271,
+   "n": 258,
+   "s": 236,
+   "q": 226,
+   "l": 166,
+   "j": 153,
+   "m": 124,
+   "p": 107,
+   "g": 91,
+   "c": 90,
+   "b": 76,
+   "sh": 60,
+   "kh": 52,
+   "nk": 32,
+   "th": 22,
+   "dxq": 18,
+   "z": 17,
+   "ph": 17,
+   "y": 16,
+   "ch": 11,
+   "f": 11,
+   "khq": 3
+  },
+  "ta_in": {
+   "k": 277,
+   "t": 162,
+   "p": 156,
+   "m": 147,
+   "l": 111,
+   "r": 109,
+   "w": 107,
+   "nd": 103,
+   "y": 94,
+   "c": 70,
+   "n": 47,
+   "ng": 31,
+   "zh": 18,
+   "s": 6,
+   "hq": 2,
+   "h": 2,
+   "j": 1
+  },
+  "ta_in.validation_sample": {
+   "k": 121,
+   "t": 91,
+   "p": 76,
+   "w": 55,
+   "r": 48,
+   "l": 47,
+   "m": 45,
+   "nd": 36,
+   "y": 30,
+   "c": 20,
+   "n": 17,
+   "zh": 7,
+   "ng": 5,
+   "nj": 2,
+   "h": 1
+  },
+  "te_in": {
+   "r": 221,
+   "k": 206,
+   "l": 199,
+   "q": 198,
+   "n": 197,
+   "s": 132,
+   "w": 125,
+   "t": 125,
+   "p": 119,
+   "y": 109,
+   "m": 106,
+   "d": 103,
+   "c": 89,
+   "g": 76,
+   "b": 30,
+   "sh": 19,
+   "j": 17,
+   "h": 17,
+   "th": 11,
+   "ph": 9,
+   "kh": 4,
+   "nj": 1
+  }
+ }
+}

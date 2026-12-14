@@ -1,0 +1,9 @@
+language_key,n_clips,asr_model,human_audio_cer,tts_model,tts_roundtrip_cer,asr_error,evaluation_status
+assamese,4,openai/whisper-tiny,1.0769230769230769,facebook/mms-tts-asm,4.137724550898204,,
+telugu,3,openai/whisper-tiny,1.006578947368421,facebook/mms-tts-tel,1.0292207792207793,,
+marathi,4,openai/whisper-tiny,0.9726027397260274,facebook/mms-tts-mar,0.9155555555555556,,
+gujarati,2,openai/whisper-tiny,0.9482758620689656,facebook/mms-tts-guj,0.9344262295081968,,
+odia,4,openai/whisper-tiny,,,,"Unsupported language: or. Language should be one of: ['en', 'zh', 'de', 'es', 'ru', 'ko', 'fr', 'ja', 'pt', 'tr', 'pl', 'ca', 'nl', 'ar', 'sv', 'it', 'id', 'hi', 'fi', 'vi', 'he', 'uk', 'el', 'ms', 'cs', 'ro', 'da', 'hu', 'ta', 'no', 'th', 'ur', 'hr', 'bg', 'lt', 'la', 'mi', 'ml', 'cy', 'sk', 'te', 'fa', 'lv', 'bn', 'sr', 'az', 'sl', 'kn', 'et', 'mk', 'br', 'eu', 'is', 'hy', 'ne', 'mn', 'bs', 'kk', 'sq', 'sw', 'gl', 'mr', 'pa', 'si', 'km', 'sn', 'yo', 'so', 'af', 'oc', 'ka', 'be', 'tg', 'sd', 'gu', 'am', 'yi', 'lo', 'uz', 'fo', 'ht', 'ps', 'tk', 'nn', 'mt', 'sa', 'lb', 'my', 'bo', 'tl', 'mg', 'as', 'tt', 'haw', 'ln', 'ha', 'ba', 'jw', 'su', 'yue', 'my', 'ca', 'nl', 'ht', 'lb', 'ps', 'pa', 'ro', 'ro', 'si', 'es', 'zh'].",unsupported_language_NA
+tamil,2,openai/whisper-tiny,5.1923076923076925,facebook/mms-tts-tam,0.2222222222222222,,
+kannada,3,openai/whisper-tiny,1.1012658227848102,facebook/mms-tts-kan,1.0924369747899159,,
+malayalam,3,openai/whisper-tiny,0.9864864864864865,facebook/mms-tts-mal,6.655405405405405,,

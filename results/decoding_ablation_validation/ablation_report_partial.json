@@ -1,0 +1,118 @@
+{
+  "source_run": "results/forced_auto_validation_small",
+  "language": "tamil",
+  "greedy_clips": 20,
+  "caps": {
+    "fixed": 302,
+    "max_greedy_n_new": 248,
+    "fixed_binds_on": 0,
+    "duration_binds_on": 0,
+    "note": "a cap at or above the greedy new-token count cannot change greedy text"
+  },
+  "levers": {
+    "cap_duration": {
+      "clips": 2,
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "loop_v2_ci": [
+        0.0,
+        0.0
+      ],
+      "wrong": 0,
+      "median_cer": 0.1391,
+      "median_cer_ci": [
+        0.1146,
+        0.1636
+      ],
+      "exact_equal_greedy": 2,
+      "greedy_loop_to_lever_noloop": 0,
+      "lever_loop_from_greedy_clean": 0,
+      "median_n_new": 112.5,
+      "median_seconds": 118.4,
+      "total_seconds": 236.8,
+      "exact_text_equal_greedy": 2
+    },
+    "cap_fixed": {
+      "clips": 2,
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "loop_v2_ci": [
+        0.0,
+        0.0
+      ],
+      "wrong": 0,
+      "median_cer": 0.1391,
+      "median_cer_ci": [
+        0.1146,
+        0.1636
+      ],
+      "exact_equal_greedy": 2,
+      "greedy_loop_to_lever_noloop": 0,
+      "lever_loop_from_greedy_clean": 0,
+      "median_n_new": 112.5,
+      "median_seconds": 123.1,
+      "total_seconds": 246.3,
+      "exact_text_equal_greedy": 2
+    },
+    "fallback": {
+      "clips": 3,
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "loop_v2_ci": [
+        0.0,
+        0.0
+      ],
+      "wrong": 0,
+      "median_cer": 0.1636,
+      "median_cer_ci": [
+        0.1146,
+        0.2487
+      ],
+      "exact_equal_greedy": 3,
+      "greedy_loop_to_lever_noloop": 0,
+      "lever_loop_from_greedy_clean": 0,
+      "median_n_new": 132.0,
+      "median_seconds": 113.1,
+      "total_seconds": 362.8,
+      "exact_text_equal_greedy": 3
+    },
+    "timestamps": {
+      "clips": 3,
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "loop_v2_ci": [
+        0.0,
+        0.0
+      ],
+      "wrong": 0,
+      "median_cer": 0.1182,
+      "median_cer_ci": [
+        0.1083,
+        0.2332
+      ],
+      "exact_equal_greedy": 0,
+      "greedy_loop_to_lever_noloop": 0,
+      "lever_loop_from_greedy_clean": 0,
+      "median_n_new": 136.0,
+      "median_seconds": 104.0,
+      "total_seconds": 700.3,
+      "exact_text_equal_greedy": 0
+    }
+  },
+  "greedy": {
+    "clips": 20,
+    "loop_v1": 0,
+    "loop_v2": 0,
+    "loop_v2_ci": [
+      0.0,
+      0.0
+    ],
+    "wrong": 0,
+    "median_cer": 0.1758,
+    "median_cer_ci": [
+      0.1462,
+      0.2159
+    ],
+    "median_n_new": 137.5
+  }
+}

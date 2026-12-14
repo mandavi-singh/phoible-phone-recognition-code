@@ -1,0 +1,243 @@
+{
+ "model": "allosaurus",
+ "rows": 1230,
+ "languages": 27,
+ "clip_sha256_ok_all": true,
+ "scoring_sha256": [
+  "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42"
+ ],
+ "config_sha256_by_language": {
+  "ar_eg": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "as_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "bn_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "da_dk": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "fi_fi": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "gu_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "he_il": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "hi_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "hu_hu": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "hy_am": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "id_id": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "kn_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "ml_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "mr_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "nb_no": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "ne_np": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "or_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "pa_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "ru_ru": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "sd_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "sv_se": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "ta_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "te_in": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "th_th": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "tr_tr": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "ur_pk": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ],
+  "vi_vn": [
+   "2325798baf3e8fa31b9b3dd827a8f9ef7bd06226521bb81c1dda756bb59b3b1a"
+  ]
+ },
+ "code_commits": [
+  "e55d607ad5b97ef232cc3a3a173d383d96c66231"
+ ],
+ "package_versions": [
+  "{\"allosaurus\": \"unknown\", \"numpy\": \"2.4.2\", \"soundfile\": \"0.14.0\", \"torch\": \"2.10.0+cpu\"}"
+ ],
+ "bootstrap": {
+  "unit": "sentence_cluster",
+  "replicates": 2000,
+  "seed": 42
+ },
+ "inputs": [
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ar_eg.jsonl",
+   "sha256": "6265067e66719ff4602a62880fe31a3986f2474dd565aa884bb30f4f213c6764",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\as_in.jsonl",
+   "sha256": "d940128e019cc5300579a9c83c443eaab8eab7b1581940dc37084b42c10ecfc7",
+   "rows": 53
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\bn_in.jsonl",
+   "sha256": "74bb1f679c0380a6f89e13db9b9aeeb5e4ecc9bbaf708024027e1b6626253463",
+   "rows": 42
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\da_dk.jsonl",
+   "sha256": "4c9f1b830905e9e191d36c57e616da3dc93e687b457ec0fbddd8b1e377d3da52",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\fi_fi.jsonl",
+   "sha256": "6a42833b66b82bc8a054ad975bbfb7d4fc382aba1a041d91d10e43c2b36a3502",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\gu_in.jsonl",
+   "sha256": "ff21f97d74f5f8253ad80bbb1882aa61f789cb3e2f1eaf697aafc03e18977f0e",
+   "rows": 48
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\he_il.jsonl",
+   "sha256": "d0f08baaafad6788aa5e5adff0cefb50d4ce246b14ad80cd5902a758197a72a3",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\hi_in.jsonl",
+   "sha256": "3331c1c0379a0e61197c0754d72dbed41e360ac209a741f35255d15a44ede1f3",
+   "rows": 67
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\hu_hu.jsonl",
+   "sha256": "da49f5bde0ebb6cb41ae42976aafef908ec01126f1549afc17d5ea69f255f2b4",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\hy_am.jsonl",
+   "sha256": "d825d20b4dc2b5b4ac5ff827d7a6587118f7890d696541eb441cf240a49eeb10",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\id_id.jsonl",
+   "sha256": "730d04ea14c5fbfd2ee74098289c1d4c6205036b118479f12fe99c90d4762dad",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\kn_in.jsonl",
+   "sha256": "d079ae543c81c97f1a949bdd79ec33d6ee901b711864dc4fd9f7f8f8de2846d5",
+   "rows": 27
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ml_in.jsonl",
+   "sha256": "413878ab8c4fbe539295c035fbc8770ca920a03c296ebb4f89a627365a3720ec",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\mr_in.jsonl",
+   "sha256": "ab65574ee008ba9863fdba3a79d60362c72bf1ac6aaf5a02d8148ca25157a315",
+   "rows": 32
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\nb_no.jsonl",
+   "sha256": "ab0af33ea7cc05a42d7a049614a16fa0bf2d4af1975910da29e984f972677363",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ne_np.jsonl",
+   "sha256": "36822b6b03eccad40cccb0a201d1765084fd842949c2584288e19d06464fdccf",
+   "rows": 44
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\or_in.jsonl",
+   "sha256": "9677fded7ec21376e17d609680dd253df3b264177bc85b6127916324f925bcec",
+   "rows": 33
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\pa_in.jsonl",
+   "sha256": "1d31df7f89a0024400f601b2126aaa9e2243aad4716a49d06eb543d0ef864e9b",
+   "rows": 64
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ru_ru.jsonl",
+   "sha256": "b8c641b4291b3cb8a95dac422975838072711825d437cb3c530f06c66702fcae",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\sd_in.jsonl",
+   "sha256": "0069aaca8e4a5dd4eb98c81ac7579f7c0ad73011756331a59c9fc8f9029652dc",
+   "rows": 46
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\sv_se.jsonl",
+   "sha256": "e12d7921706788562331b3f105b475413257739d65ec061b310b838ab790ab7e",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ta_in.jsonl",
+   "sha256": "a93153e89a44c04fc872db3b5251d1454ed016022e6192223d56d7e7010bda8f",
+   "rows": 25
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\te_in.jsonl",
+   "sha256": "8547bb816727be622a821f7e3ec6ec332271d5124ec75f5e3777adfefd08e3b8",
+   "rows": 37
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\th_th.jsonl",
+   "sha256": "8801984437a67ae3f1e6b0d929238104e75bb31cd2d76a7ec0ab205ba7cdeab2",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\tr_tr.jsonl",
+   "sha256": "c3f312637feb1733458d4f36802407419b41f0156a56b89913f85bd54f8fb003",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\ur_pk.jsonl",
+   "sha256": "eaa2e245d1d929609172c0727498b716329dad8ab2feba4ac941429692a61cf0",
+   "rows": 50
+  },
+  {
+   "path": "results\\phone_stage\\runs\\allosaurus\\vi_vn.jsonl",
+   "sha256": "e17b0ac521a0e469b3fd9ce79167a2297e88334c2649fc35d3f7b3b7ffd1f94c",
+   "rows": 50
+  }
+ ],
+ "warnings": [],
+ "n_warnings": 0,
+ "note": "Rows are validated against the shipped manifest. No row is dropped or edited."
+}

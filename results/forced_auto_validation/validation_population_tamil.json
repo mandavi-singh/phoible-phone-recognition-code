@@ -1,0 +1,5 @@
+{
+  "dataset": "google/fleurs",
+  "config": "ta_in",
+  "available_validation_clips": 377
+}

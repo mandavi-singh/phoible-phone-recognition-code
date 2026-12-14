@@ -1,0 +1,12 @@
+model,role,fleurs_config,group,q_positions,aligned_to_vowel,aligned_to_vowel_share,with_nasal_mark,deleted
+wav2vec2_espeak,extension_posthoc,as_in,indic_core,24,2,0.08333333333333333,0,4
+wav2vec2_espeak,extension_posthoc,bn_in,indic_core,48,2,0.041666666666666664,0,4
+wav2vec2_espeak,extension_posthoc,gu_in,indic_core,174,9,0.05172413793103448,0,54
+wav2vec2_espeak,extension_posthoc,hi_in,indic_core,248,18,0.07258064516129033,0,103
+wav2vec2_espeak,extension_posthoc,kn_in,indic_core,76,0,0.0,0,4
+wav2vec2_espeak,extension_posthoc,ml_in,indic_core,76,0,0.0,0,3
+wav2vec2_espeak,extension_posthoc,mr_in,indic_core,74,4,0.05405405405405406,0,15
+wav2vec2_espeak,extension_posthoc,ne_np,indic_core,15,0,0.0,0,5
+wav2vec2_espeak,extension_posthoc,or_in,indic_core,29,3,0.10344827586206896,0,5
+wav2vec2_espeak,extension_posthoc,pa_in,indic_core,226,7,0.030973451327433628,0,105
+wav2vec2_espeak,extension_posthoc,te_in,indic_core,198,0,0.0,0,6

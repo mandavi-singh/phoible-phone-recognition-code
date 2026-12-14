@@ -1,0 +1,44 @@
+{
+  "run": "results/forced_auto_validation_small",
+  "language": "tamil",
+  "cer_definition": "character edit distance (raw strings, no normalisation) / reference length",
+  "conditions": {
+    "forced": {
+      "clips": 20,
+      "sentences": 19,
+      "median_cer_all": 0.1758,
+      "median_cer_cluster_ci_all": [
+        0.1462,
+        0.2159
+      ],
+      "pooled_cer_secondary": 0.1835,
+      "clean_clips": 20,
+      "median_cer_clean": 0.1758,
+      "median_cer_clean_cluster_ci": [
+        0.1462,
+        0.2159
+      ],
+      "cer_min": 0.0417,
+      "cer_max": 0.343
+    },
+    "auto": {
+      "clips": 20,
+      "sentences": 19,
+      "median_cer_all": 0.1758,
+      "median_cer_cluster_ci_all": [
+        0.1462,
+        0.2219
+      ],
+      "pooled_cer_secondary": 0.2892,
+      "clean_clips": 18,
+      "median_cer_clean": 0.17,
+      "median_cer_clean_cluster_ci": [
+        0.1217,
+        0.2123
+      ],
+      "cer_min": 0.0417,
+      "cer_max": 4.4462
+    }
+  },
+  "loop_onset": null
+}

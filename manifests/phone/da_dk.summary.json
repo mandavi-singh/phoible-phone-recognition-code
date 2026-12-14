@@ -1,0 +1,12 @@
+{
+ "config": "da_dk",
+ "manifest": "manifests\\phone\\da_dk.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 5877,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 36.59,
+ "wall_seconds": 265.8,
+ "parquet_deleted": true
+}

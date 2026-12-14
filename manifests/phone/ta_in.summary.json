@@ -1,0 +1,12 @@
+{
+ "config": "ta_in",
+ "manifest": "manifests\\phone\\ta_in.csv",
+ "n_clips": 25,
+ "n_unique_sentences": 25,
+ "n_tokens_total": 3212,
+ "n_retroflex_total": 355,
+ "n_breathy_total": 3,
+ "audio_mb": 18.03,
+ "wall_seconds": 2.7,
+ "parquet_deleted": false
+}

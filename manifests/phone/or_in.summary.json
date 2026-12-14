@@ -1,0 +1,12 @@
+{
+ "config": "or_in",
+ "manifest": "manifests\\phone\\or_in.csv",
+ "n_clips": 33,
+ "n_unique_sentences": 33,
+ "n_tokens_total": 3839,
+ "n_retroflex_total": 200,
+ "n_breathy_total": 88,
+ "audio_mb": 23.73,
+ "wall_seconds": 182.5,
+ "parquet_deleted": true
+}

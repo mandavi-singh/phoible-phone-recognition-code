@@ -1,0 +1,12 @@
+{
+ "config": "hi_in",
+ "manifest": "manifests\\phone\\hi_in.csv",
+ "n_clips": 67,
+ "n_unique_sentences": 67,
+ "n_tokens_total": 7039,
+ "n_retroflex_total": 154,
+ "n_breathy_total": 100,
+ "audio_mb": 47.5,
+ "wall_seconds": 58.4,
+ "parquet_deleted": true
+}

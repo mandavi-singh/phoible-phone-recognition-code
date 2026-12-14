@@ -1,0 +1,23 @@
+{
+ "run_id": "629f7224a7a141ba",
+ "config_sha256": "4eb3fdb2e4678c21fe2c6d13a9eddd5ac126c0a49dc35840ca1c65885c32e768",
+ "config": {
+  "policy_sha256": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+  "scoring_sha256": "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42",
+  "analysis_sha256": "a3de0432c6b4a153cdea3ebaadb0eac6d1b9194c0f1be6b938e46712e0c28af1",
+  "model": "wav2vec2_espeak",
+  "model_id": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "model_sha256": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e",
+  "dtype": "fp32",
+  "device": "cpu",
+  "decoding": "greedy_ctc_argmax",
+  "language_mode": "agnostic",
+  "torch_num_threads": 2,
+  "note": "extension model; ZIPA and Allosaurus remain the frozen primary pair"
+ },
+ "manifest": "manifests\\phone\\th_th.csv",
+ "manifest_sha256": "80cd3c2a569c7dbcf423783e1eb590d4ac9a1f39a1ad53e0c805b10278f7dcd5",
+ "rows_requested": 50,
+ "rows_reused": 0,
+ "created_utc": "2026-12-07T08:22:21+00:00"
+}

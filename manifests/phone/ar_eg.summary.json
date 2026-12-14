@@ -1,0 +1,12 @@
+{
+ "config": "ar_eg",
+ "manifest": "manifests\\phone\\ar_eg.csv",
+ "n_clips": 50,
+ "n_unique_sentences": 50,
+ "n_tokens_total": 6012,
+ "n_retroflex_total": 0,
+ "n_breathy_total": 0,
+ "audio_mb": 35.33,
+ "wall_seconds": 313.7,
+ "parquet_deleted": true
+}

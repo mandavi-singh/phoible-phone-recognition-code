@@ -1,0 +1,247 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "phone_stage_output_row.schema.json",
+  "title": "Phone-stage runner output row",
+  "description": "One JSON object per clip per recognizer, written as JSONL. Every row is self-describing: configuration, model, code and package versions travel with the counts.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "run_id",
+    "created_utc",
+    "split",
+    "fleurs_config",
+    "language",
+    "clip_id",
+    "sentence_id",
+    "sha256_ok",
+    "duration_s",
+    "reference_alphabet",
+    "reference_status",
+    "n_reference_tokens",
+    "n_retroflex_reference",
+    "n_breathy_reference",
+    "model",
+    "model_id",
+    "model_sha256",
+    "dtype",
+    "device",
+    "config_sha256",
+    "code_commit",
+    "code_dirty",
+    "package_versions",
+    "decode_seconds",
+    "hypothesis",
+    "n_hypothesis_tokens",
+    "hypothesis_status",
+    "BR_total",
+    "BR_correct",
+    "BR_substituted",
+    "BR_deleted",
+    "BR_accuracy",
+    "RF_total",
+    "RF_correct",
+    "RF_substituted",
+    "RF_deleted",
+    "RF_accuracy",
+    "scoring_sha256",
+    "PER_n_reference_classes",
+    "PER_edit_distance",
+    "PER"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "description": "sha256(config_sha256 + manifest sha256)[:16]"
+    },
+    "created_utc": {
+      "type": "string",
+      "description": "ISO-8601 UTC timestamp"
+    },
+    "split": {
+      "enum": [
+        "test",
+        "validation"
+      ]
+    },
+    "fleurs_config": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "clip_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "sentence_id": {
+      "type": "integer"
+    },
+    "sha256_ok": {
+      "type": "boolean"
+    },
+    "duration_s": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 30.5
+    },
+    "reference_alphabet": {
+      "enum": [
+        "cls",
+        "ipa"
+      ]
+    },
+    "reference_status": {
+      "type": "string"
+    },
+    "n_reference_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "n_retroflex_reference": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "n_breathy_reference": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "model": {
+      "type": "string",
+      "examples": [
+        "zipa_small",
+        "zipa_large",
+        "allosaurus"
+      ]
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "model_sha256": {
+      "type": "string"
+    },
+    "dtype": {
+      "type": "string",
+      "examples": [
+        "int8",
+        "fp16",
+        "fp32",
+        "pth"
+      ]
+    },
+    "device": {
+      "type": "string",
+      "examples": [
+        "cpu",
+        "cuda"
+      ]
+    },
+    "config_sha256": {
+      "type": "string"
+    },
+    "code_commit": {
+      "type": "string"
+    },
+    "code_dirty": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "package_versions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "decode_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "hypothesis": {
+      "type": "string",
+      "description": "space-joined phone tokens"
+    },
+    "n_hypothesis_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hypothesis_status": {
+      "enum": [
+        "ok",
+        "empty",
+        "hash_mismatch",
+        "decode_error"
+      ]
+    },
+    "BR_total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "BR_correct": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "BR_substituted": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "BR_deleted": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "BR_accuracy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "RF_total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "RF_correct": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "RF_substituted": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "RF_deleted": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "RF_accuracy": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "notes": {
+      "type": "string"
+    },
+    "scoring_sha256": {
+      "type": "string",
+      "description": "sha256 of configs/phone_stage_scoring.json"
+    },
+    "PER_n_reference_classes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "PER_edit_distance": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "PER": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    }
+  }
+}

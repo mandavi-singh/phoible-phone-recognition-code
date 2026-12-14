@@ -1,0 +1,60 @@
+# Verified against Hugging Face API/cards on 2026-12-04.
+indictts_spring:
+  access: public
+  split: train
+  text_field: text
+  audio_field: audio
+  notes: Official split is named train; a downloaded audit subset is not an official held-out test set. Do not train on this audit subset unless it is excluded by ID.
+  language_repos:
+    hindi: SPRINGLab/IndicTTS-Hindi
+    bengali: SPRINGLab/IndicTTS_Bengali
+    assamese: SPRINGLab/IndicTTS_Assamese
+    gujarati: SPRINGLab/IndicTTS_Gujarati
+    kannada: SPRINGLab/IndicTTS_Kannada
+    malayalam: SPRINGLab/IndicTTS_Malayalam
+    marathi: SPRINGLab/IndicTTS_Marathi
+    manipuri: SPRINGLab/IndicTTS_Manipuri
+    odia: SPRINGLab/IndicTTS_Odia
+    punjabi: SPRINGLab/IndicTTS_Punjabi
+    rajasthani: SPRINGLab/IndicTTS_Rajasthani
+    tamil: SPRINGLab/IndicTTS_Tamil
+    telugu: SPRINGLab/IndicTTS_Telugu
+  # Explicit ISO6393 IDs checked against locally installed Allosaurus Inventory.
+  # Re-check with your installed inventory before expanding these mappings.
+  allosaurus_iso:
+    hindi: hin
+    bengali: ben
+    assamese: asm
+    gujarati: guj
+    kannada: kan
+    malayalam: mal
+    marathi: mar
+    odia: ory
+    tamil: tam
+    telugu: tel
+fleurs:
+  hf_id: google/fleurs
+  access: public
+  split: test
+  streaming: true
+vistaar_small_eval:
+  hf_id: ekacare/vistaar_small_asr_eval
+  access: public
+  split: test
+  notes: 12 Indic configs and official test split, but the HF datasets-server first-rows endpoint failed 501 during our check; verify a datasets-library smoke load before selecting this as main data.
+indicvoices:
+  hf_id: ai4bharat/IndicVoices
+  access: gated-auto
+  notes: 22 languages; accept terms/sign in. 23.7K total hours, 11.2K transcribed hours claimed in the card. Use valid, not training data, for evaluation.
+indicvoices_r:
+  hf_id: ai4bharat/indicvoices_r
+  access: gated-auto
+  notes: 22 languages; enhanced/extempore audio. Do not assume restored audio preserves every subtle phonetic cue; report domain separately.
+rasa:
+  hf_id: ai4bharat/Rasa
+  access: gated-auto
+  notes: 22 languages and expressive speech. Keep neutral style separate from emotional/command speech in comparisons.
+third_party_ipa:
+  hf_id: sulabhkatiyar/indic-tts-multilingual-phonemes
+  access: public
+  notes: Optional text preprocessing only. The card explicitly says eSpeak IPA is not native-speaker reviewed. Never call these labels verified acoustic ground truth; join and audit upstream audio/license first.

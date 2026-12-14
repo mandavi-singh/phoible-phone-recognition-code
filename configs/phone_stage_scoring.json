@@ -1,0 +1,31 @@
+{
+  "scoring_id": "phone_stage_scoring_v1",
+  "created_utc": "2026-12-05",
+  "status": "frozen_before_any_test_decode",
+  "reference": {
+    "cls": "The 12 Indic languages keep the checked CLS reference: retroflex = {tx,txh,dx,nx,sx,lx,rx}; breathy = {gh,jh,dxh,dh,bh}, breathy checked first; vowels per the legacy CLS vowel set; everything else C.",
+    "ipa": "The 15 non-Indic languages use espeak-ng IPA and the study categorical.category mapping: retroflex bases or U+0322; breathy = voiced obstruent with U+02B0/U+02B1/U+0324, excluding devoiced U+0325/U+030A."
+  },
+  "hypothesis": {
+    "retokenise": "Join the model token list and re-tokenise with inventory_speech.categorical.tokenize so combining marks attach to their base. ZIPA emits each combining mark as a separate vocabulary item.",
+    "classify": "inventory_speech.categorical.category mapped to BR/RF/V/C. Word-boundary markers, blanks and unknown tokens are dropped.",
+    "classes": ["BR", "RF", "V", "C"]
+  },
+  "alignment": {
+    "algorithm": "unweighted Levenshtein over the 4-class alphabet",
+    "costs": {"match": 0, "substitution": 1, "insertion": 1, "deletion": 1},
+    "backtrack": "match first, then reference deletion, then hypothesis insertion; deterministic"
+  },
+  "metric": {
+    "counting": "over reference positions only, for the target class: correct = aligned to the same class, substituted = aligned to another class, deleted = unaligned",
+    "accuracy": "correct / (correct + substituted + deleted)",
+    "zero_tokens": "null, never 0.0",
+    "not": "not frame-level acoustic alignment and not exact-phone accuracy"
+  },
+  "legacy_difference": {
+    "issue": "08_forced_alignment.classify_hyp treats only U+0324 as the breathy mark. ZIPA's vocabulary has no U+0324 and marks aspiration with U+02B0 (ʰ), so the legacy hypothesis classifier cannot score a ZIPA breathy token.",
+    "fix": "This definition accepts U+02B0, U+02B1 and U+0324 on a voiced obstruent base, matching the PHOIBLE breathy definition and the categorical module.",
+    "when": "Frozen before any test decode. No model output was used to choose the rule; the validation clips are a contract check only."
+  },
+  "module": "src/inventory_speech/phone_stage.py"
+}

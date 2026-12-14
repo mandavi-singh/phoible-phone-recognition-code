@@ -1,0 +1,61 @@
+{
+  "protocol": "configs/decoding_protocol_validation.json",
+  "protocol_sha256": "23ed779633b7de5660c37f2ddd33c6ad70e749b24cb95fad3d8414c5b0703846",
+  "decision": "greedy",
+  "decided_utc": "2026-12-05",
+  "decision_basis": "results/decoding_ablation_validation/ablation_report.json",
+  "report_sha256": "6cf9960bba488a3cfca498739614643eb7b7053cdd0e4fb880d15f999397ede2",
+  "selection_rule": "A lever replaces greedy only if it cuts the periodic-loop rate by at least 0.20 absolute and does not raise the wrong-script share by more than 0.10 absolute. If several levers qualify, rank by loop rate, then median clip CER, then median decode seconds.",
+  "validation_inputs": {
+    "language": "tamil",
+    "model": "openai/whisper-small",
+    "split": "validation",
+    "clips": 20,
+    "sentences": 19,
+    "greedy": {
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "wrong_script": 0,
+      "median_cer": 0.1758,
+      "median_cer_cluster_ci": [0.1462, 0.2159],
+      "median_n_new": 137.5
+    },
+    "fallback": {
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "wrong_script": 0,
+      "median_cer": 0.2169,
+      "median_cer_cluster_ci": [0.1493, 0.2707],
+      "median_n_new": 137.5,
+      "median_seconds": 57.7,
+      "text_equal_to_greedy": 13
+    },
+    "timestamps": {
+      "loop_v1": 0,
+      "loop_v2": 0,
+      "wrong_script": 1,
+      "median_cer": 0.1964,
+      "median_cer_cluster_ci": [0.1182, 0.2293],
+      "median_n_new": 140.5,
+      "median_seconds": 44.9,
+      "text_equal_to_greedy": 4
+    }
+  },
+  "caps": {
+    "fixed": 302,
+    "max_greedy_n_new": 248,
+    "fixed_binds_on": 0,
+    "duration_binds_on": 0,
+    "note": "A cap at or above the greedy new-token count cannot change greedy text. Both cap levers were sanity-checked on 2 clips (text identical) and were not rerun on all 20."
+  },
+  "why_greedy": [
+    "Greedy already has a 0/20 periodic-loop rate on both v1 and v2 definitions, so no lever can satisfy the pre-registered >= 0.20 absolute reduction.",
+    "Fallback raises the median clip CER from 0.1758 to 0.2169 and does not change any loop label.",
+    "Timestamps raises the median clip CER to 0.1964 and introduces 1 wrong-script clip (Greek-script output), although the share stays under the 0.10 guard.",
+    "The caps never bind on these 20 clips, so neither cap can act as a decoding lever here."
+  ],
+  "not_run": {
+    "kannada": "All 20 validation loops start at token 0 (no leading characters match the reference and none of the first three reference words appear), so loop-aware fallback/timestamp decoding cannot recover content. Compute was redirected to the phone stage by a pre-declared priority. This is a disclosure, not a result."
+  },
+  "scope": "Validation split, one checkpoint (whisper-small), one language (Tamil), 20 unique-sentence clips. The chosen protocol is frozen for the test split; no test output had been seen when this file was written."
+}

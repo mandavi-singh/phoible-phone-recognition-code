@@ -1,0 +1,26 @@
+# Install into Python 3.10-3.12 for broad audio/HF wheel support.
+datasets>=2.21,<4
+transformers>=4.44,<5
+accelerate>=0.33
+# Pin torch to the build compatible with your machine/Colab GPU if needed.
+torch>=2.3
+librosa>=0.10
+soundfile>=0.12
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+matplotlib>=3.8
+seaborn>=0.13
+phonemizer>=3.2
+jiwer>=3.0
+PyYAML>=6
+nbformat>=5.9
+nbclient>=0.9
+jupyter>=1.0
+tabulate>=0.9
+indic-unified-parser>=0.1
+allosaurus>=1.0
+onnxruntime>=1.17
+lhotse>=1.27

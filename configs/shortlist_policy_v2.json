@@ -1,0 +1,74 @@
+{
+  "policy_id": "shortlist_v2",
+  "created_utc": "2026-12-05",
+  "supersedes": "shortlist_v1",
+  "status": "frozen_before_any_phone_stage_run",
+  "purpose": "Pick 25-30 FLEURS languages for the phone-recognition / inventory-feature stage using metadata only, before any model output is seen. v1 was regenerated after a probe bug (non-existent MMS-TTS checkpoints were counted as usable) and it crowded the 11 Indic pilot languages out through the family cap. v2 keeps the project's Indic anchor set and fills the rest for family/region diversity.",
+  "target_size": 28,
+  "min_size": 25,
+  "eligibility": {
+    "fleurs": "config present in google/fleurs (102 configs, excluding the aggregate 'all' config)",
+    "whisper": "language code present in Whisper-small generation_config.lang_to_id",
+    "phoible": "largest PHOIBLE inventory exists for the mapped ISO6393 code",
+    "mms_tts": "facebook/mms-tts-<iso> tokenizer_config.json returns HTTP 200 and is_uroman == false (no romanisation preprocessing)"
+  },
+  "anchor_rule": {
+    "description": "The 11 languages already used in the project's FLEURS pilot are included whenever they pass eligibility. An anchor that fails eligibility is excluded with a recorded reason; no substitute is forced.",
+    "languages": [
+      "hi_in", "bn_in", "mr_in", "gu_in", "pa_in", "as_in",
+      "ne_np", "or_in", "ta_in", "te_in", "kn_in"
+    ],
+    "reason": "The study extends the Indic PHOIBLE coverage work, so the pilot languages must not be displaced by unrelated languages with a luckier hash order."
+  },
+  "phoible_iso_override": {
+    "ar_eg": "arb",
+    "az_az": "azj",
+    "et_ee": "ekk",
+    "fa_ir": "pes",
+    "ms_my": "zsm",
+    "ps_af": "pbu",
+    "sw_ke": "swh",
+    "uz_uz": "uzn",
+    "nb_no": "nob"
+  },
+  "mms_alternates": {
+    "arb": ["ara"],
+    "azj": ["aze"],
+    "ekk": ["est"],
+    "pes": ["fas"],
+    "zsm": ["msa"],
+    "pbu": ["pus"],
+    "swh": ["swa"],
+    "uzn": ["uzb"],
+    "nob": ["nor"],
+    "npi": ["nep"],
+    "ory": ["ori"]
+  },
+  "vowel_bins": {
+    "small": [1, 7],
+    "mid": [8, 14],
+    "large": [15, 1000]
+  },
+  "macroarea_source": "Glottolog row joined on the PHOIBLE largest-inventory Glottocode; a language listed in more than one macroarea counts as 'Multiple'",
+  "diversity": {
+    "max_per_family": 6,
+    "family_cap_steps": [6, 8, 999],
+    "cell_order": ["Africa", "Eurasia", "Papunesia", "Multiple", "Unknown"],
+    "within_cell_order": "ascending sha256('shortlist_v2:' + fleurs_config)[:16]",
+    "round_robin": "After the anchors, take one language per (macroarea, vowel_bin) cell per pass, in cell order, until target_size or no eligible language remains under the current family cap."
+  },
+  "exclusions": {
+    "all": "aggregate config, not a language",
+    "am_et": "MMS-TTS requires uroman (is_uroman = true)",
+    "ko_kr": "MMS-TTS requires uroman (is_uroman = true)",
+    "or_in": "Whisper has no Odia language token; this is the already-documented unsupported_language_NA case",
+    "ne_np": "no facebook/mms-tts-npi checkpoint (HTTP 401); anchor cannot pass the TTS criterion"
+  },
+  "notes": [
+    "Selection uses FLEURS config names, Whisper language codes, PHOIBLE inventory sizes, Glottolog family/macroarea and the MMS-TTS tokenizer probe only.",
+    "No audio was downloaded and no model was run for this selection.",
+    "Family caps count the anchors, so the 6 Indic Indo-European anchors already fill that family's quota; the fill favours other families.",
+    "The anchor rule was added after v1 showed the pilot languages missing; no phone/ASR/TTS output existed when v1 was inspected, so this is a design correction, not result-dependent selection.",
+    "If fewer than min_size remain after the strict cap, the cap is relaxed through family_cap_steps in order; this is fixed in advance."
+  ]
+}

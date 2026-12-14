@@ -1,0 +1,124 @@
+{
+  "policy_id": "phone_stage_v1",
+  "created_utc": "2026-12-05",
+  "status": "frozen_before_phone_manifests_and_before_any_phone_run",
+  "revision": {
+    "revision_id": "phone_stage_v1_textrev2",
+    "date": "2026-12-05",
+    "reason": "Descriptive text corrected after the measured selection. The first draft predicted that every structural control would yield zero retroflex and zero breathy reference tokens; the real espeak-ng references yield retroflex/breathy tokens for Russian, Sindhi and Urdu. No group, sampling rule, eligibility threshold, metric or bootstrap rule changed. The sampling policy sha256 therefore changed after stage 1; stage 1 was rerun from cached metadata and the recording lists were compared, not assumed, to be identical.",
+    "supersedes_policy_sha256": "57a171e48d7ab46ac5f87968b44cd6e543c84794ae0274ec31b6d05907c6b306",
+    "sampling_unchanged": true
+  },
+  "purpose": "Language list and sampling rule for the phone-recognition stage. Deliberately independent of the ASR/TTS secondary criteria: Whisper language coverage and MMS-TTS availability are not used here.",
+  "eligibility": {
+    "fleurs": "config present in google/fleurs (all 27 listed configs verified against the splits endpoint)",
+    "phoible": "largest PHOIBLE inventory exists for the mapped ISO6393 code",
+    "recognizer": "Allosaurus reports the language id available; ZIPA is multilingual and is a recognizer under test, not an eligibility gate",
+    "g2p": "indic_unified_parser wordparse for the 12 Indic languages; espeak-ng (phonemizer) for the 15 non-Indic languages"
+  },
+  "explicitly_not_used": [
+    "Whisper language tokens or Whisper support",
+    "MMS-TTS checkpoint availability or is_uroman",
+    "the shortlist_v2 family cap"
+  ],
+  "groups": {
+    "indic_core": [
+      "hi_in", "bn_in", "mr_in", "gu_in", "pa_in", "as_in",
+      "ne_np", "or_in", "ta_in", "te_in", "kn_in", "ml_in"
+    ],
+    "structural_control": [
+      "nb_no", "ru_ru", "hy_am", "ur_pk", "sd_in"
+    ],
+    "overall_control": [
+      "sv_se", "da_dk", "ar_eg", "he_il", "vi_vn", "th_th",
+      "tr_tr", "fi_fi", "hu_hu", "id_id"
+    ]
+  },
+  "group_definition": {
+    "indic_core": "The 12 Indic languages: all 11 Indic anchors used by the ASR stage plus Malayalam. Odia and Nepali are included after verifying espeak-ng voices or/ne, Allosaurus ids ory/npi and wordparse coverage for both scripts.",
+    "structural_control": "Non-Indic languages whose largest PHOIBLE inventory contains at least one retroflex or breathy segment. They are eligible for the category metrics in principle; whether they enter is decided by reference tokens, see reference_representation.",
+    "overall_control": "Non-Indic languages whose largest PHOIBLE inventory contains neither a retroflex nor a breathy segment. They contribute only to the overall inventory analysis."
+  },
+  "allosaurus_lang_id": {
+    "hi_in": "hin", "bn_in": "ben", "mr_in": "mar", "gu_in": "guj",
+    "pa_in": "pan", "as_in": "asm", "ne_np": "npi", "or_in": "ory",
+    "ta_in": "tam", "te_in": "tel", "kn_in": "kan", "ml_in": "mal",
+    "nb_no": "nob", "ru_ru": "rus", "hy_am": "hye", "ur_pk": "urd", "sd_in": "snd",
+    "sv_se": "swe", "da_dk": "dan", "ar_eg": "arb", "he_il": "heb",
+    "vi_vn": "vie", "th_th": "tha", "tr_tr": "tur", "fi_fi": "fin",
+    "hu_hu": "hun", "id_id": "ind"
+  },
+  "espeak_code": {
+    "nb_no": "nb", "ru_ru": "ru", "hy_am": "hy", "ur_pk": "ur", "sd_in": "sd",
+    "sv_se": "sv", "da_dk": "da", "ar_eg": "ar", "he_il": "he", "vi_vn": "vi",
+    "th_th": "th", "tr_tr": "tr", "fi_fi": "fi", "hu_hu": "hu", "id_id": "id"
+  },
+  "reference_representation": {
+    "indic": "CLS ASCII token sequence from indic_unified_parser wordparse, the same checked reference as the coverage study. Category tokens: retroflex = {tx,txh,dx,nx,sx,lx,rx}; breathy = {gh,jh,dxh,dh,bh}, with breathy checked first (dxh is breathy, not retroflex).",
+    "controls": "espeak-ng IPA, tokenised with the study phone regex. Category tokens use inventory_speech.categorical.category (retroflex bases and retroflex hook; breathy = voiced obstruent with ʰ, ʱ or combining U+0324).",
+    "structural_vs_reference": "PHOIBLE presence is structural and language-level. A language enters a category metric only if its sampled reference actually contains at least 25 tokens of that category, because the metric aligns reference and hypothesis tokens."
+  },
+  "segment_presence_rule": {
+    "retroflex": "PHOIBLE phoneme base in {ʈ,ɖ,ɳ,ʂ,ʐ,ɭ,ɻ,ɽ} or combining retroflex hook U+0322",
+    "breathy": "voiced obstruent base carrying ʰ or ʱ or combining breathy U+0324, excluding devoiced U+0325 and voiceless U+030A",
+    "counts_file": "results/phone_stage/languages.csv (distinct phones, not tokens)",
+    "purpose": "Select structural controls before any audio is decoded. The metric-level decision still uses reference tokens."
+  },
+  "sampling": {
+    "split": "test",
+    "max_seconds": 30.0,
+    "min_sentences": 25,
+    "sentence_cap": 100,
+    "overall_sentence_cap": 50,
+    "retroflex_token_target": 200,
+    "breathy_token_target": 100,
+    "recording_per_sentence": 1,
+    "sentence_order": "ascending sha256('phone_stage_v1:<config>:<sentence_id>')",
+    "recording_choice": "smallest sha256('phone_stage_v1:<config>:<sentence_id>:<source_file>') among recordings of that sentence at most 30 s; source_file is the FLEURS Parquet path basename, which is stable across mirrors",
+    "token_counting": "reference is phonemised before any recognizer runs; no model output is used",
+    "stopping_rule": "Walk sentences in the fixed order. Stop at the first sentence where the sentence count is at least 25 AND (retroflex reference tokens >= 200 OR breathy reference tokens >= 100), or at the sentence cap, whichever comes first.",
+    "control_cap_reason": "The 15 non-Indic languages stop at 50 unique sentences. The category token targets are not the stop rule for controls because the overall-inventory analysis needs a fixed 50-sentence set and the espeak-ng reference may or may not reach a category target. Russian, Sindhi and Urdu reach a category target before the cap; the other controls stop at the cap and still contribute to the overall PER metric.",
+    "g2p_failure": "Record the sentence as g2p_failed and skip it; do not substitute or transliterate another sentence.",
+    "no_imputation": "No audio or reference is fabricated; every manifest row points to a downloaded WAV whose sha256 is verified."
+  },
+  "analysis_eligibility": {
+    "overall_inventory": "language with at least 25 accepted sentences",
+    "retroflex": "at least 25 retroflex reference tokens across accepted sentences",
+    "breathy": "at least 25 breathy reference tokens across accepted sentences",
+    "note": "Category counts are summed over unique sentences; with one recording per sentence, the sentence is both the selection unit and the bootstrap cluster."
+  },
+  "bootstrap": {
+    "unit": "sentence_cluster",
+    "replicates": 2000,
+    "seed": 42,
+    "interval": "95% percentile",
+    "note": "One recording per sentence means the sentence cluster contains one clip. This removes pseudo-replication by construction; it does not create artificial dependence."
+  },
+  "split_policy": {
+    "test": "final phone-stage evaluation once per recognizer",
+    "validation": "timing, schema checks and pilot only; never pooled with test",
+    "no_tuning_on_test": "recognizer choice and prompt policy are fixed before the test run"
+  },
+  "timing": {
+    "measured_on": "2026-12-05, local CPU, 4 existing pilot audit clips (Assamese and Telugu), OMP_NUM_THREADS=8",
+    "allosaurus": {"median_s_per_clip": 3.42, "median_s_per_audio_s": 0.192, "load_s": 0.11},
+    "zipa_small": {"median_s_per_clip": 0.64, "median_s_per_audio_s": 0.128, "load_s": 8.15},
+    "zipa_large": {"median_s_per_clip": 1.3, "median_s_per_audio_s": 0.259, "load_s": 9.94},
+    "implication": "The frozen selection contains 1,230 clips averaging about 12 s. At the measured per-clip rates this projects to about 27 minutes for ZIPA-large, about 70 minutes for Allosaurus and about 13 minutes for ZIPA-small on this CPU, excluding audio extraction. The phone stage is a local resumable run; Colab is only needed for the Whisper test split."
+  },
+  "pipeline": {
+    "stage_1_selection": "scripts/31_select_phone_sentences.py -> manifests/phone/<config>.selection.json (reference tokens only, no audio)",
+    "stage_2_audio": "scripts/32_fetch_phone_audio.py -> manifests/phone/<config>.csv + work/phone_audio/<config>/<clip_id>.wav",
+    "runner": "consumes the CSV only; verifies each WAV sha256, runs the recognizer, writes one row per clip with config_sha256, code commit, package versions, and flushes per row",
+    "access_constraint": "datasets-server rows API refuses splits whose Parquet scan exceeds 300 MB. FLEURS test Parquets are 188-901 MB with a single row group, so stage 2 downloads that one file, extracts only the selected WAVs, and deletes it. No signed URLs and no HF rate-limit retries are needed at run time.",
+    "audio_size": "about 0.6-0.9 MB per clip; 0.86 GiB for the full 1,230-clip package"
+  },
+  "files": {
+    "language_table": "results/phone_stage/languages.csv",
+    "language_meta": "results/phone_stage/languages_meta.json",
+    "selection": "manifests/phone/<config>.selection.json",
+    "manifest": "manifests/phone/<config>.csv",
+    "audio": "work/phone_audio/<config>/<clip_id>.wav",
+    "timing": "results/phone_stage/timing_benchmark.json"
+  }
+}

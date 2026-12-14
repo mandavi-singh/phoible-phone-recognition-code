@@ -1,0 +1,62 @@
+{
+  "policy_id": "shortlist_v1",
+  "created_utc": "2026-12-05",
+  "status": "frozen_before_any_phone_stage_run",
+  "purpose": "Pick 25-30 FLEURS languages for the phone-recognition / inventory-feature stage using metadata only, before any model output is seen.",
+  "target_size": 28,
+  "min_size": 25,
+  "eligibility": {
+    "fleurs": "config present in google/fleurs (102 configs, excluding the aggregate 'all' config)",
+    "whisper": "language code present in Whisper-small generation_config.lang_to_id",
+    "phoible": "largest PHOIBLE inventory exists for the mapped ISO6393 code",
+    "mms_tts": "facebook/mms-tts-<iso> tokenizer_config.json exists and is_uroman == false (no romanisation preprocessing)"
+  },
+  "phoible_iso_override": {
+    "ar_eg": "arb",
+    "az_az": "azj",
+    "et_ee": "ekk",
+    "fa_ir": "pes",
+    "ms_my": "zsm",
+    "ps_af": "pbu",
+    "sw_ke": "swh",
+    "uz_uz": "uzn",
+    "nb_no": "nob"
+  },
+  "mms_alternates": {
+    "arb": ["ara"],
+    "azj": ["aze"],
+    "ekk": ["est"],
+    "pes": ["fas"],
+    "zsm": ["msa"],
+    "pbu": ["pus"],
+    "swh": ["swa"],
+    "uzn": ["uzb"],
+    "nob": ["nor"],
+    "npi": ["nep"],
+    "ory": ["ori"]
+  },
+  "vowel_bins": {
+    "small": [1, 7],
+    "mid": [8, 14],
+    "large": [15, 1000]
+  },
+  "macroarea_source": "Glottolog language row joined on the PHOIBLE largest-inventory Glottocode; first segment of a multi-area string; missing -> Unknown",
+  "diversity": {
+    "max_per_family": 6,
+    "family_cap_steps": [6, 8, 999],
+    "cell_order": ["Africa", "Eurasia", "Papunesia", "Unknown"],
+    "within_cell_order": "ascending sha256('shortlist_v1:' + fleurs_config)[:16]",
+    "round_robin": "Take one language per (macroarea, vowel_bin) cell per pass, in cell order, until target_size or no eligible language remains under the current family cap."
+  },
+  "exclusions": {
+    "all": "aggregate config, not a language",
+    "am_et": "MMS-TTS requires uroman (is_uroman = true)",
+    "ko_kr": "MMS-TTS requires uroman (is_uroman = true)"
+  },
+  "notes": [
+    "Selection uses FLEURS config names, Whisper language codes, PHOIBLE inventory sizes and Glottolog family/macroarea only.",
+    "No audio was downloaded and no model was run for this selection.",
+    "The family cap exists so Indo-European (38 eligible languages) does not dominate the list.",
+    "If fewer than min_size remain after the strict cap, the cap is relaxed through family_cap_steps in order; this is fixed in advance, not chosen after seeing results."
+  ]
+}

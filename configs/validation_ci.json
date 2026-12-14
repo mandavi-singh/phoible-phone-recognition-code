@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-05T08:10:00Z",
+  "unit": "FLEURS sentence id",
+  "reason": "Several speakers read one sentence, so recordings sharing a sentence id are not independent samples.",
+  "primary": {
+    "name": "sentence_cluster_bootstrap",
+    "method": "resample sentence ids with replacement; pool that sentence's clips; recompute the share",
+    "replicates": 2000,
+    "seed": 42,
+    "interval": "2.5th-97.5th percentile"
+  },
+  "secondary": {
+    "name": "sentence_level_wilson",
+    "method": "collapse each sentence to one outcome (wrong if ANY of its clips is wrong-script), then Wilson interval over sentences",
+    "two_sided_alpha": 0.05
+  },
+  "deprecated_for_these_runs": {
+    "name": "clip_level_wilson",
+    "reason": "assumes clips are independent; understates intervals when sentence ids repeat"
+  }
+}

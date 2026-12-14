@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-05T12:02:47Z",
+  "status": "pre-registered before any test-split decode",
+  "why": "A language whose decoder loops or loses script on most clips cannot enter an inventory-feature correlation on equal footing with a clean language. The rule must be fixed before test results exist, otherwise excluding it later is outcome-based selection.",
+  "unusable_clip": {
+    "definition": "wrong_script == true OR periodic_loop == true",
+    "note": "cap_hit alone is not unusable: a capped natural long transcript can still be a valid output; the periodic-loop flag decides.",
+    "flags_source": "configs/loop_flags.json for validation tables; configs/loop_metric_v2.json for the test split, reported side by side"
+  },
+  "primary_analysis": {
+    "unit": "language",
+    "failure_share": "unusable clips / evaluated clips for that language",
+    "exclusion_threshold": 0.5,
+    "rule": "languages with failure_share >= 0.5 are marked failed and excluded from the primary inventory-feature correlation; languages below the threshold stay in",
+    "minimum_language_sample": "a language needs at least 20 evaluated clips to receive a failure share; below that it is descriptive only"
+  },
+  "sensitivity_analysis": {
+    "runs": ["include failed languages", "exclude failed languages"],
+    "reporting": "both correlations are reported with the same correlation/CI code; the primary table is the exclude-failed one"
+  },
+  "disclosure": {
+    "validation_observation": "whisper-small Kannada scored 20/20 periodic loops and whisper-tiny Kannada 20/20 wrong-script on the n=20 validation pilot. Those are pilot diagnostics, not test-split exclusion evidence, but they are why this rule is being written now.",
+    "no_test_peeking": "the threshold is numeric and fixed; no test-split output has been inspected when this file was written"
+  }
+}

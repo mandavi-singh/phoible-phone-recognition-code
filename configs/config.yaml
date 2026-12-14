@@ -1,0 +1,122 @@
+# Keep IDs explicit. Add only languages whose model support you have checked.
+paths:
+  phoible_csv: data/phoible/phoible.csv       # copied locally; not distributed here
+  family_csv: null                            # optional: ISO6393,family
+  results_dir: results
+  work_dir: work
+  equipment_manifest: data/atr/manifest.csv  # optional ATR extension
+experiment:
+  num_clips: 50
+  fleurs_split: test
+  seed: 42
+  bootstrap_replicates: 2000
+  rare_language_fraction: 0.01
+  pooled_vowel_set_size: 10
+  min_correlation_languages: 8
+models:
+  phone_asr_id: facebook/wav2vec2-lv-60-espeak-cv-ft
+  multilingual_asr_id: openai/whisper-tiny  # low-disk CPU pilot; elevate only with enough storage
+  tts_prefix: facebook/mms-tts-
+  s3m_atr_id: facebook/wav2vec2-xlsr-300m
+languages:
+  # key: [FLEURS config, Whisper code, phonemizer/espeak code, MMS-TTS ISO3, PHOIBLE ISO6393 candidates]
+  hindi:
+    fleurs: hi_in
+    whisper: hi
+    espeak: hi
+    tts: hin
+    phoible_iso: [hin]
+  bengali:
+    fleurs: bn_in
+    whisper: bn
+    espeak: bn
+    tts: ben
+    phoible_iso: [ben]
+  marathi:
+    fleurs: mr_in
+    whisper: mr
+    espeak: mr
+    tts: mar
+    phoible_iso: [mar]
+  gujarati:
+    fleurs: gu_in
+    whisper: gu
+    espeak: gu
+    tts: guj
+    phoible_iso: [guj]
+  punjabi:
+    fleurs: pa_in
+    whisper: pa
+    espeak: pa
+    tts: pan
+    phoible_iso: [pan]
+  assamese:
+    fleurs: as_in
+    whisper: as
+    espeak: as
+    tts: asm
+    phoible_iso: [asm]
+  nepali:
+    fleurs: ne_np
+    whisper: ne
+    espeak: ne
+    tts: null  # facebook/mms-tts-npi and -nep both returned 401 during API check
+    phoible_iso: [npi, nep]
+  odia:
+    fleurs: or_in
+    whisper: or
+    espeak: or
+    tts: ory
+    phoible_iso: [ory]
+  tamil:
+    fleurs: ta_in
+    whisper: ta
+    espeak: ta
+    tts: tam
+    phoible_iso: [tam]
+  telugu:
+    fleurs: te_in
+    whisper: te
+    espeak: te
+    tts: tel
+    phoible_iso: [tel]
+  kannada:
+    fleurs: kn_in
+    whisper: kn
+    espeak: kn
+    tts: kan
+    phoible_iso: [kan]
+  malayalam:
+    fleurs: ml_in
+    whisper: ml
+    espeak: ml
+    tts: mal
+    phoible_iso: [mal]
+  # Non-Indian comparison languages improve the correlation sample. Start with these;
+  # expand to 30+ languages after the pilot only if model/G2P support is verified.
+  turkish:
+    fleurs: tr_tr
+    whisper: tr
+    espeak: tr
+    tts: tur
+    phoible_iso: [tur]
+  finnish:
+    fleurs: fi_fi
+    whisper: fi
+    espeak: fi
+    tts: fin
+    phoible_iso: [fin]
+  spanish:
+    fleurs: es_419
+    whisper: es
+    espeak: es
+    tts: spa
+    phoible_iso: [spa]
+  english:
+    fleurs: en_us
+    whisper: en
+    espeak: en-us
+    tts: eng
+    phoible_iso: [eng]
+  # Confound control: fill with values from the exact ASR model's training paper only.
+  # Add whisper_training_hours: <number> per language when verified; never infer from model size.

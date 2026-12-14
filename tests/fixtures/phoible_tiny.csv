@@ -1,0 +1,8 @@
+ISO6393,InventoryID,Phoneme,SegmentClass
+eng,1,a,vowel
+eng,1,i,vowel
+eng,1,p,consonant
+eng,2,a,vowel
+hin,3,a,vowel
+hin,3,u,vowel
+hin,3,b,consonant

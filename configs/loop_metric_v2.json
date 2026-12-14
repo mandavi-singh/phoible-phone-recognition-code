@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-05T12:02:47Z",
+  "status": "pre-registered for the test split; NOT applied to validation labels",
+  "design_provenance": "Designed after reading the validation ambiguous strings (tiny Tamil natural clips with mass 0.147-0.163 and no cap-hit). It fixes a known short-text artefact, so it must not be presented as an a-priori threshold; it is frozen before any test-split decoding.",
+  "defect_it_fixes": "periodic_mass = max_count * 8 / len(text). When one 8-gram occurs twice, mass is 16/len, so any transcript shorter than ~123 characters crosses 0.13 with a single natural doubled phrase. A minimum repeat count removes that case.",
+  "definition": {
+    "ngram_size": 8,
+    "min_repeat_count": 4,
+    "max_count": "maximum count of any distinct 8-gram",
+    "periodic_mass": "max_count * 8 / len(text) if max_count >= min_repeat_count else 0.0",
+    "loop_threshold": 0.5,
+    "ambiguous_mass_band": [0.13, 0.5],
+    "ambiguous_requires": "min_repeat_count met AND mass in band",
+    "zlib_compression_threshold": 4.0,
+    "zlib_min_characters": 100,
+    "zlib_note": "compression score stays undefined (NaN) below 100 characters; it is a conjunct for the loop label, never a standalone flag"
+  },
+  "script_notation": "With the minimum count, mass = 8*k/len for k >= 4, so the 0.13 band starts at len <= ~246 for k=4 instead of len <= ~123 for k=2.",
+  "language_scope": {
+    "validated_scripts": "native Indic scripts only",
+    "latin_output": "not validated; 8-gram statistics on Latin transliteration are reported but never interpreted as loop evidence"
+  },
+  "policy": {
+    "applies_to": "test-split forced decoding with the frozen protocol",
+    "validation_labels": "unchanged: configs/loop_flags.json stays primary for the validation tables already reported",
+    "reporting": "report v1 and v2 side by side for the test split; v1 is the pre-existing definition, v2 is the registered short-text fix",
+    "no_retuning": "thresholds in this file must not be changed after test decoding starts"
+  }
+}

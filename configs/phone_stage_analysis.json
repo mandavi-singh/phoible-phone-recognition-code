@@ -1,0 +1,60 @@
+{
+  "analysis_id": "phone_stage_analysis_v1",
+  "created_utc": "2026-12-05",
+  "status": "frozen_before_any_test_decode",
+  "purpose": "Analysis rules for the phone stage. Kept separate from the sampling policy so a descriptive correction to the policy text cannot change the analysis.",
+  "eligibility": {
+    "overall_inventory": "a language enters the overall PER analysis when it has at least 25 accepted sentences in the manifest",
+    "category": "a language enters a category metric only when the summed reference tokens of that category reach at least 25 across accepted sentences",
+    "min_reference_tokens": {"overall_sentences": 25, "retroflex": 25, "breathy": 25},
+    "zero_tokens": "reported as not applicable with reason zero_reference_tokens, never as 0.0 accuracy",
+    "below_threshold": "reported as not applicable with reason insufficient_reference_tokens, never pooled into a group mean"
+  },
+  "metrics": {
+    "category_accuracy": "sum(correct) / sum(correct + substituted + deleted) over reference positions of the category, pooled across clips in the language",
+    "category_asymmetry": "only reference positions of the target class are scored. A hypothesis token of the target class aligned to a non-target reference position does not lower the score, so this is recall-like over reference category tokens, not precision and not F1. Substitutions and deletions of target-class reference tokens do lower it.",
+    "overall_per": "sum(reference-class edit distance) / sum(reference class tokens), including insertions; pooled across clips in the language",
+    "overall_per_classes": "the same BR/RF/V/C class alphabet as the category metrics. PER is sensitive to category boundaries, not to place or manner distinctions inside C, so it is not exact-phone error rate. It is reported as the coarse overall agreement measure the study can compute across both reference alphabets.",
+    "pooling": "micro (token/class weighted), not the mean of per-clip rates",
+    "empty_hypothesis_share": "share of clips whose hypothesis token list is empty; reported beside CER/PER, never dropped",
+    "sampling_note": "sentence counts differ by group by design (category targets for Indic, 50-sentence cap for controls); group comparisons are descriptive and are not equated for sample size."
+  },
+  "bootstrap": {
+    "unit": "sentence_cluster",
+    "replicates": 2000,
+    "seed": 42,
+    "interval": "95% percentile",
+    "resampling": "sentences are resampled with replacement inside a language; all clips of a resampled sentence join together (one clip per sentence by construction)",
+    "note": "Percentile interval; no normal approximation. It is a sentence-cluster bootstrap because the sentence, not the clip, is the independent unit."
+  },
+  "correlations": {
+    "overall_inventory": {
+      "x": "phoible_inventory_size",
+      "y": "pooled_per",
+      "method": "spearman",
+      "languages": "all 27, because every language can be scored on overall PER",
+      "interpretation": "descriptive association with a structural inventory-size upper bound, not a causal claim"
+    },
+    "retroflex": {
+      "x": "phoible_retroflex_phones",
+      "y": "retroflex_category_accuracy",
+      "method": "spearman",
+      "languages": "only languages that pass the retroflex token threshold",
+      "interpretation": "pilot only if fewer than 25 languages; reported with n and p, never as a confirmatory test"
+    },
+    "breathy": {
+      "x": "phoible_breathy_phones",
+      "y": "breathy_category_accuracy",
+      "method": "spearman",
+      "languages": "only languages that pass the breathy token threshold",
+      "interpretation": "pilot only if fewer than 25 languages; reported with n and p, never as a confirmatory test"
+    },
+    "multiple_comparisons": "three correlations; report all three and do not select the significant one"
+  },
+  "reporting": {
+    "pairs": "retroflex and breathy accuracy are always reported together for a language",
+    "groups": "indic_core, structural_control, overall_control summaries are descriptive; category metrics are not averaged over languages that failed eligibility",
+    "disclosure": "reference tokens come from G2P, so a category score measures agreement with the reference representation as well as recognizer behaviour; PHOIBLE presence is structural and may disagree with the reference",
+    "no_test_tuning": "metric, eligibility, bootstrap and correlation rules are fixed before the test decode"
+  }
+}

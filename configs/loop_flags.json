@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-05T07:37:01Z",
+  "periodic_mass_threshold": 0.5,
+  "compression_ratio_threshold": 4.0,
+  "characters_min": 100,
+  "ambiguous_mass_band": [0.13, 0.5],
+  "periodic_mass_definition": "max count of any 8-gram * 8 / len(text)",
+  "calibration_provenance": {
+    "sample": "whisper-small partial run, 8 Kannada + 8 Tamil clips (old sentence-id selection), before the n=20 clip_id run",
+    "loop_scores": [3.62, 3.62],
+    "natural_max_score": 0.13,
+    "selection": "0.5 chosen between the observed natural max (0.13) and loop values (3.62); compression conjunct fixed at 4.0"
+  },
+  "circularity_disclosure": "The calibration sample overlaps 8 of the 20 clips in the n=20 evaluation run. The threshold is applied unchanged to the n=20 results; it was not re-tuned after seeing them.",
+  "policy": {
+    "score_ge_threshold": "periodic_loop",
+    "score_in_band": "ambiguous_periodic; report strings and do not label loop or natural",
+    "score_below_band": "no periodic-loop evidence",
+    "cap_hit": "n_sequence_tokens equals the generation max_length; EOS never emitted",
+    "independence": "wrong_script, cap_hit and periodic_loop are non-exclusive flags"
+  },
+  "cap_hit_without_periodic_loop_rule": {
+    "applies_when": "cap_hit == true and periodic_loop == false",
+    "legit_long_transcript": "hypothesis/reference length ratio <= 1.5 AND character error rate against raw_transcription < 0.5",
+    "non_periodic_hallucination_or_repetition": "every other cap-hit clip without periodic-loop evidence",
+    "decision_source": "raw_transcription vs decoded text; whitespace stripped; jiwer.cer on characters",
+    "registered": "2026-12-05T07:37:01Z, before the n=20 clip_id run finished"
+  }
+}

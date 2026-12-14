@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-05T12:02:47Z",
+  "status": "registered; validation ablation NOT yet run in full (local machine is plumbing/diagnostics only)",
+  "scope": "FLEURS validation split, same unique clips as the n=20 forced run, forced language, utterances <= 30 s",
+  "levers": {
+    "greedy": {
+      "kwargs": {"task": "transcribe", "language": "<language>", "do_sample": false, "num_beams": 1, "return_timestamps": false},
+      "cap": "none; generation stops at max_length 448 total sequence"
+    },
+    "fallback": {
+      "kwargs": {"task": "transcribe", "language": "<language>", "num_beams": 1, "return_timestamps": false,
+                 "temperature": [0.0, 0.2, 0.4, 0.6, 0.8, 1.0],
+                 "compression_ratio_threshold": 1.35},
+      "cap": "none",
+      "caveat": "fallback temperatures above 0 use sampling (do_sample=True), so this lever is not greedy; logprob_threshold and no_speech_threshold stay unset"
+    },
+    "timestamps": {
+      "kwargs": {"task": "transcribe", "language": "<language>", "do_sample": false, "num_beams": 1, "return_timestamps": true},
+      "cap": "none"
+    },
+    "cap_fixed": {
+      "kwargs": {"max_new_tokens": "frozen per-language cap"},
+      "cap_source": "configs/cap_table_validation.json, policy fixed"
+    },
+    "cap_duration": {
+      "kwargs": {"max_new_tokens": "min(440, max(10, ceil(1.5 * (p95 tokens/s * clip_duration + 1))))"},
+      "cap_source": "configs/cap_table_validation.json, policy duration_scaled"
+    }
+  },
+  "transformers_support_check": {
+    "version": "5.15.0",
+    "short_form_fallback": "supported: WhisperGenerationMixin.generate calls generate_with_fallback for short-form inputs too, and _need_fallback evaluates compression_ratio_threshold",
+    "compression_ratio": "computed on the zlib compression of raw generated token bytes, not on decoded text",
+    "source_guardrail": "do not set no_speech_threshold without logprob_threshold; the source compares logprobs that are only defined when logprob_threshold is set",
+    "timestamps": "return_timestamps=True is accepted for short-form; generation_config.no_timestamps_token_id is present in whisper checkpoints"
+  },
+  "metrics": {
+    "loop_rate": "configs/loop_metric_v2.json (min repeat count 4) on forced text; report v1 alongside",
+    "cer": "per-clip character edit distance / reference length, median primary, cluster bootstrap over sentence ids",
+    "wrong_script": "target-script share < 0.5",
+    "same_clips": "all levers are paired on the identical clip set"
+  },
+  "selection_rule": {
+    "applies": "per model x language, after all levers finish on validation",
+    "eligibility": "wrong-script share must not exceed greedy by more than 0.10 absolute",
+    "meaningful_improvement": "loop_rate_v2 must be at least 0.20 absolute below greedy",
+    "if_no_lever_qualifies": "keep greedy (parsimony)",
+    "ranking": ["lowest loop_rate_v2", "lowest median per-clip CER", "lowest total decode seconds"],
+    "freeze": "the chosen lever name plus the sha256 of its kwargs are written to the test manifest before the first test decode; no lever may be swapped after test output exists",
+    "reporting": "all levers are reported on both validation and test, even the ones not chosen"
+  },
+  "why_levers_can_fail_on_kannada": "Loop-onset diagnostic on the n=20 whisper-small run: 20/20 capped clips have 0 leading characters matching the reference, none contain any of the first three reference words, and the median hypothesis is a single repeated token. The failure starts at token 0, not after a correct opening, so a decoding lever has little to correct.",
+  "not_levers_here": {
+    "no_repeat_ngram_size": "still forbidden",
+    "beam_search": "not tested; keeps the decode settings comparable to the primary run"
+  }
+}

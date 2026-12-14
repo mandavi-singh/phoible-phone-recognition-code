@@ -1,0 +1,8 @@
+﻿# Copy this file to configs/local.yaml and replace placeholders with your paths.
+# Local source assets are never committed to this public code repository.
+study_root: <path-to-PHOIBLE-reproduction-run>/coverage-study
+phoible_csv: <path-to-PHOIBLE-data>/data/phoible/phoible.csv
+india_sample_csv: <path-to-PHOIBLE-reproduction-run>/coverage-study/data/india_sample.csv
+wav2vec2_vocab_json: <path-to-PHOIBLE-reproduction-run>/coverage-study/data/wav2vec2_vocab.json
+zipa_small_dir: <path-to-ZIPA-small-checkpoint>
+zipa_large_dir: <path-to-ZIPA-large-checkpoint>

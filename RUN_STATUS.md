@@ -1,6 +1,6 @@
 # Actual run status
 
-This is an engineering/pilot audit, **not a conference-ready result**. Values are read from generated files; nothing is filled by hand.
+This is an engineering and pilot audit, not a production benchmark. Values are read from generated files; nothing is filled by hand.
 
 ## Reproduction
 
@@ -269,14 +269,14 @@ Built from phone-stage criteria only: FLEURS config, largest PHOIBLE inventory, 
 - Sampling (policy `configs/phone_stage_policy.json`, sha256 `62c6aa4e...`): FLEURS test, <=30 s, unique sentences ordered by `sha256("phone_stage_v1:<config>:<sentence_id>")`, one recording per sentence by a second hash, stop at >=25 sentences AND (>=200 retroflex or >=100 breathy reference tokens), cap 100 (Indic) or 50 (controls). Reference tokens only; no recognizer output existed at selection time. The policy text was revised after selection: the first draft predicted zero category tokens for every structural control, which the measured references contradict. No group, sampling, threshold or metric changed; the superseded sha256 was `57a171e4...`, and stage 1 was rerun to confirm the recordings are identical.
 - Selection result: **1,230 clips, 147,498 reference tokens, 3,080 retroflex, 886 breathy**. All 12 Indic languages stopped on a category target (25-67 sentences); the 15 controls stopped at the 50-sentence cap except Russian, Sindhi and Urdu, which hit a category target. Per-language counts: `results/phone_stage/selection_summary.csv` (sha256 `1b84eaa9...`).
 - `wordparse` failed on 153 sentences across the Indic languages (3-22 per language), on digits, Latin text and some punctuation. The frozen rule skips them; they are not replaced, so the sampled text under-represents sentences with numbers. Counts are in the selection summary.
-- Scope and exclusions (`exclusion_rates.csv` / `exclusion_rates.json`, `work/report_exclusions.py`): the study covers **<=30 s utterances only**. Across the 27 test splits, 99 of 20,762 recordings are longer than 30 s (pooled 0.48%, max 1.52% for one language), so the duration rule removes little but is reported per language rather than assumed. G2P could not parse 153 eligible sentences (max 6.8% of a language's <=30 s unique sentences); they are skipped, never imputed. Both rates are per-language columns in the CSV so the paper can state the scope without a pooled-only claim.
+- Scope and exclusions (`exclusion_rates.csv` / `exclusion_rates.json`, `work/report_exclusions.py`): the study covers **<=30 s utterances only**. Across the 27 test splits, 99 of 20,762 recordings are longer than 30 s (pooled 0.48%, max 1.52% for one language), so the duration rule removes little but is reported per language rather than assumed. G2P could not parse 153 eligible sentences (max 6.8% of a language's <=30 s unique sentences); they are skipped, never imputed. Both rates are per-language columns in the CSV so the report can state the scope without a pooled-only claim.
 - Timing benchmark (`results/phone_stage/timing_benchmark.json`, 4 pilot clips, local CPU, OMP 8): Allosaurus 3.42 s/clip and 0.192 s/audio-s; ZIPA-small 0.64 s/clip and 0.128 s/audio-s; ZIPA-large 1.30 s/clip and 0.259 s/audio-s. The 1,230 selected clips average about 12 s, so the decode projects to about 27 min (ZIPA-large), 70 min (Allosaurus) and 13 min (ZIPA-small), excluding audio extraction. These are projections from 4 clips, not measured run times.
 - Measured decode (`results/phone_stage/timing_measured.json`): over all 1,230 clips per model the per-clip `decode_seconds` median is **2.01 s** (p95 3.79, max 8.49) for ZIPA-large and **1.78 s** (p95 4.09) for Allosaurus, with 8 pinned threads on local CPU. Four Allosaurus clips recorded 60-2,632 s because the C: volume fell to **0.07 GB free** during that batch and I/O stalled the process; those values are listed as `stall_clips`, not used as compute estimates. Each model's wall time also includes one model load per language and the retries caused by that disk event.
 - Stage 1 (`scripts/31_select_phone_sentences.py`) reads only the Parquet `id`/`path`/`num_samples`/`raw_transcription` columns and writes `manifests/phone/<config>.selection.json`. Stage 2 (`scripts/32_fetch_phone_audio.py`) extracts the selected WAVs and writes the runner CSV. The datasets-server rows API now refuses any split whose Parquet scan exceeds 300 MB, and every FLEURS test Parquet is a single 188-901 MB row group, so stage 2 downloads that one file per language, extracts only the selected clips and deletes it: about 15 GB of transient download for 0.87 GiB of shipped audio.
 - Stage 2 is **complete for all 27 languages**: 27 manifests, 1,230 clips, 147,498 reference tokens. `scripts/35_package_phone_stage.py --verify-only` hashed every shipped WAV and found 0 mismatches; every manifest clip count and token total equals `selection_summary.csv`. The manifests now record the revised policy sha `62c6aa4e...`; `results/phone_stage/policy_revision_audit.json` (sha256 `4238aec1...`) compares all 27 selections before and after the rerun on recordings, stop reason, counts and group, and reports them identical.
 - Interface: `docs/phone_stage_interface.md`, output schema `configs/phone_stage_output_row.schema.json`, validation sample `manifests/phone/ta_in.validation_sample.csv` (12 clips, 1,343 tokens, sha256 `797c4ed8...`), and a 2-clip ZIPA-large demo `results/phone_stage/demo_zipa_large.jsonl` (sha256 `364c9036...`, **not a result**; RF 21/26 and 14/29 on validation). Every row carries `config_sha256`, `scoring_sha256`, code commit/dirty flag, model sha256 and package versions; the runner verifies WAV sha256 and downloads nothing.
 - Reference runners exist for both recognizers: `scripts/36_run_phone_zipa.py` (ZIPA small/large, greedy CTC) and `scripts/37_run_phone_allosaurus.py` (`uni2005`, forced `allosaurus_lang_id`). Both were smoke-tested on 2 Tamil clips, validate against the row schema, resume by `(run_id, clip_id)`, and were rerun with 2/2 rows reused. FLEURS WAVs are IEEE float, so the Allosaurus runner writes a deterministic PCM-16 temp copy after the hash check and deletes it.
-- Package (`scripts/35_package_phone_stage.py --with-results`, rebuilt after the post-hoc analyses and the licence note): `dist/phone_stage` holds 29 archives - `phone_stage_core.zip` (configs, manifests, selection metadata, docs, runner/summarizer/audit scripts, the scoring module with `categorical.py`, and `LICENSES.md`), 27 `audio_<config>.zip` (stored WAVs) and `phone_stage_results.zip` (54 JSONL run files, summary/group/correlation/clips tables, validation, integrity, determinism and rescore audits, sensitivity/exploratory files and `paper_tables/`). `PACKAGE.json` records each archive's exact byte size and sha256, the per-language manifest sha256 and the policy/scoring/analysis hashes. `--verify-only` re-hashed all 1,230 WAVs with 0 mismatches after the build. Demo rows and the old 19-language smoke directory are not included.
+- Package (`scripts/35_package_phone_stage.py --with-results`, rebuilt after the post-hoc analyses and the licence note): `dist/phone_stage` holds 29 archives - `phone_stage_core.zip` (configs, manifests, selection metadata, docs, runner/summarizer/audit scripts, the scoring module with `categorical.py`, and `LICENSES.md`), 27 `audio_<config>.zip` (stored WAVs) and `phone_stage_results.zip` (54 JSONL run files, summary/group/correlation/clips tables, validation, integrity, determinism and rescore audits, sensitivity/exploratory files and the copied summary tables). `PACKAGE.json` records each archive's exact byte size and sha256, the per-language manifest sha256 and the policy/scoring/analysis hashes. `--verify-only` re-hashed all 1,230 WAVs with 0 mismatches after the build. Demo rows and the old 19-language smoke directory are not included.
 - Scoring fix frozen before any test decode (`configs/phone_stage_scoring.json`, sha256 `b31e8be2...`): the legacy `08_forced_alignment.classify_hyp` counted only U+0324 as breathy, but ZIPA's vocabulary contains ʰ and no ʱ/U+0324, so the legacy classifier could not score a ZIPA breathy token at all. `src/inventory_speech/phone_stage.py` re-attaches combining marks and classifies ʰ/ʱ/U+0324 on a voiced obstruent as breathy. This is definitional and was not tuned on model output.
 
 <!-- phone-results:start -->
@@ -427,7 +427,7 @@ At a glance (values copied from the files):
 
 These are reported separately and do not replace the frozen tables above. Files:
 `results/phone_stage/{exploratory_*,sensitivity_*,correlation_cis.json,retroflex_scatter.csv,retroflex_loo.csv,group_descriptive.csv,symbol_coverage_audit.json}` and copies in
-`results/phone_stage/paper_tables/`.
+the copied summary tables.
 
 - **Symbol-coverage audit.** No hypothesis-side miss was found: of 135,291 ZIPA and 120,884
   Allosaurus tokens, **0** tokens that carry ʰ/ʱ/U+0324 on a voiced obstruent fall outside
@@ -537,58 +537,14 @@ These are reported separately and do not replace the frozen tables above. Files:
   language medians and ranges in `group_descriptive.csv`. Reference class mixes and target
   token availability differ by group, so this is not an "Indic is harder" claim. Cross-model
   PER differences are likewise not a model ranking because alphabets and decoders differ.
-- **Paper assets.** `results/phone_stage/paper_tables/` has the per-language table (27 rows
+- **Result tables.** `results/phone_stage/` contains the per-language tables (27 rows
   per model, with CIs and token denominators), correlations with intervals, group
-  descriptives, retroflex LOO, aspiration, notation census and `PROVENANCE.json` with source
-  sha256 values. Its README states which tables are primary and gives the safe wording.
-  `paper/` holds the generated pack (outline, key numbers, 16 LaTeX tables, 2 figures,
-  49 data copies), a filled first draft (`DRAFT_v1.md`), the official-class
-  submission source (`paper/latex/`), and a 25-sequence manual
-  reference-validity sheet (`paper/reference_check/`, 13 Hindi + 12 Bengali, with audio).
-  The manual check has **not** been completed yet; the draft says so.
+  descriptives, retroflex leave-one-out checks, aspiration and notation censuses, and
+  `PROVENANCE.json` with source sha256 values. The 25-sequence native-speaker
+  reference check is prepared but has **not** been completed, so no validated-reference
+  result is claimed.
 
-## Submission status (verified 7 Dec 2026)
-
-- **Venue rules.** Official the conference 2027 CFP and submission pages read:
-  regular paper up to 4 content pages + 2 pages for references, acknowledgements
-  and the generative-AI disclosure; two-column A4 with the official class;
-  anonymised; `.bib` required with the PDF.
-- **LaTeX is mandatory.** The Word template is withdrawn and must not be used. A
-  submission source built with the official Paper Kit is in `paper/latex/`
-  (`main.tex`, `supplement.tex`, `the conference27.cls`, `IEEEtran.bst`,
-  `mybib.bib`, `ABSTRACT.txt`). MiKTeX 25.12 was installed locally and both
-  documents were built and checked: `main.pdf` is **5 pages** (all content on
-  pages 1-4, references on page 5), `supplement.pdf` is 4 pages, with no overfull
-  boxes and no unresolved citations. Metadata is anonymous
-  (`Author = Anonymous submission (paper in review)`).
-- **Final verification (tag `phone-stage-v1.10`).** All gates pass: 73 offline
-  tests, `check_paper_tables.py` (17 tables, regeneration diff and decimal
-  provenance), `check_latex_source.py` (abstract, inputs, citations, and every
-  decimal in `main.tex` traceable to `KEY_NUMBERS.md`), and
-  `scripts/35_package_phone_stage.py --verify-only` (27 manifests, 1,230 clips,
-  0 WAV mismatches). `dist/paper_pack_anonymous.zip` was rebuilt (104 files,
-  sha256 `f13cb339...`, no `VENUE_PLAN.md`, no logs, no author paths). The
-  25-sequence reference sheet is generated in `paper/reference_check/` and waits
-  on a native speaker.
-- **Generative AI disclosure is mandatory** before the references. `main.tex`
-  contains a draft section marked `% AUTHOR CHECK`; it must be confirmed by all
-  authors before submission.
-- **Abstract limit:** 1000 characters. `paper/latex/ABSTRACT.txt` is 976 and is
-  the version to paste into the submission form.
-- **Citations verified against primary pages:** Allosaurus (the conference 2020), ZIPA
-  (ACL 2025, arXiv 2505.23170), PRiSM (ACL 2026, arXiv 2601.14046), Ji et al.
-  (arXiv 2206.12489), Barman et al. TTS (the conference 2026, arXiv 2607.01965),
-  Barman et al. recoverability (EACL 2027, arXiv 2612.01164), Patil \& Rao
-  (the conference 2013, DOI 10.21437/the conference.2013-437), FLEURS (SLT 2022),
-  PHOIBLE 2.0, wav2vec 2.0 (NeurIPS 2020).
-- **Deadline:** portal opens 19 Jan 2027, submission 9 Feb 2027, update 16 Feb
-  2027, notification 2 Jun 2027. The local working deadline is the submission
-  deadline.
-- **Still blocked:** reference-validity manual check (human), authorship/venue
-  approval (senior author), final AI-disclosure wording, and every `[FILL]` in
-  `DRAFT_v1.md` (reference-source wording, group definitions, FLEURS split).
-
-## Hard limits
+## Scope and limitations
 
 - Stratified batch: 25 clips over 8 languages; **not enough for language rankings or reliable coverage-to-accuracy correlations**.
 - Seven ASR/TTS language conditions completed; Odia is unsupported/NA on Whisper, not mapped to another language. Tiny-ASR and some long-form CERs are high, so this is a technical audit, not a TTS ranking.

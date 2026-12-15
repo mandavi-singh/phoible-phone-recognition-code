@@ -16,7 +16,7 @@ scoring or analysis files changes when this model is added; its outputs get thei
 
 ZIPA and Allosaurus both receive an explicit language identifier at decode time. The two
 models also disagree sharply on retroflex recovery (pooled recall 0.569 vs 0.155), which
-is exactly the result the paper reports as recognizer-dependent. A third model with no
+is exactly the result the final 27-language analysis reports as recognizer-dependent. A third model with no
 language id at all separates "the recognizer knows which language this is" from "the
 recognizer has the phone in its output space". If the retroflex/pooled pattern holds here
 too, the recognizer-dependence claim is not an artefact of the two language-conditioned
@@ -128,7 +128,7 @@ retroflex tokens. With three models this is reported as a descriptive rank table
 (`results/phone_stage/model_rank_table.csv`), with both metrics pooled over the same 12
 Indic-core languages: class-PER rank next to retroflex-recall rank, rank 1 = best (lowest
 PER, highest RF recall), and the gap between them. No correlation and no p-value at n=3,
-and no claim that one model is better overall. It supports the paper's actual statement -
+and no claim that one model is better overall. It supports the actual statement -
 that class-level PER and category-level recovery are different measurements - rather than
 replacing it.
 

@@ -1,47 +1,76 @@
-# Research design: decisions to freeze before seeing headline results
+# Experiment design and scope
 
-## Own extension, not three unrelated experiments
+This file records the decisions that were fixed before the final scoring run.
+It records decisions made before scoring.
 
-A single narrative connects the parts: **inventory structure → system difficulty → category-level diagnosis**. The humidity paper and the separate lab manuscripts are not folded into this claim.
+## Data unit
 
-### Experiment A — Inventory and coverage
+- One language is one ISO6393 code and one PHOIBLE inventory.
+- The inventory is the largest PHOIBLE inventory for that ISO code, fixed in
+  code before scanning model outputs.
+- An inventory can describe a different national variety from the FLEURS
+  recording. Inventory size is therefore a language-level structural value, not
+  a variety-level acoustic measurement.
+- Audio and reference tokens come from the frozen FLEURS test sample and the
+  frozen CLS/eSpeak reference pipeline.
 
-- Unit: one ISO6393 inventory (largest inventory rule, fixed in code).
-- Features: inventory size, V/(V+C), cross-language rare-phoneme share, frequency/maximin vowel coverage.
-- Save every selected IPA set and data hash. Check how sensitive conclusions are to the largest-inventory rule before presentation.
+## Sampling
 
-### Experiment B — Phonological category diagnostics
+- Candidate languages are screened with PHOIBLE, Glottolog, FLEURS and MMS-TTS
+  availability constraints.
+- The final list contains 27 languages, one below the target 28, because the
+  family cap and cell coverage stopped there.
+- Selection is deterministic and target-rich: it favours material containing
+  retroflex and breathy-voiced reference tokens.
+- The sample is appropriate for a category audit, not for prevalence estimates
+  or population-level language rankings.
 
-- Initiate with Hindi/Bengali (voiced breathy obstruents present) and a Dravidian contrast. Marathi/Gujarati/Punjabi are next only after G2P inspection.
-- Primary outputs: retroflex and breathy category accuracy, denominators, clip bootstrap CI, error type. No universal "breathy = 0%" claim is anticipated; measure it.
-- `voiced stop + /h/` is a distinct failure pattern, not a correct prediction.
-- Reference quality: inspect at least a stratified manual sample. Record G2P disagreements. For publishable acoustic claims, manually verify reference phones/alignment rather than relying solely on expected orthography.
+## Models
 
-### Experiment C — Human ASR and TTS intelligibility proxy
+- Primary pair: ZIPA-large and Allosaurus, decoded on the same manifests with
+  the same frozen scorer.
+- Post-hoc extension: wav2vec2-lv-60-espeak-cv-ft, complete on 27/27 languages.
+  It is reported separately and never pooled with the primary pair.
+- ZIPA-small, Whisper, MMS-TTS and the tiny-ASR proxy are pilot or diagnostic
+  tools. They are not part of the primary 27-language comparison.
+- No model was trained or fine-tuned.
 
-- Same ASR backend across all comparisons. Report human and synthesized conditions separately per language.
-- MMS-TTS and Whisper expose different training-data confounds; corpus CER is not a direct phonological faithfulness test.
-- A second ASR backend is the strongest immediate robustness addition if the first-stage pattern is interesting.
-- CIs account for within-language clips; language comparisons need languages as the unit.
+## Metrics
 
-### Optional Experiment D — ATR audit
+- Class-level phone error rate (PER) over reference classes V, C, RF and BR.
+- Recall-like category scores over reference retroflex and breathy-voiced
+  tokens, always with the reference denominator.
+- Error-direction shares and notation censuses are descriptive.
+- A category that cannot be written, or was never emitted in this sample, is
+  reported unavailable, not as zero recall.
+- Scores are text-aligned and class-level. They are not exact-phone accuracy or
+  acoustic forced-alignment scores.
 
-- Not mandatory for the main claim and not generated from text alone.
-- Nested lexeme-grouped CV for the main human estimate. MFCC-39 (and F1 if available) as baselines.
-- Human→TTS mismatch uses class-conditional rates. Gold +ATR predicted −ATR and gold −ATR predicted +ATR have different denominators; raw error-share ratios exaggerate imbalance.
+## Validation rules
 
-## Execution phases
+- Reference phones are automatically generated, not manually verified acoustic
+  phones. The 25-sequence native-speaker check is prepared but not completed.
+- Missing or empty cells stay missing/NA. They are not imputed or counted as
+  zero.
+- Negative, null and contradictory results are kept.
+- Every reported number must come from a generated result file.
+- Fresh reruns, WAV hashes, row schemas and configuration hashes are checked
+  before a run is treated as complete.
+- Pilot stages and the final 27-language stage are not additive.
 
-| Phase | Action | Exit condition |
+## Execution record
+
+| Phase | Work | Exit condition |
 |---|---|---|
-| 1. Pipeline smoke test | unit tests + Hindi/Bengali/Tamil, 3 clips | All CSVs, no crash, outputs inspected |
-| 2. Reference audit | small fixed set of phones/clips across target categories | IPA classes and G2P failure cases documented |
-| 3. Main runs | fixed 50–100 clips/language, 6–9 languages first | All denominators and CIs available; empty classes reported |
-| 4. Expansion | more Indian and comparison languages, aim 30+ total if supported | Language-level associations adequately powered |
-| 5. Robustness | second ASR backend, training-hour control, IPA/manual subset | Main pattern survives or conclusion is qualified |
-| 6. Optional ATR | only permissioned annotated data | Nested human + directional transfer audit complete |
-| 7. Writing | generate tables/figures from scripts and fill report | Every number traceable; no cherry-picked null removal |
+| 1. Smoke test | Unit tests and a few clips per language | Pipeline runs, outputs inspected |
+| 2. Reference audit | Small fixed phone/clip set | Class mapping and parser failures documented |
+| 3. Bounded pilot | 25 clips across 8 languages | Protocol and failure modes visible |
+| 4. Frozen 27-language run | 1,230 clips, two primary models | All rows schema-valid, hashes and denominators checked |
+| 5. Robustness | Determinism, notation, sensitivity and third-model extension | Findings qualified or left descriptive |
 
-## What to show the advisor
+## Scope
 
-Only after phases 1–3: one clean summary table, 2–3 informative figures (language×category heatmap, error taxonomy, coverage-vs-error scatter with n), and a short factual note. Include negative results. Do not present a proposed pipeline as if it were completed research.
+The completed work is a measurement and error-diagnosis study using pretrained
+models. Larger random or speaker-stratified samples, a stronger ASR backend and
+manual acoustic annotation are future work, not unreported completed
+experiments.

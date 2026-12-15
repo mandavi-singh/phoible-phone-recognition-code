@@ -18,7 +18,7 @@ Code, configs, docs and the derived tables are released under the MIT licence in
 | CLS reference token sequences for Indic languages | `indic-unified-parser` 1.0.6 plus the project's CLS mapping | **MIT** | Derived token strings inside manifests and result rows. |
 | eSpeak IPA reference token sequences for non-Indic controls | `espeak-ng` | **GPL-3.0** (software) | Only the IPA text output is stored; no eSpeak source or binary is redistributed. |
 
-Attribution to use in the paper and any reuse of the package:
+Attribution for reuse of the package:
 
 > Speech data: FLEURS (Conneau et al., 2022), CC BY 4.0. Inventories: PHOIBLE 2.0
 > (Moran & McCloy, eds., 2019), CC BY 4.0.
@@ -34,8 +34,8 @@ The package contains hypotheses and scores, never model weights.
 | espeak-ng | `espeak-ng/espeak-ng` | **GPL-3.0** | Invoked as an external binary for reference IPA; not redistributed. |
 
 ZIPA's non-commercial clause matters for reuse: the released hypotheses and any
-model derived from them should not be presented as commercially usable. The
-paper itself is academic, non-commercial work.
+model derived from them should not be presented as commercially usable. This
+work is academic and non-commercial.
 
 ## Not redistributed
 

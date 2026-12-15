@@ -9,11 +9,10 @@ is 100 MB per file and the audio/model package is much larger.
 
 | Path | Contents | Size |
 |---|---|---:|
-| `results/` | Result tables, audits, correlations, paper tables, figures | ~8 MB |
+| `results/` | Result tables, audits, correlations, summary tables, figures | ~8 MB |
 | `manifests/phone/` | Frozen per-language selection manifests and summaries for 27 languages / 1,230 clips | ~1.7 MB |
 | `data/phoible/phoible.csv` | Raw PHOIBLE 2.0 segment table | 23.4 MB |
 | `reports/` | Supervisor experiment report (Markdown + PDF) | ~0.4 MB |
-| `paper/KEY_NUMBERS.md` | Canonical numeric writing source | small |
 
 ## Published as GitHub Release assets
 
@@ -46,4 +45,4 @@ See `LICENSES.md` for the full attribution and provenance notes.
   rechecked, so these pilot files are intentionally excluded.
 - Gated IndicVoices/Rasa data.
 - FLEURS Parquet files or signed URLs.
-- Unpublished paper source and LaTeX drafts.
+- Unpublished writing and build sources.

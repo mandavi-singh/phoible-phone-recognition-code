@@ -49,7 +49,8 @@ It records decisions made before scoring.
 ## Validation rules
 
 - Reference phones are automatically generated, not manually verified acoustic
-  phones. The 25-sequence native-speaker check is prepared but not completed.
+  phones. The 25-sequence native-speaker check is complete for Hindi (13/13
+  reviewed, no issue reported) and still pending for Bengali (0/12).
 - Missing or empty cells stay missing/NA. They are not imputed or counted as
   zero.
 - Negative, null and contradictory results are kept.

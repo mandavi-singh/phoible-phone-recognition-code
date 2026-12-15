@@ -20,7 +20,7 @@ was measured, what failed, and what remains unvalidated.
 | Primary recognizers | ZIPA-large and Allosaurus |
 | Post-hoc extension | wav2vec2-lv-60-espeak-cv-ft |
 | Computational status | decode, scoring, audits and packaging complete |
-| Human validation | native-speaker reference check remains 0/25 reviewed |
+| Human validation | Hindi 13/13 sequences reviewed by a native speaker, no issue reported; Bengali 0/12 still pending |
 
 The sample is deterministic and target-rich by design. It is not a random
 population sample and it does not support prevalence estimates.
@@ -72,8 +72,9 @@ See `DATA_AND_RELEASE_ASSETS.md` and `SHA256SUMS.txt`.
 
 - No new recognizer was trained.
 - No manually reviewed acoustic forced alignment was produced.
-- No manually validated reference-phoneme result is claimed: the
-  native-speaker check is still pending.
+- No full 25-sequence validated-reference result is claimed: the Hindi rows
+  are reviewed (13/13, no issue reported) and the Bengali rows are still
+  pending (0/12).
 - No ATR result, Whisper test-split result or perceptual claim about breathy
   voice is made.
 - Different model alphabets and decoders mean the scores are not a

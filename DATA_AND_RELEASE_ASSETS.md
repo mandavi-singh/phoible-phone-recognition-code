@@ -1,9 +1,10 @@
 # Data and release assets
 
-The Git tree contains the code, notebook, results, manifests, PHOIBLE source
-table, and the supervisor report. Large binary assets are published as GitHub
-Release assets for the same repository, because GitHub's normal Git file limit
-is 100 MB per file and the audio/model package is much larger.
+The Git tree contains the code, notebook, results, manifests and the PHOIBLE
+source table. The supervisor report is included as Markdown; its PDF build is
+shared privately and is not hosted here. Large binary assets are published as
+GitHub Release assets for the same repository, because GitHub's normal Git file
+limit is 100 MB per file and the audio/model package is much larger.
 
 ## Included in Git
 
@@ -12,7 +13,7 @@ is 100 MB per file and the audio/model package is much larger.
 | `results/` | Result tables, audits, correlations, summary tables, figures | ~8 MB |
 | `manifests/phone/` | Frozen per-language selection manifests and summaries for 27 languages / 1,230 clips | ~1.7 MB |
 | `data/phoible/phoible.csv` | Raw PHOIBLE 2.0 segment table | 23.4 MB |
-| `reports/` | Supervisor experiment report (Markdown + PDF) | ~0.4 MB |
+| `reports/` | Supervisor experiment report (Markdown) and its two figures | ~0.2 MB |
 
 ## Published as GitHub Release assets
 

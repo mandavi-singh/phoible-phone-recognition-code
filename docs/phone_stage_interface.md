@@ -262,7 +262,7 @@ The directory is self-contained, so either upload it as a folder or as one tarba
 
 ```
 # Google Drive (rclone); keep PACKAGE.json beside the archives
-rclone copy dist/phone_stage gdrive:mandavi/phone_stage_v1 --progress
+rclone copy dist/phone_stage gdrive:phone_stage_v1 --progress
 
 # Kaggle dataset; add a dataset-metadata.json first
 kaggle datasets create -p dist/phone_stage --dir-mode zip

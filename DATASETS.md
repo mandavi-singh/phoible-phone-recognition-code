@@ -1,6 +1,6 @@
 # Hugging Face data plan (checked, not blindly mixed)
 
-`spinlabiitg` did not return a public HF dataset in my search. The useful many-language source is **SPRINGLab, IIT Madras**, distinct from **the lab, the institute**.
+The useful many-language source is **SPRINGLab, IIT Madras**, whose IndicTTS repositories are public.
 
 ## Primary and alternatives
 

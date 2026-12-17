@@ -75,7 +75,7 @@ print('Resolve/review mappings:', unmapped)""")
 
 md("""## 2. Public HF data registry and bounded audio pilots
 
-Verified sources include public SPRINGLab IndicTTS (13 languages), FLEURS and Vistaar-small, plus gated IndicVoices/Rasa. **SPRINGLab IITM is different from the lab the institute.** IndicTTS exposes a split named `train`; an audit sample is not an official held-out test. Record repository revision, source row, split, and file hash. Third-party eSpeak IPA is not manually verified audio ground truth.""")
+Verified sources include public SPRINGLab IndicTTS (13 languages), FLEURS and Vistaar-small, plus gated IndicVoices/Rasa. IndicTTS exposes a split named `train`; an audit sample is not an official held-out test. Record repository revision, source row, split, and file hash. Third-party eSpeak IPA is not manually verified audio ground truth.""")
 
 code("""registry = yaml.safe_load(Path('configs/datasets.yaml').read_text(encoding='utf-8'))
 print('IndicTTS languages:', list(registry['indictts_spring']['language_repos']))

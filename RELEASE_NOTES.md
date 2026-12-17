@@ -11,7 +11,7 @@ multilingual phone-recognition audit.
 - Original ZIPA `.pth` checkpoints, token vocabularies and model READMEs
 
 The Git tree contains the result tables, manifests, PHOIBLE source table and
-supervisor report. Check `SHA256SUMS.txt` in the repository for the hash of every
+experiment report. Check `SHA256SUMS.txt` in the repository for the hash of every
 asset in this release.
 
 ## Licences

@@ -354,7 +354,7 @@ Timing is also recorded separately from accuracy: medians 2.01 s/clip (ZIPA-larg
 
 ### Pending human/review work
 
-1. **Native-speaker reference validity:** the Hindi half is complete (13/13 reviewed by a native Hindi speaker, no issue reported); the Bengali half is still 0/12 reviewed. Audio and review sheet are prepared. No full 25-sequence validated-reference result exists yet.
+1. **Native-speaker reference validity:** the Hindi half is complete (13/13 checked against audio by one author, a native Hindi speaker; no transcript or token issue reported); the Bengali half is still 0/12 reviewed. Audio and review sheet are prepared. No full 25-sequence validated-reference result exists yet.
 2. Independent review of the final wording and public release.
 
 ### Experiments not performed / not claimed

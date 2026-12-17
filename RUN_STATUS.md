@@ -541,7 +541,7 @@ the copied summary tables.
   per model, with CIs and token denominators), correlations with intervals, group
   descriptives, retroflex leave-one-out checks, aspiration and notation censuses, and
   `PROVENANCE.json` with source sha256 values. The 25-sequence native-speaker
-  reference check is complete for Hindi (13/13 reviewed by a native Hindi speaker,
+  reference check is complete for Hindi (13/13 checked against audio by one author, a native Hindi speaker,
   no transcript or token issue reported) and still pending for Bengali (0/12), so
   no full 25-sequence validated-reference result is claimed.
 - **Reference check.** Reviewer answers and counts are held in the private

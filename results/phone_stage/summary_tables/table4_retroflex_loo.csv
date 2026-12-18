@@ -1,0 +1,13 @@
+model,variant,n,rho,p,note
+zipa_large,all,15,0.7529,0.001198,
+zipa_large,drop_Indo-Aryan,5,0.7,0.1881,
+zipa_large,drop_Dravidian,11,0.91,0.0001008,
+zipa_large,drop_Slavic,14,0.708,0.004603,
+zipa_large,drop_indic_core,3,,,
+zipa_large,jackknife_language_range,15,0.7027,,range 0.7027 to 0.8714
+allosaurus,all,15,0.4441,0.09724,
+allosaurus,drop_Indo-Aryan,5,0.6,0.2848,
+allosaurus,drop_Dravidian,11,0.5232,0.09863,
+allosaurus,drop_Slavic,14,0.3465,0.2248,
+allosaurus,drop_indic_core,3,,,
+allosaurus,jackknife_language_range,15,0.3143,,range 0.3143 to 0.5394

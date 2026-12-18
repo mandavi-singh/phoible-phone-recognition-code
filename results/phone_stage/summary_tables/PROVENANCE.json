@@ -1,0 +1,20 @@
+{
+  "generated_by": "internal table generator (not part of the public tree)",
+  "sources": {
+    "summary_zipa_large.csv": "b5bb185c1e6f3bf2f08561c89ab8d4a6fe03c5ffdf71d9a53c36d72c271d73f4",
+    "summary_allosaurus.csv": "3db82ec2dd331a11de26201d4d585b761e2f48ebdda09b829e0bdf3f191b583e",
+    "correlation_cis.json": "f78e9fdf42d3c4341c91ae4e4dbfe2bbb9ee699966db7ade29f36fc3cecb1594",
+    "group_descriptive.csv": "a126aa0b535bee0081909851343a9c50ab8c2fc664b6e2f3ccaf43502e05ac48",
+    "retroflex_loo.csv": "4b75f6324e6306760079da70486a2066370daae1c299a519f71e703d50a19c66",
+    "exploratory_aspiration_long.csv": "aadf549d63bf9f5a22954ba2d41003c17196329153be6e6631b5670fb28799fd",
+    "reference_notation_counts.csv": "49261503709fecff56c14725a60bfdab6ace65e17e14341a51c26e928367e8ce",
+    "sensitivity_dxq_zipa_large.csv": "3d68d43ac2b32e9e78860337e174107ec3a408749d04f3871715673b19309f4d",
+    "sensitivity_dxq_allosaurus.csv": "0f82df8475dd88c7060ee9a4aece19a4f40c00f2e19a5a4f677fe16d79724546",
+    "symbol_coverage_audit.json": "23f4a85a135eb9f4c7600334bf14d82133ee4ad06fad3c1917bf5453d2114c5a",
+    "sensitivity_cls_gaps.json": "785fe5314b6661e162f8fa0105f998276ec660f40505f9bf205244b5c0adf46d",
+    "retroflex_scatter.csv": "3d974927c8bf57b4039e6d563cc7668fc59244907d393ef6d8518e1fed4c01c4",
+    "configs/phone_stage_policy.json": "62c6aa4e97642e2b540cd698ee6155fac9598484b3795ccb9841bd4e87d3705a",
+    "configs/phone_stage_scoring.json": "b31e8be268b8fd955be0cc53a62017665c8f4c652ec5546e5b4aa0b660ebfa42",
+    "configs/phone_stage_analysis.json": "a3de0432c6b4a153cdea3ebaadb0eac6d1b9194c0f1be6b938e46712e0c28af1"
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "overall_inventory": {
+  "zipa_large": {
+   "rho": 0.0174,
+   "p": 0.9312,
+   "n_languages": 27,
+   "bootstrap_95ci": [
+    -0.433,
+    0.457
+   ],
+   "fisher_z_95ci": [
+    -0.3752,
+    0.4048
+   ]
+  },
+  "allosaurus": {
+   "rho": -0.1004,
+   "p": 0.6185,
+   "n_languages": 27,
+   "bootstrap_95ci": [
+    -0.474,
+    0.3344
+   ],
+   "fisher_z_95ci": [
+    -0.472,
+    0.3015
+   ]
+  }
+ },
+ "retroflex": {
+  "zipa_large": {
+   "rho": 0.7529,
+   "p": 0.001198,
+   "n_languages": 15,
+   "bootstrap_95ci": [
+    0.3272,
+    0.9415
+   ],
+   "fisher_z_95ci": [
+    0.3774,
+    0.9157
+   ]
+  },
+  "allosaurus": {
+   "rho": 0.4441,
+   "p": 0.09724,
+   "n_languages": 15,
+   "bootstrap_95ci": [
+    -0.2103,
+    0.8395
+   ],
+   "fisher_z_95ci": [
+    -0.1048,
+    0.7856
+   ]
+  }
+ }
+}

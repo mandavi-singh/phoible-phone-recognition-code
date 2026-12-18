@@ -1,0 +1,5 @@
+analysis,model,rho,p,n_languages,confirmatory,bootstrap_lo,bootstrap_hi,fisher_lo,fisher_hi
+overall_inventory,zipa_large,0.0174,0.9312,27,True,-0.433,0.457,-0.3752,0.4048
+overall_inventory,allosaurus,-0.1004,0.6185,27,True,-0.474,0.3344,-0.472,0.3015
+retroflex,zipa_large,0.7529,0.001198,15,False,0.3272,0.9415,0.3774,0.9157
+retroflex,allosaurus,0.4441,0.09724,15,False,-0.2103,0.8395,-0.1048,0.7856

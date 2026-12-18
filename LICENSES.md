@@ -23,13 +23,15 @@ Attribution for reuse of the package:
 > Speech data: FLEURS (Conneau et al., 2022), CC BY 4.0. Inventories: PHOIBLE 2.0
 > (Moran & McCloy, eds., 2019), CC BY 4.0.
 
-## Model outputs, not model weights
+## Model outputs in the Git tree, weights as release assets
 
-The package contains hypotheses and scores, never model weights.
+`dist/phone_stage/` contains hypotheses and scores, never model weights. The
+GitHub release additionally hosts the ZIPA checkpoints that were used, as
+assets only; those files are not part of the Git tree.
 
 | Model | Upstream | Licence | Note |
 |---|---|---|---|
-| ZIPA-large (`anyspeech/zipa-large-crctc-ns-800k`, ONNX int8) | `lingjzhu/zipa` code; ONNX export on Hugging Face | Code **MIT**; exported checkpoint **CC BY-NC-SA 4.0** | Non-commercial research use only. Hypotheses are redistributed; weights are not. |
+| ZIPA-large (`anyspeech/zipa-large-crctc-ns-800k`, ONNX int8) | `lingjzhu/zipa` code; ONNX export on Hugging Face | Code **MIT**; exported checkpoint **CC BY-NC-SA 4.0** | Non-commercial research use only. Hypotheses are in the Git tree; the checkpoints are release assets under the same non-commercial terms. |
 | Allosaurus (`allosaurus/uni2005`) | `xinli/allosaurus` | **GPL-3.0** | Used as an external tool; no Allosaurus code or weights are redistributed. |
 | espeak-ng | `espeak-ng/espeak-ng` | **GPL-3.0** | Invoked as an external binary for reference IPA; not redistributed. |
 
@@ -40,7 +42,7 @@ work is academic and non-commercial.
 ## Not redistributed
 
 - FLEURS Parquet files and signed URLs.
-- Model checkpoints or tokenizer binaries.
+- Any checkpoint or tokenizer binary inside the Git tree; those live only on the release.
 - The eight-language IndicTTS audit subset (`data/hf_stratified_8lang/`,
   15.8 MB) and the two-language HF audit (`data/hf_audit/`). Both stay out of
   git and out of `dist/phone_stage/`; their upstream terms were not rechecked

@@ -32,8 +32,8 @@ from inventory_speech.phone_stage import (  # noqa: E402
 from inventory_speech.categorical import tokenize  # noqa: E402
 
 OUT = ROOT / "results" / "phone_stage"
-PAPER = OUT / "paper_tables"
-PAPER.mkdir(parents=True, exist_ok=True)
+TABLES = OUT / "summary_tables"
+TABLES.mkdir(parents=True, exist_ok=True)
 ASPIRATION = ("\u02b0", "\u02b1", "\u0324")
 NASAL_CHARS = set("\u0303\u00e3\u1ebd\u0129\u00f5\u0169\u1ef9\u0105\u0119\u012f\u01eb\u0173")
 
@@ -340,7 +340,7 @@ def main():
 
     for name in ("retroflex_scatter.csv", "retroflex_loo.csv", "correlation_cis.json",
                  "group_descriptive.csv"):
-        (PAPER / name).write_bytes((OUT / name).read_bytes())
+        (TABLES / name).write_bytes((OUT / name).read_bytes())
     print(f"\nwrote {OUT} files and copies in {PAPER}")
     return 0
 
